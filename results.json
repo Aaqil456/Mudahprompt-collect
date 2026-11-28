@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-28T16:00:07.668191",
+    "timestamp": "2026-11-28T22:27:33.688184",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -37676,6 +37676,26 @@
             "date": "2026-11-28T14:51:38+00:00",
             "message_id": 10169,
             "message_key": "@testingcatalog:10169"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-11-28T21:05:37+00:00",
+            "message_id": 10174,
+            "message_key": "@testingcatalog:10174"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Google AI subscription support is coming to OpenClaw from December 2, it seems.\n\nEarlier this month, we've got some teasers, ponting to December 2 as a \"starting point\".\n\nBesides that, we know that Google AI sub support is in the works on Hermes as well.\n\nBring it on \ud83d\udc40",
+            "translated_text": "Sokongan langganan Google AI nampaknya akan tiba di OpenClaw mulai 2 Disember.\n\nAwal bulan ini, kita dah dapat beberapa petunjuk awal, yang menunjukkan 2 Disember sebagai 'titik permulaan'.\n\nSelain itu, kita tahu yang sokongan langganan Google AI sedang diusahakan di Hermes juga.\n\nTak sabar nak tunggu \ud83d\udc40",
+            "date": "2026-11-28T21:05:36+00:00",
+            "message_id": 10173,
+            "message_key": "@testingcatalog:10173"
         }
     ]
 }
