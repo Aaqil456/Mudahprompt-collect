@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-27T23:15:57.082189",
+    "timestamp": "2026-11-28T16:00:07.668191",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -37656,6 +37656,26 @@
             "date": "2026-11-27T15:05:26+00:00",
             "message_id": 10168,
             "message_key": "@testingcatalog:10168"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ICYMI: Flashcards on Gemini Notebook can now include Images too.",
+            "translated_text": "Untuk makluman: Flashcards di Gemini Notebook kini boleh sertakan gambar juga.",
+            "date": "2026-11-28T14:52:22+00:00",
+            "message_id": 10170,
+            "message_key": "@testingcatalog:10170"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Google is planning to upgrade Flashcards in Gemini Notebook to use the \"spaced repetition\" method. \n\n> The spaced repetition method is a learning technique in which you review information at gradually increasing intervals rather than cramming it all at once. \n\n> Each time you recall something correctly, the gap before your next review grows longer, helping move facts into long-term memory with less total study time.\n\nI seriously need to try to learn German again \ud83d\udc40",
+            "translated_text": "Google bercadang nak naik taraf Flashcards dalam Gemini Notebook untuk guna kaedah \"spaced repetition\".\n\n> Kaedah spaced repetition ni adalah teknik belajar yang mana kita ulang kaji maklumat pada selang masa yang makin lama makin panjang, bukannya sumbat semua sekali gus.\n\n> Setiap kali kita ingat sesuatu dengan betul, tempoh sebelum ulang kaji seterusnya akan jadi lebih lama, bantu masukkan fakta tu ke dalam ingatan jangka panjang dengan masa belajar yang lebih singkat.\n\nSaya memang kena cuba belajar Bahasa Jerman balik ni \ud83d\udc40",
+            "date": "2026-11-28T14:51:38+00:00",
+            "message_id": 10169,
+            "message_key": "@testingcatalog:10169"
         }
     ]
 }
