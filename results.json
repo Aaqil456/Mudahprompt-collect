@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-30T14:59:28.606093",
+    "timestamp": "2026-12-01T05:41:32.389064",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -37756,6 +37756,56 @@
             "date": "2026-11-30T08:42:55+00:00",
             "message_id": 10178,
             "message_key": "@testingcatalog:10178"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-11-30T23:20:36+00:00",
+            "message_id": 10197,
+            "message_key": "@testingcatalog:10197"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "BREAKING \ud83d\udd25: Anthropic has officially announced its statement on new advancements in cryptography.\n\n\u201cThe results do not have practical, real-world consequences for today\u2019s security systems.\u201d\n\n\u201cThe main result from one paper is an algorithm that, in theory, solves some of the math problems behind two \u201cpost-quantum\u201d standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods.\u201d\n\nYet, this topic has sparked loads of rumours and discussions today, which will very likely continue to happen now and then in 2027, due to even further advancements in AI capabilities.\n\nQuantum future \ud83d\udc40",
+            "translated_text": "BERITA TERKINI \ud83d\udd25: Anthropic dah umumkan kenyataan rasmi mereka pasal kemajuan baru dalam kriptografi.\n\n\u201cKeputusan ni tak ada kesan praktikal atau kesan dunia sebenar pun untuk sistem keselamatan kita sekarang.\u201d\n\n\u201cKeputusan utama dari satu kertas kajian ni adalah satu algoritma yang, secara teori, boleh selesaikan beberapa masalah matematik di sebalik dua piawaian 'post-quantum' (ML-KEM dan ML-DSA) pada komputer kuantum dengan lebih pantas secara asimptotik berbanding kaedah yang diketahui sebelum ni.\u201d\n\nTapi, topik ni dah cetuskan banyak sangat khabar angin dan perbincangan hari ni, dan kemungkinan besar akan terus berlaku dari semasa ke semasa pada tahun 2027, sebab kemajuan AI yang makin pesat nanti.\n\nMasa depan Kuantum \ud83d\udc40",
+            "date": "2026-11-30T23:20:36+00:00",
+            "message_id": 10196,
+            "message_key": "@testingcatalog:10196"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Amazon announced new AI-native office tools during its AWS re:invent keynote. \n\n> \"Quick Docs, Quick Sheets, and Quick Slides give teams one place to review and refine work alongside agents that understand their business.\"\n\n> \"New industry catalog gives Quick specialized agents, plugins, connectors, and skills for seven industries, to handle domain-specific work from the start.\"\n\n> \"AWS and HP plan to bring Quick to business professionals, with hybrid inference delivering increased token efficiency to help employees become more productive.\"\n\n> \"Quick continues to add new features and capabilities, including a proactive assistant, connection to Kiro, and voice mode.\"",
+            "translated_text": "Amazon dah umumkan alatan pejabat berasaskan AI yang baru masa ucapan utama AWS re:invent mereka.\n\n> \"Quick Docs, Quick Sheets, dan Quick Slides sediakan satu tempat untuk pasukan semak dan perbaiki kerja bersama ejen yang faham bisnes mereka.\"\n\n> \"Katalog industri baru ni bagi Quick ejen khusus, plugin, penyambung, dan kemahiran untuk tujuh industri, supaya boleh uruskan kerja spesifik domain dari awal lagi.\"\n\n> \"AWS dan HP rancang nak bawa Quick kepada profesional bisnes, dengan inferens hibrid yang bagi kecekapan token lebih tinggi untuk bantu pekerja jadi lebih produktif.\"\n\n> \"Quick terus tambah ciri dan keupayaan baru, termasuk pembantu proaktif, sambungan ke Kiro, dan mod suara.\"",
+            "date": "2026-11-30T22:50:21+00:00",
+            "message_id": 10195,
+            "message_key": "@testingcatalog:10195"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**AWS unveils Quick Docs, Sheets and Slides for AI agents**](https://www.testingcatalog.com/aws-unveils-quick-docs-sheets-and-slides-built-for-ai-agents/)\n\nAWS introduced Quick Docs, Sheets and Slides for shared work between employees and AI agents, with live data and tracked edits. Updates include industry tools, Kiro integration, voice mode and plans for hybrid AI on HP PCs.\n\n\ud83d\uddde #amazon @testingcatalog",
+            "translated_text": "[**AWS memperkenalkan Quick Docs, Sheets dan Slides untuk ejen AI**](https://www.testingcatalog.com/aws-unveils-quick-docs-sheets-and-slides-built-for-ai-agents/)\n\nAWS memperkenalkan Quick Docs, Sheets dan Slides untuk kerja bersama antara pekerja dan ejen AI, lengkap dengan data langsung dan suntingan yang dijejak. Kemas kini ini termasuk alatan industri, integrasi Kiro, mod suara dan rancangan untuk AI hibrid pada PC HP.\n\n\ud83d\uddde #amazon @testingcatalog",
+            "date": "2026-11-30T22:36:30+00:00",
+            "message_id": 10194,
+            "message_key": "@testingcatalog:10194"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Cursor becomes Grok Build with a rewritten Agents Window**](https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/)\n\nSpaceXSI rebrands Cursor as Grok Build, unifying its desktop and terminal coding tools. A rewritten Agents Window runs faster and uses less memory, alongside shared projects, parallel agents and mobile remote control.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "translated_text": "[**Cursor kini Grok Build dengan Agents Window yang dirombak semula**](https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/)\n\nSpaceXSI menjenamakan semula Cursor sebagai Grok Build, menyatukan alatan pengekodan desktop dan terminalnya. Agents Window yang ditulis semula ini berjalan lebih pantas dan menggunakan memori yang lebih sedikit, bersama projek yang dikongsi, ejen selari dan kawalan jauh mudah alih.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "date": "2026-11-30T21:19:09+00:00",
+            "message_id": 10193,
+            "message_key": "@testingcatalog:10193"
         }
     ]
 }
