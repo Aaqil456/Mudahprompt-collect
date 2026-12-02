@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-02T01:31:47.004285",
+    "timestamp": "2026-12-02T23:59:30.348017",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -37856,6 +37856,56 @@
             "date": "2026-12-01T21:27:39+00:00",
             "message_id": 10214,
             "message_key": "@testingcatalog:10214"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Telegram launches Dictator AI agent in beta for macOS**](https://www.testingcatalog.com/telegram-launches-dictator-ai-agent-in-beta-for-macos/)\nEarly look at Dictator AI agent from Telegram \ud83d\udc40\n\nIt is now available as a standalone beta app for macOS, powered internally by the Hermes agent. \n\nAfter launch, it configures its own local VM, connects to a Telegram account, and an AI model. \n\nIt supports local models via Ollama or LM Studio as well as cloud AI providers via an API Key, including OpenAI, Anthropic, SpaceXSI, OpenRouter, and more. \n\nWhen configured, Dictator runs in the background while users can interact with AI through the main Telegram app. \n\nA new \"AI Assistant\" tab appears on the menu, as well as an animated \"Utya\" pet (similar to Codex Pets). \n\nThere, users create Projects, Groups, and specialized AI Agents with their own instructions and access to certain Telegram Chats. \n\nMore details in the post \ud83e\udd16\n\n\ud83d\uddde #telegram @testingcatalog",
+            "translated_text": "[**Telegram melancarkan ejen AI Dictator dalam versi beta untuk macOS**](https://www.testingcatalog.com/testingcatalog/telegram-launches-dictator-ai-agent-in-beta-for-macos/)\nPandangan awal mengenai ejen AI Dictator daripada Telegram \ud83d\udc40\n\nIa kini tersedia sebagai aplikasi beta tersendiri untuk macOS, dikuasakan secara dalaman oleh ejen Hermes. \n\nSelepas dilancarkan, ia menetapkan VM tempatannya sendiri, menyambung ke akaun Telegram, dan model AI. \n\nIa menyokong model tempatan melalui Ollama atau LM Studio serta penyedia AI awan melalui Kunci API, termasuk OpenAI, Anthropic, SpaceXSI, OpenRouter, dan banyak lagi. \n\nApabila dikonfigurasikan, Dictator berjalan di latar belakang manakala pengguna boleh berinteraksi dengan AI melalui aplikasi utama Telegram. \n\nTab \"AI Assistant\" baharu muncul pada menu, bersama dengan haiwan peliharaan \"Utya\" beranimasi (serupa dengan Codex Pets). \n\nDi situ, pengguna mencipta Projek, Kumpulan, dan Ejen AI khusus dengan arahan mereka sendiri dan akses kepada Sembang Telegram tertentu. \n\nLebih banyak butiran dalam hantaran tersebut \ud83e\udd16\n\n\ud83d\uddde #telegram @testingcatalog",
+            "date": "2026-12-02T22:40:04+00:00",
+            "message_id": 10234,
+            "message_key": "@testingcatalog:10234"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Google Labs feature is being integrated directly into Gemini on the web! \n\nIt appears as a Gallery of experiments where users can join waitlists or try new user experiences. \n\nWaitlistCatalog \ud83d\udc40",
+            "translated_text": "Ciri Google Labs kini digabungkan terus ke dalam Gemini versi web!\n\nIa kelihatan seperti Galeri percubaan di mana pengguna boleh menyertai senarai menunggu atau mencuba pengalaman pengguna yang baharu.\n\nWaitlistCatalog \ud83d\udc40",
+            "date": "2026-12-02T22:00:18+00:00",
+            "message_id": 10233,
+            "message_key": "@testingcatalog:10233"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Gemini 4 Live + Gemini 4 Live Translate models have been officially announced! \n\nGemini 4 Live is optimized for response speed while maintaining performance comparable to Gemini 3.8 Live Extended Thinking, Grok 3.0, and Eleven v1 Max.\n\nThese new models are rolling out in Google AI Studio and APIs, as well as Gemini Live, Google Translate, and Google Meet.",
+            "translated_text": "GOOGLE \ud83d\udd25: Model Gemini 4 Live + Gemini 4 Live Translate dah pun diumumkan secara rasmi!\n\nGemini 4 Live dioptimumkan untuk kelajuan tindak balas sambil mengekalkan prestasi setanding dengan Gemini 3.8 Live Extended Thinking, Grok 3.0, dan Eleven v1 Max.\n\nModel baharu ni sedang diperkenalkan secara berperingkat dalam Google AI Studio dan API, serta Gemini Live, Google Translate, dan Google Meet.",
+            "date": "2026-12-02T18:01:30+00:00",
+            "message_id": 10232,
+            "message_key": "@testingcatalog:10232"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-02T16:09:51+00:00",
+            "message_id": 10231,
+            "message_key": "@testingcatalog:10231"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "BREAKING \ud83d\udd25: Gemini 4 Live models are rolling out on the APIs! \n\nThe release comes with a dedicated Translate model variant which would possibly arrive on Google Translate as well. \n\nTesting realtime! \ud83d\udc40",
+            "translated_text": "Khabar terkini: Model Gemini 4 Live sedang mula dilancarkan pada API!\n\nPelancaran ini turut menampilkan varian model terjemahan khusus yang mungkin akan tiba di Google Translate juga.\n\nSedang diuji secara langsung!",
+            "date": "2026-12-02T16:09:51+00:00",
+            "message_id": 10230,
+            "message_key": "@testingcatalog:10230"
         }
     ]
 }
