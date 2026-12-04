@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-02T23:59:30.348017",
+    "timestamp": "2026-12-04T00:55:38.475997",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -37906,6 +37906,56 @@
             "date": "2026-12-02T16:09:51+00:00",
             "message_id": 10230,
             "message_key": "@testingcatalog:10230"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Banked Reset support on Antigravity is being prepared for the release. We can get it as early as tomorrow (not publicly available yet). \n\n> \"Refill your Gemini limits to 100%, with the soonest-expiring reset being used first.\"\n\nBanked reset for Christmas? \u2603\ufe0f",
+            "translated_text": "GOOGLE \ud83d\udd25: Sokongan *Banked Reset* dekat Antigravity tengah disiapkan untuk pelancaran. Kita mungkin boleh dapat seawal esok (belum ada untuk umum lagi). \n\n> \"Isi semula had Gemini anda sampai 100%, dengan tetapan semula yang paling cepat tamat tempoh akan digunakan dulu.\"\n\nTetapan semula terkumpul untuk Krismas? \u2603\ufe0f",
+            "date": "2026-12-04T00:37:00+00:00",
+            "message_id": 10258,
+            "message_key": "@testingcatalog:10258"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google prepares Computer Use for Antigravity on macOS**](https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos/)\n\nGoogle is testing Computer Use in Antigravity\u2019s Insiders build to control native macOS apps, with Windows support reportedly planned. Other planned updates include remote browsing, banked Gemini resets and voice dictation settings.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google sediakan Computer Use untuk Antigravity pada macOS**](https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos/)\n\nGoogle sedang menguji Computer Use dalam binaan Insiders Antigravity untuk mengawal aplikasi asal macOS, dengan sokongan Windows dilaporkan sedang dirancang. Kemas kini lain yang dirancang termasuklah pelayaran jauh, tetapan semula Gemini yang disimpan dan tetapan dikte suara.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-03T22:36:52+00:00",
+            "message_id": 10256,
+            "message_key": "@testingcatalog:10256"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Pillowfort is a new Google Labs experiment that lets users create small 2D and 3D games.\n\nUsers can draw on the screen and describe what needs to change, so AI can implement it on the fly. Others can remix these games afterward. \n\nOnly available in selected countries \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Pillowfort ialah eksperimen baharu daripada Google Labs yang membolehkan pengguna menghasilkan permainan",
+            "date": "2026-12-03T20:12:28+00:00",
+            "message_id": 10255,
+            "message_key": "@testingcatalog:10255"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "MICROSOFT \ud83d\udd25: MAI Transcribe 2.5 is live on Foundry, OpenRouter, and Vercel.\n\nMAI Transcribe 2.5 ranks #1 on FLEURS across 64 languages, runs nearly 9x faster than GPT-Transcribe, and costs $0.10 per hour of audio.\n\nTesting time \ud83d\udc40",
+            "translated_text": "MICROSOFT \ud83d\udd25: MAI Transcribe 2.5 dah ada di Foundry, OpenRouter, dan Vercel.\n\nMAI Transcribe 2.5 menduduki tangga #1 di FLEURS merentasi 64 bahasa, berjalan hampir 9 kali lebih pantas daripada GPT-Transcribe, dan berharga $0.10 untuk setiap jam audio.\n\nMasa untuk uji \ud83d\udc40",
+            "date": "2026-12-03T18:31:59+00:00",
+            "message_id": 10254,
+            "message_key": "@testingcatalog:10254"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "According to benchmarks, MiniMax M4 nearly matches the proprietary leaders on Finance Agent (66.7, beating GPT-6.2 Sol at 58.9) and Design Arena (1440, just ahead of Gemini 4 Neon at 1437). \n\nIt still trails the best proprietary models on FrontierCode-AA (33.0 vs 48.8 for Fable 5.2) and Agent Arena (1194 vs 1433).",
+            "translated_text": "Ikut ujian penanda aras, MiniMax M4 hampir setaraf dengan model berbayar utama dalam Finance Agent (66.7, potong GPT-6.2 Sol pada 58.9) dan Design Arena (1440, potong tipis Gemini 4 Neon pada 1437). \n\nIa masih di belakang model berbayar terbaik untuk FrontierCode-AA (33.0 berbanding 48.8 untuk Fable 5.2) dan Agent Arena (1194 berbanding 1433).",
+            "date": "2026-12-03T15:15:20+00:00",
+            "message_id": 10253,
+            "message_key": "@testingcatalog:10253"
         }
     ]
 }
