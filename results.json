@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-04T00:55:38.475997",
+    "timestamp": "2026-12-04T13:30:46.254908",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -37956,6 +37956,36 @@
             "date": "2026-12-03T15:15:20+00:00",
             "message_id": 10253,
             "message_key": "@testingcatalog:10253"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ALIBABA \ud83d\udd25: Qwen4-35B-A3B is now available on HuggingFace under Apache 2.0 license. \n\n> Qwen4-35B-A3B is a native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n\n> According to Artificial Analysis it is the most intelligent model under 150B parameters, 5 points ahead of Inkling 2 Mini on the Intelligence Index at similar Cost per Task.",
+            "translated_text": "ALIBABA \ud83d\udd25: Qwen4-35B-A3B kini boleh didapati di HuggingFace di bawah lesen Apache 2.0.\n\n> Qwen4-35B-A3B adalah model MoE multimodal asli (35B jumlah, 3B diaktifkan), dengan konteks asli 1M-token.\n\n> Menurut Artificial Analysis, ia adalah model paling bijak di bawah 150B parameter, 5 mata mendahului Inkling 2 Mini pada Indeks Kecerdasan dengan Kos per Tugas yang hampir sama.",
+            "date": "2026-12-04T06:48:43+00:00",
+            "message_id": 10261,
+            "message_key": "@testingcatalog:10261"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-04T00:55:58+00:00",
+            "message_id": 10260,
+            "message_key": "@testingcatalog:10260"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "DEEPSEEK \ud83d\udd25: As reported by Bloomberg, DeepSeek may not be able to open source all of their models in the future due to growing safety concerns. \n\nThis will likely be true for all open weight models eventually. \n\nIt is also something that can easily drive compute prices up over time.\n\n\u201cWe leave in the era of underpriced compute\u201d",
+            "translated_text": "DEEPSEEK \ud83d\udd25: Macam yang Bloomberg laporkan, DeepSeek mungkin tak dapat open source semua model mereka pada masa depan sebab makin banyak isu keselamatan yang dibangkitkan.\n\nPerkara ni kemungkinan besar akan berlaku pada semua model open weight nanti.\n\nIa juga satu benda yang boleh buat harga kuasa pengkomputeran naik dengan cepat dari semasa ke semasa.\n\n\u201cKita hidup dalam era kuasa pengkomputeran yang harganya masih murah\u201d",
+            "date": "2026-12-04T00:55:58+00:00",
+            "message_id": 10259,
+            "message_key": "@testingcatalog:10259"
         }
     ]
 }
