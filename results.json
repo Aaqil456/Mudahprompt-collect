@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-04T13:30:46.254908",
+    "timestamp": "2026-12-04T21:51:30.397476",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -37986,6 +37986,36 @@
             "date": "2026-12-04T00:55:58+00:00",
             "message_id": 10259,
             "message_key": "@testingcatalog:10259"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Grok Bot can now place phone calls on the user's behalf in the US.\n\nUsers would need to verify their number and approve a call. A live transcript of the call is available too!\n\nInternational calls are in the works \ud83d\udc40",
+            "translated_text": "Grok Bot sekarang dah boleh buat panggilan telefon bagi pihak pengguna di US.\n\nPengguna kena sahkan nombor telefon dulu dan luluskan panggilan tu. Ada transkrip langsung juga masa panggilan tu dibuat!\n\nPanggilan antarabangsa pun sedang dalam rancangan \ud83d\udc40",
+            "date": "2026-12-04T21:29:15+00:00",
+            "message_id": 10265,
+            "message_key": "@testingcatalog:10265"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Anthropic's chart hides 3 unreleased models, with the top scorer at 186.3 on the capability index, compared with 179.4 for Fable 5.2. \n\n> It is a 3.8 percent lead, and the 6.9-point jump is bigger than the entire step from Opus 5.5 to Fable 5.2.\n\n> Internal dates would point to a public release around late December to January if they hold Fable 5.2's seven-week gap. \n\nSoon or not soon? \ud83d\udc40",
+            "translated_text": "Carta daripada Anthropic ada sembunyikan 3 model yang belum dilancarkan, dengan model yang paling tinggi catat 186.3 mata pada indeks keupayaan, berbanding 179.4 untuk Fable 5.2.\n\n> Ia adalah kelebihan sebanyak 3.8 peratus, dan lonjakan 6.9 mata ni lebih besar berbanding keseluruhan peningkatan dari Opus 5.5 ke Fable 5.2.\n\n> Tarikh dalaman menunjukkan pelancaran kepada umum mungkin sekitar lewat Disember hingga Januari kalau mereka kekalkan jangka masa tujuh minggu macam Fable 5.2.\n\nCepat ke tak cepat? \ud83d\udc40",
+            "date": "2026-12-04T21:08:03+00:00",
+            "message_id": 10264,
+            "message_key": "@testingcatalog:10264"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Anthropic rolling out a new look for Claude on the web**](https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/)\n\nANTHROPIC \ud83d\udd25: A new sidebar redesign is coming to Claude on the web and desktop app!\n\nIt's labeled Beta, and you can revert to the old look from the account menu.\n\n> Pinned chats stay at the top, and Scheduled gets its own pin if you have tasks set up. \n\n> New sections (Work, Saved for later, Ideas, Personal) to group chats and docs by dragging them in. \n\n> Recents shows only the last day or your last 3 chats, and the rest live in Library.\n\n> Artifacts and older chats moved to Library, Plugins and connectors moved to Explore, Projects sits above Library, and Search moved to the bottom.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "translated_text": "[**Anthropic lancarkan paparan baharu untuk Claude di web**](https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/)\n\nANTHROPIC \ud83d\udd25: Reka bentuk sidebar baharu akan tiba untuk Claude di web dan aplikasi desktop!\n\nIa dilabelkan sebagai Beta, dan anda boleh kembali kepada paparan lama melalui menu akaun.\n\n> Perbualan yang disematkan kekal di atas, dan Jadual mendapat sematan sendiri jika anda ada tetapan tugasan. \n\n> Bahagian baharu (Kerja, Disimpan untuk kemudian, Idea, Peribadi) untuk mengumpulkan perbualan dan dokumen dengan menyeretnya masuk. \n\n> Bahagian Terkini hanya memaparkan hari terakhir atau 3 perbualan terakhir anda, manakala selebihnya berada di Pustaka.\n\n> Artifacts dan perbualan lama dipindahkan ke Pustaka, Plugins dan penyambung dipindahkan ke Explore, Projects terletak di atas Pustaka, dan Carian dipindahkan ke bawah.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "date": "2026-12-04T13:54:37+00:00",
+            "message_id": 10263,
+            "message_key": "@testingcatalog:10263"
         }
     ]
 }
