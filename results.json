@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-05T13:00:43.942005",
+    "timestamp": "2026-12-05T21:16:24.896478",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38086,6 +38086,56 @@
             "date": "2026-12-05T11:49:08+00:00",
             "message_id": 10274,
             "message_key": "@testingcatalog:10274"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-05T18:09:02+00:00",
+            "message_id": 10283,
+            "message_key": "@testingcatalog:10283"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI & ANTHROPIC \ud83d\udd25\n\nA new joint statement from both AI labs covers the recent situation around cryptography findings. \n\n> \u201cThese findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.\u201d\n\nHowever, both companies are tightening their safeguards to prevent others from \u201cdeveloping new attacks on widely used cryptography\u201d.",
+            "translated_text": "OPENAI & ANTHROPIC \ud83d\udd25\n\nKenyataan rasmi bersama daripada kedua-dua makmal AI ini menyentuh tentang situasi terkini mengenai penemuan kriptografi.\n\n> \"Penemuan ini tidak menjejaskan piawaian pasca-kuantum NIST dan ia bukan ancaman serta-merta kepada orang ramai.\"\n\nWalau bagaimanapun, kedua-dua syarikat sedang memperketatkan langkah keselamatan mereka untuk menghalang pihak lain daripada \"membangunkan serangan baharu terhadap kriptografi yang meluas digunakan\".",
+            "date": "2026-12-05T18:09:01+00:00",
+            "message_id": 10282,
+            "message_key": "@testingcatalog:10282"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google tests new Flow Agent with long video creation support**](https://www.testingcatalog.com/google-tests-new-flow-agent-with-long-video-creation-support/)\n\nGOOGLE \ud83d\udd25: A new Flow Agent is being tested on Google Flow, along with an updated agent UI. \n\nThe hidden notice mentions \"A more powerful Flow Agent, full-screen chat, and long video creation.\"\n\nWill it land along with Gemini Omni Pro? \n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google sedang uji Flow Agent baru yang boleh sokong pembuatan video panjang**](https://www.testingcatalog.com/google-testing-agent-ui-flow-agent-long-video-creation/)\n\nGOOGLE \ud83d\udd25: Flow Agent baru sedang diuji pada Google Flow, bersama-sama dengan antara muka ejen yang dikemas kini. \n\nNotis tersembunyi itu menyebut \"Flow Agent yang lebih berkuasa, chat skrin penuh, dan pembuatan video panjang.\"\n\nAdakah ia akan dilancarkan bersama Gemini Omni Pro? \n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-05T15:17:19+00:00",
+            "message_id": 10281,
+            "message_key": "@testingcatalog:10281"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "EARLY RESULTS \ud83d\udd25: Anthropic's Sonnet Next and Opus Next are poised to be a major leap, especially given the creative spark in many recent outputs.\n\nThe question now is whether they'll release these models globally. If they land in December, it would be a huge win for Anthropic!\n\nSoon \ud83d\udc40\nh/t x@legit_api",
+            "translated_text": "KEPUTUSAN AWAL: Sonnet Next dan Opus Next daripada Anthropic nampak macam satu lompatan besar, terutamanya dengan hasil kreatif yang ditunjukkan baru-baru ni.\n\nPersoalannya sekarang, adakah mereka akan lancarkan model ni secara global. Kalau keluar bulan Disember ni, memang satu pencapaian besar untuk Anthropic!\n\nTak lama lagi\nh/t x@legit_api",
+            "date": "2026-12-05T14:38:41+00:00",
+            "message_id": 10280,
+            "message_key": "@testingcatalog:10280"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Anthropic tests new Opus Next and Sonnet Next checkpoints**](https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/)\n\nTesters report Anthropic's Opus Next and Sonnet Next show gains in coding, visual tasks and token efficiency during stealth trials. Results remain anecdotal, and Anthropic has announced neither model nor a release date.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "translated_text": "[**Anthropic uji titik pemeriksaan Opus Next dan Sonnet Next yang baharu**](https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/)\n\nPenguji melaporkan bahawa Opus Next dan Sonnet Next daripada Anthropic menunjukkan peningkatan dalam pengekodan, tugasan visual dan kecekapan token semasa ujian senyap. Keputusan masih berasaskan khabar angin, dan Anthropic belum mengumumkan sebarang model atau tarikh pelancaran.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "date": "2026-12-05T14:30:35+00:00",
+            "message_id": 10279,
+            "message_key": "@testingcatalog:10279"
         }
     ]
 }
