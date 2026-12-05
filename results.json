@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-05T03:24:47.671665",
+    "timestamp": "2026-12-05T13:00:43.942005",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38066,6 +38066,26 @@
             "date": "2026-12-04T22:43:48+00:00",
             "message_id": 10269,
             "message_key": "@testingcatalog:10269"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-05T11:49:08+00:00",
+            "message_id": 10275,
+            "message_key": "@testingcatalog:10275"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Meta is finally rolling out Muse Spark support to Meta Glasses in EU, along with a security update. \n\nTill now, users of Meta Glasses had to deal with Llama 4. \n\nAssuming we are about to get Muse agent in EU very soon as well!",
+            "translated_text": "Meta akhirnya mula lancarkan sokongan Muse Spark untuk Meta Glasses di EU, bersama dengan kemas kini keselamatan.\n\nSebelum ni, pengguna Meta Glasses terpaksa guna Llama 4.\n\nNampaknya kita mungkin akan dapat ejen Muse di EU tak lama lagi!",
+            "date": "2026-12-05T11:49:08+00:00",
+            "message_id": 10274,
+            "message_key": "@testingcatalog:10274"
         }
     ]
 }
