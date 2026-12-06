@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-05T21:16:24.896478",
+    "timestamp": "2026-12-06T03:00:52.084441",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38136,6 +38136,36 @@
             "date": "2026-12-05T14:30:35+00:00",
             "message_id": 10279,
             "message_key": "@testingcatalog:10279"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Alibaba is testing Wan 4.0 video model under \"Black Falcon\"**](https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/)\n\nBlack Falcon tops Higgsfield Arena amid unconfirmed claims it is Alibaba's Wan 4.0. Leaked code suggests support for 45-second 1080p videos, though its narrow lead over Seedance 2.5 remains uncertain.\n\n\ud83d\uddde #leak @testingcatalog",
+            "translated_text": "[**Alibaba sedang menguji model video Wan 4.0 di bawah nama \"Black Falcon\"**](https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/)\n\nBlack Falcon mendahului carta di Higgsfield Arena di tengah-tengah dakwaan yang belum disahkan bahawa ia adalah Wan 4.0 daripada Alibaba. Kod yang bocor mencadangkan sokongan untuk video 1080p berdurasi 45 saat, walaupun kelebihan tipisnya berbanding Seedance 2.5 masih belum pasti.\n\n\ud83d\uddde #leak @testingcatalog",
+            "date": "2026-12-05T23:57:32+00:00",
+            "message_id": 10286,
+            "message_key": "@testingcatalog:10286"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-05T22:19:06+00:00",
+            "message_id": 10285,
+            "message_key": "@testingcatalog:10285"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Antigravity usage quota has been reset for all users as it hit a 5 million weekly active users milestone! \n\nTesting time! Again \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Kuota penggunaan Antigravity untuk",
+            "date": "2026-12-05T22:19:06+00:00",
+            "message_id": 10284,
+            "message_key": "@testingcatalog:10284"
         }
     ]
 }
