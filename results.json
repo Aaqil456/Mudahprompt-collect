@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-07T03:04:24.025511",
+    "timestamp": "2026-12-07T14:49:51.897134",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38236,6 +38236,56 @@
             "date": "2026-12-06T23:31:05+00:00",
             "message_id": 10290,
             "message_key": "@testingcatalog:10290"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ANTHROPIC \ud83d\udd25: Some Claude Enterprise accounts are getting access to a new Auto model router in private beta. \n\nDoes this mean Anthropic is developing its own decision model?!\n\nFeature description \ud83d\udc40\n\n> Let Claude pick the model - Auto routes each new chat to Opus, Sonnet, or Haiku, so your members don\u2019t have to choose.\n\n> Auto is in private beta for select Claude Enterprise organizations, where admins can turn it on. To learn more, ask your admin or your Anthropic account team.\n\n> Roughly cost neutral overall, but varies by organization: In our testing, total spend across organizations came out about even, though ones that defaulted or tended to select less intelligent models tended to pay slightly more. Your cost may go up or down with your mix of work: up when Auto picks a larger model than you\u2019d normally use, down when it picks a smaller one.\n\n> Opus - Multi-step or high-stakes work, Visual design and slides, Coding, Data analysis, some other work.\n\n> Sonnet - Everyday writing and documents, Document drafting, mark-up, and contract work, Finance and accounting, Math and statistics, Actions in work tools, Web look-up and tool help, Image, video, and PDF edits.\n\n> Haiku - Short, simple tasks, Data extraction from documents, Short summaries, Labels and tags, Typo and grammar fixes, Training and learning materials, Chat.\n\n> Members can pick Opus, Sonnet, and Haiku even without role or organization entitlements. Fable and Claude Code keep their entitlements.",
+            "translated_text": "ANTHROPIC: Sebahagian akaun Claude Enterprise kini mula dapat akses kepada model *router* Auto baharu dalam beta persendirian. \n\nAdakah ini bermakna Anthropic sedang membangunkan model keputusan mereka sendiri?!\n\nPenerangan ciri:\n\n> Biar Claude pilih model - Auto menghalakan setiap chat baharu kepada Opus, Sonnet, atau Haiku, jadi ahli kumpulan anda tak perlu pening kepala nak pilih.\n\n> Auto berada dalam beta persendirian untuk organisasi Claude Enterprise terpilih, di mana admin boleh pasang fungsi ni. Untuk tahu lebih lanjut, boleh rujuk admin atau team akaun Anthropic anda.\n\n> Kos secara amnya lebih kurang sama, tapi bergantung pada organisasi: Berdasarkan ujian kami, jumlah perbelanjaan merentas organisasi adalah seimbang, walaupun organisasi yang selalunya memilih model kurang cerdik mungkin bayar sedikit lebih. Kos anda mungkin naik atau turun ikut jenis kerja anda: naik kalau Auto pilih model yang lebih besar daripada",
+            "date": "2026-12-07T12:22:19+00:00",
+            "message_id": 10301,
+            "message_key": "@testingcatalog:10301"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Anthropic tests Auto router for Claude Enterprise in private beta**](https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/)\n\nAnthropic is testing Auto in a private Enterprise beta, routing new Claude chats to Opus, Sonnet or Haiku based on the first message. Admins control access, users can switch models, and no separate routing fee applies.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "translated_text": "[**",
+            "date": "2026-12-07T12:21:46+00:00",
+            "message_id": 10300,
+            "message_key": "@testingcatalog:10300"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "A new UI design for Claude will have a dedicated toggle to switch back and forth. \n\nBesides that, the Artifact Library on Claude will have a new Artifact browser with tabs (which look like a real browser). \n\nDid you get it yet? \ud83d\udc40",
+            "translated_text": "Reka bentuk antaramuka baru untuk Claude akan ada butang khas untuk tukar balik antara paparan lama dan baru.\n\nSelain itu, Pustaka Artifact pada Claude akan ada pelayar Artifact baru yang ada tab (nampak macam pel",
+            "date": "2026-12-07T11:33:56+00:00",
+            "message_id": 10299,
+            "message_key": "@testingcatalog:10299"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Muse AI agent from Meta is now available in the EU**](https://www.testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu/)\n\nMeta's Muse personal AI agent is rolling out in the EU on iOS and Android, according to app listings and user reports. Meta has yet to confirm country coverage, euro pricing or web access, while EU regulatory talks continue.\n\n\ud83d\uddde #meta @testingcatalog",
+            "translated_text": "[**Ejen AI Muse daripada Meta kini boleh didapati di EU**](https://www.testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu/)\n\nEjen AI peribadi Muse keluaran Meta sedang",
+            "date": "2026-12-07T09:02:43+00:00",
+            "message_id": 10297,
+            "message_key": "@testingcatalog:10297"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-07T08:03:46+00:00",
+            "message_id": 10296,
+            "message_key": "@testingcatalog:10296"
         }
     ]
 }
