@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-06T21:10:41.108657",
+    "timestamp": "2026-12-07T03:04:24.025511",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38196,6 +38196,46 @@
             "date": "2026-12-06T13:32:37+00:00",
             "message_id": 10288,
             "message_key": "@testingcatalog:10288"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: GPT 6.2 Astra on Codex is reportedly routing to an upgraded version of the Astra model (Astra Next, potentially GPT 6.3 Astra) for some testers.\n\nInitial tests suggest this new model is significantly faster and more token-efficient. \n\nSoon? \ud83d\udc40\nh/t x@legit_api",
+            "translated_text": "OPENAI: GPT 6.2 Astra pada Codex dilaporkan sedang diarah kepada versi model Astra yang lebih canggih (Astra Next, mungkin GPT 6.3 Astra) untuk beberapa pengguna ujian.\n\nUjian awal menunjukkan model ini jauh lebih pantas dan lebih cekap token.\n\nAkan datang tak lama lagi? \nKredit kepada x@legit_api",
+            "date": "2026-12-07T00:37:43+00:00",
+            "message_id": 10294,
+            "message_key": "@testingcatalog:10294"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI routes some Codex users to GPT 6.3 Astra**](https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/)\n\nTesters report OpenAI is routing some Codex users to an unannounced model dubbed Astra Next, claiming 30\u201350% faster task completion and lower token use. OpenAI has not confirmed the model, its name or release plans.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI routes some Codex users to GPT 6.3 Astra**](https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/)\n\nBeberapa penguji kongsi cerita yang OpenAI sedang salurkan sebahagian pengguna Codex ke model baharu yang belum diumumkan bernama Astra Next. Model ni didakwa 30 hingga 50 peratus lebih cepat siapkan tugasan dan guna token yang lebih sedikit. OpenAI masih belum sahkan tentang model ni, namanya atau bila ia akan dilancarkan.\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-07T00:33:42+00:00",
+            "message_id": 10293,
+            "message_key": "@testingcatalog:10293"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "All 200 PixelBot avatars (Google's upcoming AI agents for Antigravity). \n\nEach has its own name, avatar, and background trait (either Ember, Ice, or Aurora). \n\nScreenshot to pick yours \ud83d\udc40",
+            "translated_text": "Semua 200 avatar PixelBot (ejen AI Google yang akan datang untuk Antigravity).\n\nSetiap satu ada nama, avatar, dan ciri latar belakang sendiri (sama ada Ember, Ice, atau Aurora).\n\nTangkap layar untuk pilih anda \ud83d\udc40",
+            "date": "2026-12-07T00:21:30+00:00",
+            "message_id": 10292,
+            "message_key": "@testingcatalog:10292"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google is working on PixelBots, new AI agents for Antigravity**](https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity/)\n\nGOOGLE \ud83d\udd25: PixelBots with custom animated avatars have been added to the latest Antigravity build. \n\n> The current build includes 200 PixelBot design variants, plus sidebar implementation logic, status animations, labels, and other details. \n\n> Earlier, Antigravity also got agent creation logic, letting users configure the agent's avatar, name, and goal. \n\n> It is still unclear whether \"PixelBots\" will remain the production name for Antigravity agents, but it seems like this solution may aim to compete with Dots, Grok Bot, and similar agents. \n\nMogg \ud83d\udc40\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google sedang membangunkan PixelBots, ejen AI baharu untuk Antigravity**](https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity/)\n\nGOOGLE \ud83d\udd25: PixelBots dengan avatar animasi tersuai telah pun dimasukkan ke dalam binaan terkini Antigravity. \n\n> Binaan semasa merangkumi 200 variasi reka bentuk PixelBot, berserta logik pelaksanaan sisi, animasi status, label, dan butiran lain. \n\n> Sebelum ini, Antigravity juga telah menerima logik penciptaan ejen, yang membolehkan pengguna menetapkan avatar, nama, dan matlamat ejen tersebut. \n\n> Masih belum pasti sama ada \"PixelBots\" akan terus menjadi nama rasmi untuk ejen Antigravity, tetapi nampaknya fungsi ini mungkin dihasilkan untuk bersaing dengan Dots, Grok Bot, dan ejen yang seumpamanya. \n\nMogg \ud83d\udc40\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-06T23:31:05+00:00",
+            "message_id": 10290,
+            "message_key": "@testingcatalog:10290"
         }
     ]
 }
