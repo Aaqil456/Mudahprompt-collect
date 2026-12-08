@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-07T14:49:51.897134",
+    "timestamp": "2026-12-08T04:02:29.535118",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38286,6 +38286,56 @@
             "date": "2026-12-07T08:03:46+00:00",
             "message_id": 10296,
             "message_key": "@testingcatalog:10296"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-08T00:20:29+00:00",
+            "message_id": 10308,
+            "message_key": "@testingcatalog:10308"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Neon Banana 3 confirmed and likely to arrive with 4K support, transparent PNGs and more! \n\nLooks like we may even get it tomorrow! \n\nSoon \ud83c\udf4c\ud83c\udf4c\ud83c\udf4c",
+            "translated_text": "GOOGLE \ud83d\udd25: Neon Banana 3 disahkan akan tiba dan kemungkinan besar ada sokongan 4K, PNG telus dan banyak lagi! \n\nNampaknya kita mungkin dapat inikan esok! \n\nTak lama lagi \ud83c\udf4c\ud83c\udf4c\ud83c\udf4c",
+            "date": "2026-12-08T00:20:29+00:00",
+            "message_id": 10307,
+            "message_key": "@testingcatalog:10307"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-07T17:41:19+00:00",
+            "message_id": 10306,
+            "message_key": "@testingcatalog:10306"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ALIBABA \ud83d\udd25: HappyWan, a new video generation model, has been announced! \n\n> HappyWan supports up to 70 omni-modal references and can generate up to 45 seconds of video in one shot. \n\n> Earlier, this model was tested under the name \"Black Falcon\" and reportedly outperformed Seedance 2.5. \n\nHappy testing time! \ud83d\udc40",
+            "translated_text": "ALIBABA: HappyWan, model penjanaan video baru, dah diumumkan! \n\n> HappyWan sokong sampai 70 rujukan omni-modal dan boleh hasilkan video hingga 45 saat dalam sekali jalan. \n\n> Sebelum ni, model ni diuji dengan nama \"Black Falcon\" dan dilaporkan mengatasi prestasi Seedance 2.5. \n\nSelamat mencuba!",
+            "date": "2026-12-07T17:41:19+00:00",
+            "message_id": 10305,
+            "message_key": "@testingcatalog:10305"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google prepares Neon Banana image generation for Antigravity**](https://www.testingcatalog.com/google-prepares-neon-banana-image-generation-for-antigravity/)\n\nGoogle's latest Antigravity build contains a hidden Neon Banana mascot and hints at native image generation. The name may relate to a Gemini 4-based model, but Google has not confirmed the feature, branding, or launch plans.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google bersedia lancar penjanaan imej Neon Banana untuk Antigravity**](https://www.testingcatalog.com/google-prepares-neon-banana-image-generation-for-antigravity/)\n\nBinaan baharu Antigravity daripada Google menyembunyikan maskot Neon Banana dan memberi bayangan tentang ciri penjanaan imej terbina dalam. Namanya mungkin dikaitkan dengan model berasaskan Gemini 4, tapi Google masih belum mengesahkan ciri, jenama, atau pelikannya.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-07T17:11:09+00:00",
+            "message_id": 10304,
+            "message_key": "@testingcatalog:10304"
         }
     ]
 }
