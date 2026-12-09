@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-08T16:18:58.087285",
+    "timestamp": "2026-12-09T02:19:15.535532",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38386,6 +38386,56 @@
             "date": "2026-12-08T15:06:15+00:00",
             "message_id": 10314,
             "message_key": "@testingcatalog:10314"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: Dots on ChatGPT are getting their own emails! \n\nThe feature is available to Pro and Business users, and in preview for Enterprise. Plus users are expected to get it later. \n\nHowever, it seems there are currently issues with email claiming due to high load. Switching to a different region via VPN or trying a different email address may help.",
+            "translated_text": "OPENAI: Fitur Dots di ChatGPT sekarang ada emel sendiri tau!\n\nFungsi ni boleh digunakan oleh pengguna Pro dan Business, serta dalam pratonton untuk Enterprise. Pengguna Plus dijangka akan dapat nanti.\n\nTapi, macam ada sedikit masalah sikit pasal nak claim emel ni sebab terlalu ramai yang",
+            "date": "2026-12-08T22:43:56+00:00",
+            "message_id": 10324,
+            "message_key": "@testingcatalog:10324"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Neon Banana is now live on Antigravity \ud83c\udf4c\n\nNeon Banana is a new Image Generator subagent that operates the Nano Banana 3 model. \n\nIt seems I need several new skills and workflows now!",
+            "translated_text": "Neon Banana kini sudah boleh guna di Antigravity \ud83c\udf4c\n\nNeon Banana ialah subagen penjana imej baharu yang menggunakan model Nano Banana 3. \n\nNampaknya saya perlu beberapa kemahiran dan cara kerja baharu sekarang!",
+            "date": "2026-12-08T21:14:48+00:00",
+            "message_id": 10323,
+            "message_key": "@testingcatalog:10323"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google launches Nano Banana 3 with layers and object editing**](https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/)\n\nGoogle launches Nano Banana 3 with object-level editing, layered SVG output, precise color and font controls, and upscaling to 8K. Rolling out across Gemini and other tools, it retains Nano Banana 2.1 pricing, starting at $0.034 per 1K image.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google lancarkan Nano Banana 3 dengan fungsi lapisan dan suntingan objek**](https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/)\n\nGoogle baru saja melancarkan Nano Banana 3 yang ada ciri suntingan peringkat objek, output SVG berlapis, kawalan warna dan fon yang tepat, serta boleh dibesarkan hingga resol",
+            "date": "2026-12-08T20:59:32+00:00",
+            "message_id": 10322,
+            "message_key": "@testingcatalog:10322"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Comics are rolling out on Gemini Notebook to Pro and Ultra users! \n\nComics feature is powered by Nano Banana 3 and let users generate comic books based on their sources. \n\nFree users will get it soon as well \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Komik kini ada di Gemini Notebook untuk pengguna Pro dan Ultra!\n\nFungsi komik ini dikuasakan oleh Nano Banana 3 dan membolehkan pengguna hasilkan buku komik berdasarkan sumber mereka.\n\nPengguna percuma pun akan dapat akses ni tak lama lagi \ud83d\udc40",
+            "date": "2026-12-08T19:02:09+00:00",
+            "message_id": 10321,
+            "message_key": "@testingcatalog:10321"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Nano Banana 3 has been officially announced and is rolling out in the Gemini app, alongside a redesigned image creation and editing experience.\n\n> Users can now select and edit individual elements on the canvas, save style packs with colors, fonts, and references, and generate up to 4 images at once, or 10 on Pro and Ultra.\n\n> It also adds transparent backgrounds, clearer text, stronger character consistency, and up to 2K resolution for Pro and Ultra subscribers.\n\nTesting time! \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Nano Banana 3 sudah diumumkan secara rasmi dan kini mula ada dalam aplikasi Gemini, bersama reka bentuk baharu untuk pengalaman buat dan edit imej.\n\n> Pengguna sekarang boleh pilih dan edit elemen tertentu pada paparan, simpan pek gaya dengan warna, font, dan rujukan, serta jana sehingga 4 imej sekali gus, atau 10 untuk langganan Pro dan Ultra.\n\n> Ciri ini juga tambah latar belakang telus, teks lebih jelas, konsistensi karakter yang lebih kuat, dan resolusi sehingga 2K untuk langganan Pro and Ultra.\n\nMasa untuk cuba! \ud83d\udc40",
+            "date": "2026-12-08T18:12:08+00:00",
+            "message_id": 10320,
+            "message_key": "@testingcatalog:10320"
         }
     ]
 }
