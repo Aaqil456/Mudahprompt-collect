@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-09T02:19:15.535532",
+    "timestamp": "2026-12-09T16:04:57.359382",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38436,6 +38436,56 @@
             "date": "2026-12-08T18:12:08+00:00",
             "message_id": 10320,
             "message_key": "@testingcatalog:10320"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Gemini Agent teaser \ud83d\udc40",
+            "translated_text": "Teaser Gemini Agent \ud83d\udc40",
+            "date": "2026-12-09T15:55:02+00:00",
+            "message_id": 10334,
+            "message_key": "@testingcatalog:10334"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google brings Gemini agent and Minis to Google Workspace**](https://www.testingcatalog.com/google-brings-gemini-agent-and-minis-to-google-workspace/)\n\nBREAKING \ud83d\udd25: Google is launching Minis, new personalized and team agents for Google Workspace!\n\nBesides that, Google Workspace users are getting a new Gemini Agent that can work inside Gmail, Docs, Chat, and Calendar. \n\n> While the Gemini agent supports you across your entire Workspace, minis are specialized agents built for a focused function, role, or ongoing project, either privately for you or shared with your team.\n\n> We are starting to roll out minis in preview, starting with team minis. Support for personal minis and multi-user collaboration for team minis across Chat, Docs, and email will follow in waves over the coming weeks.\n\nThe main question is whether Minis will arrive in consumer Gemini! \n\nWe will likely know next year \ud83d\ude01\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google brings Gemini agent and Minis to Google Workspace**](https://www.testingcatalog.com/google-brings-gemini-agent-and-minis-to-google-workspace/)\n\nBERITA TERKINI \ud83d\udd25: Google sedang melancarkan Minis, iaitu ejen baharu yang diperibadikan dan ejen pasukan untuk Google Workspace!\n\nSelain itu, pengguna Google Workspace akan mendapat Gemini Agent baharu yang boleh berfungsi di dalam Gmail, Docs, Chat, dan Calendar.\n\n> Walaupun Gemini agent menyokong anda di seluruh",
+            "date": "2026-12-09T15:51:13+00:00",
+            "message_id": 10333,
+            "message_key": "@testingcatalog:10333"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI preparing to release Dots support for Codex CLI**](https://www.testingcatalog.com/openai-preparing-to-release-dots-support-for-codex-cli/)\n\nOpenAI has added Dots to the Codex CLI Alpha code, allowing access to personal and shared AI agents via /dot and an agent command center. The feature is under development, disabled by default, and has no announced release date.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "",
+            "date": "2026-12-09T15:37:13+00:00",
+            "message_id": 10332,
+            "message_key": "@testingcatalog:10332"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-09T15:07:34+00:00",
+            "message_id": 10331,
+            "message_key": "@testingcatalog:10331"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: Dots have been added to the Codex CLI Alpha source code!\n\nUsers can access their Primary Dot with the /dot command and communicate with team Dots on business accounts. \n\nOpenAI seems to be the first lab to bring personal AI agents directly into its CLI tool. That's very cool!\n\n> Enable the under-development \"features tui_dots\" flag to use Dot from a local Codex session with a ChatGPT login. \n\n> Open your primary Dot with `/dot`, or browse and open personal and shared Dots in the agent command center.  Read and search message history, send messages with image attachments, open threaded replies, and react with emoji. \n\n> Keep the coding thread available when switching to a Dot conversation, and retain room drafts when returning to them.\n\nBig? \ud83d\udc40\ud83d\udc40\ud83d\udc40",
+            "translated_text": "OPENAI: Titik telah ditambah pada kod sumber Codex CLI Alpha!\n\nPengguna boleh mengakses Primary Dot mereka dengan arahan /dot dan berkomunikasi dengan team Dots pada akaun perniagaan. \n\nOpenAI nampaknya makmal pertama yang membawa ejen AI peribadi terus ke dalam alat CLI mereka. Memang menarik!\n\n> Aktifkan \"features tui_dots\" flag yang sedang dibangunkan untuk guna Dot dari sesi Codex tempatan dengan log masuk ChatGPT. \n\n> Buka Primary Dot anda dengan `/dot`, atau cari dan buka Dot peribadi serta berkongsi di pusat arahan ejen. Baca dan cari sejarah mesej, hantar mesej dengan lampiran gambar, buka balasan berbenang, dan beri reaksi dengan emoji. \n\n> Kekalkan benang pengekodan semasa beralih kepada perbualan Dot, dan kekalkan draf bilik apabila kembali kepadanya.\n\nBesar ke? \ud83d\udc40\ud83d\udc40\ud83d\udc40",
+            "date": "2026-12-09T15:07:33+00:00",
+            "message_id": 10330,
+            "message_key": "@testingcatalog:10330"
         }
     ]
 }
