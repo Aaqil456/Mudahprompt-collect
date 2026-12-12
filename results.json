@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-11T14:02:23.861197",
+    "timestamp": "2026-12-12T07:25:46.764299",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38606,6 +38606,56 @@
             "date": "2026-12-11T08:47:35+00:00",
             "message_id": 10355,
             "message_key": "@testingcatalog:10355"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "My whole timeline is GPT 6.3 Astra outputs \ud83d\udc40\n\nI am testing a Persistent mode at this moment. Got Pro and gave it a task to make TestingCatalog blog x1000 times better by fixing bugs, improving performance and making UI improvements. \n\nIt is also allowed to burn all my banked resets \ud83d\udd25\n\nSo far, it found 10 bugs under 5 minutes and I am about to leave it working during the night. \n\nLet's see for how long will it last \ud83d\udc40",
+            "translated_text": "Semua orang kat timeline aku asyik kongsi hasil dari GPT 6.3 Astra je \ud83d\udc40\n\nSekarang ni aku tengah cuba mod Persistent. Aku guna versi Pro dan bagi tugas kat dia untuk jadikan blog TestingCatalog x1000 kali ganda lebih hebat dengan cara betulkan bug, tingkatkan prestasi dan cantikkan UI.\n\nAku juga bagi kebenaran kat dia untuk guna semua kuota reset yang aku ada \ud83d\udd25\n\nSetakat ni, dia jumpa 10 bug dalam masa tak sampai 5 minit dan aku nak biarkan dia terus bekerja sepanjang malam ni.\n\nKita tengok sejauh mana dia boleh bertahan \ud83d\udc40",
+            "date": "2026-12-12T00:15:15+00:00",
+            "message_id": 10370,
+            "message_key": "@testingcatalog:10370"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI launches GPT-6.3 Astra with Persistent mode**](https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/)\n\nOpenAI launches GPT-6.3 Astra for coding, design and professional work, with Persistent mode for long-running tasks, native audio and video understanding, unchanged API pricing and 3x usage for Plus, Pro and Business users.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI melancarkan GPT-6.3 Astra dengan mod Berterusan (Persistent)**](https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/)\n\nOpenAI telah melancarkan GPT-6.3 Astra untuk pengekodan, reka bentuk dan kerja profesional, lengkap dengan mod Berterusan untuk tugasan yang lama, kebolehan memahami audio dan video secara langsung, harga API yang mengekalkan kadar asal serta penggunaan 3 kali ganda lebih banyak untuk pengguna Plus, Pro dan Business.\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-11T22:16:23+00:00",
+            "message_id": 10369,
+            "message_key": "@testingcatalog:10369"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-11T19:15:16+00:00",
+            "message_id": 10368,
+            "message_key": "@testingcatalog:10368"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: GPT 6.3 Astra pricing and availability!\n\nGPT\u20116.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra.\n\nIn the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).\n\nBig, for real \ud83d\udc40",
+            "translated_text": "OPENAI \ud83d\udd25: Harga dan ketersediaan GPT 6.3 Astra!\n\nGPT\u20116.3 Astra mula dilancarkan bermula hari ini dalam ChatGPT dan Codex untuk semua pengguna Plus, Pro, Business, Edu, dan Enterprise, serta dalam API sebagai gpt-6.3-astra.\n\nDalam API, harga bagi setiap juta token tidak berubah berbanding GPT-6.2 Astra ($8 untuk input, $0.40 untuk input yang dicache, dan $40 untuk output, kesemuanya per juta token).\n\nMemang besar, betul-betul terjadi \ud83d\udc40",
+            "date": "2026-12-11T19:15:16+00:00",
+            "message_id": 10367,
+            "message_key": "@testingcatalog:10367"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-11T19:06:42+00:00",
+            "message_id": 10366,
+            "message_key": "@testingcatalog:10366"
         }
     ]
 }
