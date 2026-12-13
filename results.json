@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-12T23:45:40.547601",
+    "timestamp": "2026-12-13T12:09:05.174211",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38686,6 +38686,56 @@
             "date": "2026-12-12T08:20:25+00:00",
             "message_id": 10371,
             "message_key": "@testingcatalog:10371"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-13T08:47:04+00:00",
+            "message_id": 10379,
+            "message_key": "@testingcatalog:10379"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Persistent mode on ChatGPT and Codex will get a new Sleep badge. \n\nThe built-in instructions for gpt-6.3-astra tell the model to sleep only while waiting on something outside, and to update its \u201cup next\u201d note right before it sleeps.\n\n* Normally, the badge will appear mid session, visually \n\nHard workers need to sleep \ud83d\udc40",
+            "translated_text": "Mod kekal aktif pada ChatGPT dan Codex akan dapat lencana Tidur baru.\n\nArahan terbina dalam untuk gpt-6.3-astra memberitahu model itu supaya tidur hanya semasa menunggu sesuatu di luar, dan mengemas kini nota \" seterusnya \" sebelum ia tidur.\n\n* Biasanya, lencana akan muncul di tengah sesi, secara visual\n\nPekerja keras pun perlukan masa untuk tidur \ud83d\udc40",
+            "date": "2026-12-13T08:47:04+00:00",
+            "message_id": 10378,
+            "message_key": "@testingcatalog:10378"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-13T08:05:53+00:00",
+            "message_id": 10377,
+            "message_key": "@testingcatalog:10377"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OpenAI confirmed 3x usage being a permanent setup on GPT 6.3 Astra.\n\nSo far, I am down with 20+ hours on Persistent mode and only got to 50% of my Pro 100 subscription, and 2 hoarded banked resets. \n\nFeels like a pure freedom \ud83d\udc40",
+            "translated_text": "OpenAI sahkan penggunaan 3x ni memang dah jadi tetapan kekal untuk GPT 6.3 Astra.\n\nSetakat ni, saya dah guna lebih 20 jam dalam mod Persistent dan baru habis 50% untuk langganan Pro 100 saya, siap ada 2 simpanan reset lagi.\n\nMemang terasa betul-betul bebas \ud83d\udc40",
+            "date": "2026-12-13T08:05:53+00:00",
+            "message_id": 10376,
+            "message_key": "@testingcatalog:10376"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-13T07:55:12+00:00",
+            "message_id": 10375,
+            "message_key": "@testingcatalog:10375"
         }
     ]
 }
