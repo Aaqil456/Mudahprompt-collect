@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-13T12:09:05.174211",
+    "timestamp": "2026-12-14T04:10:11.490073",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38736,6 +38736,26 @@
             "date": "2026-12-13T07:55:12+00:00",
             "message_id": 10375,
             "message_key": "@testingcatalog:10375"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ICYMI \ud83d\udc40: Claude Science is now more broadly available inside Claude.\n\n> It's no longer a standalone experience, so more organizations and users can enable the feature.\n\n> Users can run research tasks on their own compute with their own GPU cluster, so you own the work.\n\nEveryone is a scientist now \ud83e\uddea",
+            "translated_text": "Kalau korang terlepas pandang \ud83d\udc40: Claude Science sekarang dah boleh diakses dengan lebih meluas dalam Claude.\n\n> Ia bukan lagi ciri yang asing, jadi lebih banyak organisasi dan pengguna boleh aktifkan fungsi ni.\n\n> Pengguna boleh jalankan tugas kajian guna komputer sendiri dengan kluster GPU sendiri, jadi hasil kerja tu memang hak milik korang.\n\nSekarang semua orang dah boleh jadi saintis \ud83e\uddea",
+            "date": "2026-12-14T00:23:45+00:00",
+            "message_id": 10382,
+            "message_key": "@testingcatalog:10382"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Neon Banana is amazing at creating ad banners from just one image reference and a simple prompt. I guess I will be using it a lot more often now. \n\nTestingCatalog weekly newsletter will arrive in less than 2 hours, along with 11 invite codes for the new ElevenAI app!",
+            "translated_text": "Neon Banana memang hebat buat banner iklan hanya guna satu gambar rujukan dan prompt ringkas. Rasanya saya akan lebih kerap guna tool ni lepas ni. \n\nNewsletter mingguan TestingCatalog akan tiba dalam masa kurang 2 jam, lengkap dengan 11 kod jemputan untuk aplikasi baharu ElevenAI!",
+            "date": "2026-12-13T14:20:24+00:00",
+            "message_id": 10381,
+            "message_key": "@testingcatalog:10381"
         }
     ]
 }
