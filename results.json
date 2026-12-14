@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-14T04:10:11.490073",
+    "timestamp": "2026-12-14T22:01:48.017810",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38756,6 +38756,56 @@
             "date": "2026-12-13T14:20:24+00:00",
             "message_id": 10381,
             "message_key": "@testingcatalog:10381"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Claude builds custom Home Screen widgets on iOS and Android**](https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/)\n\nAnthropic\u2019s Claude now builds Home Screen widgets from text prompts, with connected app data and automatic updates. The beta is available on Pro, Max and Ultra plans for iOS 26.4 or later and Android 12 or later.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "translated_text": "[**Claude bina widget Home Screen sendiri di iOS dan Android**](https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/)\n\nClaude daripada Anthropic kini boleh membina widget Home Screen berdasarkan prompt teks, lengkap dengan data aplikasi yang bersambung dan kemas kini automatik. Versi beta ini tersedia untuk langganan Pro, Max, dan Ultra pada iOS 26.4 atau terkini dan Android 12 atau terkini.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "date": "2026-12-14T21:58:43+00:00",
+            "message_id": 10398,
+            "message_key": "@testingcatalog:10398"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI launches Skydive for real-time computer use on Mac**](https://www.testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac/)\n\nOpenAI\u2019s Skydive lets ChatGPT on macOS control desktop apps through voice or text, with live screen viewing and user override. It runs over 10 times faster than prior computer use and is rolling out to eligible Pro and Business Premium users.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI lancarkan Skydive untuk penggunaan komputer masa nyata di Mac**](https://www.testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac/)\n\nSkydive daripada OpenAI membolehkan ChatGPT pada macOS mengawal aplikasi desktop melalui suara atau teks, lengkap dengan paparan skrin langsung dan fungsi kawalan pengguna. Ia berjalan lebih 10 kali ganda lebih pantas daripada versi sebelum ini dan sedang diperkenalkan kepada pengguna Pro serta Business Premium yang layak.\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-14T21:28:32+00:00",
+            "message_id": 10397,
+            "message_key": "@testingcatalog:10397"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google launches proactive Gemini agent in the Gemini app**](https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/)\n\nGoogle\u2019s new Gemini agent handles plans, inbox updates and background errands in one conversation. Free in four countries, it connects with Google apps, while Gemini Live adds camera-based tasks and work that continues after calls.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google melancarkan ejen Gemini proaktif dalam aplikasi Gemini**](https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/)\n\nEjen Gemini baharu daripada Google ini boleh menguruskan rancangan, kemas kini emel dan pelbagai urusan latar belakang dalam satu perbualan sahaja. Percuma di empat negara, ia bersambung dengan aplikasi Google, manakala Gemini Live pula menambah fungsi tugasan berasaskan kamera dan kerja yang terus berjalan selepas panggilan tamat.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-14T21:27:02+00:00",
+            "message_id": 10396,
+            "message_key": "@testingcatalog:10396"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**DeepSeek releases V4.1-Flash-1214 with better computer use**](https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/)\n\nDeepSeek-V4.1-Flash-1214 brings faster parallel tool calls, desktop automation and stronger coding capabilities. Available on web, app and API, it offers MIT-licensed open weights and a 1M-token context, with pricing unchanged.\n\n\ud83d\uddde #deepseek @testingcatalog",
+            "translated_text": "[**DeepSeek lancarkan V4.1-Flash-1214 dengan keupayaan guna komputer yang lebih baik**](https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/)\n\nDeepSeek-V4.1-Flash-1214 membawakan panggilan alat selari yang lebih pantas, automasi desktop dan keupayaan pengekodan yang lebih kukuh. Tersedia di web, aplikasi dan API, ia menawarkan model terbuka berlesen MIT dan konteks 1 juta token, dengan harga yang kekal sama.\n\n\ud83d\uddde #deepseek @testingcatalog",
+            "date": "2026-12-14T21:03:40+00:00",
+            "message_id": 10395,
+            "message_key": "@testingcatalog:10395"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "BREAKING \ud83d\udd25: OpenAI launched Skydive, an agent in the ChatGPT Mac app that drives your desktop as you talk or type!\n\n> The model streams your screen nonstop instead of snapping screenshots, so an average OSWorld task takes ~2 min, down from 11.\n\n> Available now for Pro (minus EEA, UK and Switzerland) and Business Premium worldwide. \n\nWindows later \ud83d\udc40",
+            "translated_text": "TERKINI \ud83d\udd25: OpenAI baru lancar Skydive, satu ejen dalam aplikasi ChatGPT Mac yang boleh kawal desktop anda semasa anda bercakap atau taip!\n\n> Model ni strim skrin anda secara langsung tanpa henti dan bukannya ambil tangkapan skrin, jadi purata tugasan OSWorld ambil masa lebih kurang 2 minit sahaja, turun daripada 11 minit sebelum ni.\n\n> Dah boleh guna sekarang untuk pengguna Pro (kecuali EEA, UK dan Switzerland) serta Business Premium di seluruh dunia. \n\nVersi Windows menyusul nanti \ud83d\udc40",
+            "date": "2026-12-14T19:20:30+00:00",
+            "message_id": 10394,
+            "message_key": "@testingcatalog:10394"
         }
     ]
 }
