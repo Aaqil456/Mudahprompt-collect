@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-14T22:01:48.017810",
+    "timestamp": "2026-12-15T16:27:40.498091",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38806,6 +38806,56 @@
             "date": "2026-12-14T19:20:30+00:00",
             "message_id": 10394,
             "message_key": "@testingcatalog:10394"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ICYMI \ud83d\udc40: Codex CLI sessions now show up in the ChatGPT desktop app automatically.\n\nSeems like it's one of the perks we're gonna be getting after the merge of both ChatGPT and Codex.\n\nA good QOL improvement \ud83d\udd25",
+            "translated_text": "Kalau terlepas pandang \ud83d\udc40: Sesi Codex CLI sekarang akan terus muncul secara automatik dalam aplikasi desktop ChatGPT.\n\nNampaknya ini salah satu kelebihan yang kita dapat selepas penggabungan ChatGPT dan Codex.\n\nSatu peningkatan kualiti hidup yang bagus \ud83d\udd25",
+            "date": "2026-12-15T15:21:12+00:00",
+            "message_id": 10409,
+            "message_key": "@testingcatalog:10409"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 15**\n\n\ud83d\udd25 **OPENAI**\n\u2022 Skydive lets ChatGPT on Mac control your computer by voice or text, rolling out to Pro and Business Premium.\n\u2022 ChatGPT merged Chat and Work into one experience, and ChatGPT and Codex now share one usage allowance.\n\u2022 OpenAI won't pursue full RSI and renamed its RSI team to Research Intelligence.\n\u2022 \ud83d\udc40 A gpt-6.3-astra-law model surfaced in OpenAI's API spec (via aitrackerbot).\n\n\ud83d\udd25 **GOOGLE**\n\u2022 The new Gemini agent runs as one continuous, proactive thread, rolling out free in the US, Canada, Australia and South Korea.\n\u2022 Next-gen Gemini Live can now run several tasks in the background while you keep talking.\n\u2022 Stitch now runs on the latest Gemini 4 models.\n\u2022 \ud83d\udc40 Gemini Notebook is preparing Immersive Audio Overviews with background music and video downloads with captions.\n\u2022 \ud83d\udc40 Lyria 4 and Gemini Decision 2 showed up on the Google Cloud quotas page.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Claude can now build Home Screen widgets from prompts, in beta on iOS and Android for Pro, Max and Ultra.\n\u2022 Claude Design is now built into Claude, and the separate /design site has closed.\n\u2022 /eval-builder in Claude Code turns your past pull requests into code review evals.\n\u2022 Auto-compact now runs in the background in local Claude Code sessions.\n\u2022 Auto, a model router in beta, is now available to eligible Claude Enterprise admins.\n\u2022 Up to 303 million Anthropic shares become eligible for sale today as the IPO lockup expires.\n\n\ud83d\udd25 **DEEPSEEK**\n\u2022 DeepSeek-V4.1-Flash-1214 is live with stronger agentic skills and now tops open models on Arena's WebDev leaderboard.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Grok Bot can now build and deploy web apps with hosting, a database and user sign-in built in.\n\n\ud83d\udd25 **META**\n\u2022 \ud83d\udc40 Muse is getting the ability to join video calls, plus multiplayer games and video editing.\n\u2022 \ud83d\udc40 Threads is working on Muse-powered moderation, Daily Recap and Weekly Insights (via wongmjane).\n\n\ud83d\udd25 **CLOUDFLARE**\n\u2022 Cloudflare signed a seven-year $8.6B+ deal to supply CPU compute and cloud services to an unnamed leading US AI lab.\n\u2022 Cloudflare Everywhere lets select organizations run Cloudflare's platform in their own data centers.\n\n\ud83d\udd25 **KLING**\n\u2022 Kling 4.5 Preview is out for subscribers with 45-second single-shot clips, plus API, MCP and CLI access for select developers.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 GitHub's package firewall now supports Python packages.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Gemini 4 Carbon is now available on the Perplexity Orchestrator API.\n\u2022 Perplexity says revenue grew 4.5x year over year and its last round closed at a $35B valuation.\n\n\ud83d\udd25 **RUNWAY**\n\u2022 Runway Agent added Swap, which replaces any character, object or location in a scene.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 Obsidian is now an official ClawHub plugin, with 7 skills for notes, Bases and Canvas files.\n\n\ud83d\udd25 **ARTIFICIAL ANALYSIS**\n\u2022 The stealth Kung Fu Santa Preview turned out to be PixVerse V7, now #1 on Artificial Analysis text-to-video with audio.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 15 Dis**\n\n\ud83d\udd25 **OPENAI**\n\u2022 Skydive membolehkan ChatGPT pada Mac mengawal komputer anda melalui suara atau teks, sedang dilepaskan kepada pengguna Pro dan Business Premium.\n\u2022 ChatGPT menggabungkan Chat dan Work menjadi satu pengalaman, dan ChatGPT serta Codex kini berkongsi satu kuota penggunaan.\n\u2022 OpenAI tidak akan meneruskan RSI penuh dan menamakan semula pasukan RSI mereka kepada Research Intelligence.\n\u2022 \ud83d\udc40 Model gpt-6.3-astra-law dikesan dalam spesifikasi API OpenAI (melalui aitrackerbot).\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Ejen Gemini baharu berjalan sebagai satu aliran berterusan dan proaktif, kini dilancarkan secara percuma di AS, Kanada, Australia dan Korea Selatan.\n\u2022 Gemini Live generasi seterusnya kini boleh menjalankan beberapa tugasan di latar belakang semasa anda terus bercakap.\n\u2022 Stitch kini berjalan pada model Gemini 4 terkini.\n\u2022 \ud83d\udc40 Gemini Notebook sedang menyediakan Immersive Audio Overviews dengan muzik latar belakang dan muat turun video berserta kapsyen.\n\u2022 \ud83d\udc40 Lyria 4 dan Gemini Decision 2 muncul pada halaman kuota Google Cloud.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Claude kini boleh membina widget Skrin Utama daripada arahan teks, dalam versi beta pada iOS dan Android untuk pelan Pro, Max dan Ultra.\n\u2022 Claude Design kini disepadukan terus ke dalam Claude, dan laman web /design yang asing telah ditutup.\n\u2022 /eval-builder dalam Claude Code menukarkan pull request lepas anda kepada penilaian semakan kod.\n\u2022 Auto-compact kini berjalan di latar belakang dalam sesi tempatan Claude Code.\n\u2022 Auto, sistem penghala model dalam beta, kini tersedia kepada pentadbir Claude Enterprise yang layak.\n\u2022 Sehingga 303 juta saham Anthropic layak dijual hari ini apabila tempoh kunci keluar IPO tamat.\n\n\ud83d\udd25 **DEEPSEEK**\n\u2022 DeepSeek-V4.1-Flash-1214 sudah dilancarkan dengan kemahiran ejen yang lebih kuat dan kini mendahului model terbuka di carta pendahulu WebDev Arena.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Grok Bot kini boleh membina dan melancarkan aplikasi web lengkap dengan pengehosan, pangkalan data dan sistem log masuk pengguna terbina dalam.\n\n\ud83d\udd25 **META**\n\u2022 \ud83d\udc40 Muse bakal mempunyai kebolehan menyertai panggilan video, di samping permainan berbilang pemain dan penyuntingan video.\n\u2022 \ud83d\udc40 Threads sedang membangunkan sistem moderasi berkuasa Muse, Daily Recap dan Weekly Insights (melalui wongmjane).\n\n\ud83d\udd25 **CLOUDFLARE**\n\u2022 Cloudflare menandatangani perjanjian tujuh tahun bernilai lebih $8.6B untuk membekalkan pengkomputeran CPU dan perkhidmatan awan kepada sebuah makmal AI terkemuka di AS yang tidak dinamakan.\n\u2022 Cloudflare Everywhere membolehkan organisasi terpilih menjalankan platform Cloudflare di pusat data mereka sendiri.\n\n\ud83d\udd25 **KLING**\n\u2022 Kling 4.5 Preview sudah dikeluarkan untuk pelanggan dengan klip syot tunggal berdurasi 45 saat, berserta akses API, MCP dan CLI untuk pembangun terpilih.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 Firewall pakej GitHub kini menyokong pakej Python.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Gemini 4 Carbon kini tersedia pada API Perplexity Orchestrator.\n\u2022 Perplexity menyatakan hasil pendapatan meningkat sebanyak 4.5 kali ganda tahun ke tahun dan pusingan pendanaan terakhirnya ditutup pada penilaian $35B.\n\n\ud83d\udd25 **RUNWAY**\n\u2022 Runway Agent menambah ciri Swap, yang menggantikan mana-mana watak, objek atau lokasi dalam sesuatu babak.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 Obsidian kini menjadi plugin rasmi ClawHub, lengkap dengan 7 kemahiran untuk nota, fail Bases dan Canvas.\n\n\ud83d\udd25 **ARTIFICIAL ANALYSIS**\n\u2022 Pratonton sulit Kung Fu Santa rupanya adalah PixVerse V7, yang kini menduduki tangga #1 untuk kategori teks ke video dengan audio di Artificial Analysis.",
+            "date": "2026-12-15T08:50:52+00:00",
+            "message_id": 10408,
+            "message_key": "@testingcatalog:10408"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google prepares Lyria 4 music model and Gemini Decision 2**](https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2/)\n\nGoogle's unannounced Lyria 4 and Gemini Decision 2 appeared on its Cloud quota page. Lyria 4 may power background music in Gemini Notebook's upcoming Immersive Audio Overviews; Decision 2's changes remain unknown.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google prepares Lyria 4 music model and Gemini Decision 2**](https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2/)\n\nModel muzik Lyria 4 dan Gemini Decision 2 daripada Google yang belum diumumkan telah dikesan pada halaman kuota Cloud mereka. Lyria 4 mungkin menggerakkan muzik latar belakang untuk ciri Immersive Audio Overviews yang bakal tiba di Gemini Notebook; manakala perubahan untuk Decision 2 masih belum diketahui.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-15T08:41:20+00:00",
+            "message_id": 10407,
+            "message_key": "@testingcatalog:10407"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-15T06:27:26+00:00",
+            "message_id": 10406,
+            "message_key": "@testingcatalog:10406"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Google is preparing to release Lyria 4, a music generation model, along with a new Gemini Decision 2 model. \n\n> Both models showed up on the Google Cloud Platform Quotas page. \n\n> Earlier, the Gemini Notebook team teased a new Immersive Audio Overviews feature, expected to arrive in Gemini Notebook soon. \n\n> This feature is adding background music to Audio Overviews, likely powered by the Lyria 4 model. \n\nMusic testing soon \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Google sedang bersiap sedia untuk melancarkan Lyria 4, iaitu model penjanaan muzik, bersama-sama dengan model Gemini Decision 2 yang baharu.\n\n> Kedua-dua model ni muncul di halaman Quotas Google Cloud Platform.\n\n> Sebelum ni, pasukan Gemini Notebook ada beri bayangan tentang ciri Immersive Audio Overviews baharu, yang dijangka akan tiba ke Gemini Notebook tak lama lagi.\n\n> Ciri ni akan menambah muzik latar belakang pada Audio Overviews, yang mungkin dikuasakan oleh model Lyria 4.\n\nUjian muzik akan bermula tak lama lagi \ud83d\udc40",
+            "date": "2026-12-15T06:27:26+00:00",
+            "message_id": 10405,
+            "message_key": "@testingcatalog:10405"
         }
     ]
 }
