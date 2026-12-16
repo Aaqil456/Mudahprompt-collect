@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-15T16:27:40.498091",
+    "timestamp": "2026-12-16T07:54:15.513054",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38856,6 +38856,56 @@
             "date": "2026-12-15T06:27:26+00:00",
             "message_id": 10405,
             "message_key": "@testingcatalog:10405"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-16T00:24:30+00:00",
+            "message_id": 10418,
+            "message_key": "@testingcatalog:10418"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: ChatGPT Plus users now can claim Dot email addresses! \n\nAdditionally, Dots now can send emails on user\u2019s behalf on Plus, Pro, and Business plans.\n\nIt has been a killer feature on Muse so far. I can\u2019t imagine dealing with support emails on my own anymore, without delegating it to my AI agent.",
+            "translated_text": "OPENAI \ud83d\udd25: Pengguna ChatGPT Plus sekarang dah boleh tuntut alamat emel Dot! \n\nSelain itu, Dots sekarang boleh hantar emel bagi pihak pengguna untuk pelan Plus, Pro, dan Business.\n\nIa memang ciri yang hebat pada Muse setakat ni. Saya tak dapat bayangkan lagi nak uruskan emel sokongan sendiri tanpa serahkannya pada ejen AI saya.",
+            "date": "2026-12-16T00:24:30+00:00",
+            "message_id": 10417,
+            "message_key": "@testingcatalog:10417"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Gemini Decision 2 is now available on APIs at $0.10 per 1M input tokens and $0 for output tokens. \n\n> Gemini Decision 2 ties for #1 on the Artificial Analysis Decision Index and sits on the Pareto frontier for capability vs. Time per Task. \n\nDecision time \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Gemini Decision 2 sekarang dah ada di API dengan harga $0.10 untuk setiap 1 juta token input dan $0 untuk token output.\n\n> Gemini Decision 2 berkongsi tempat #1 di Artificial Analysis Decision Index dan berada di barisan hadapan Pareto untuk aspek keupayaan berbanding masa bagi setiap tugasan.\n\nMasa untuk buat keputusan \ud83d\udc40",
+            "date": "2026-12-15T23:30:56+00:00",
+            "message_id": 10416,
+            "message_key": "@testingcatalog:10416"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ANTHROPIC \ud83d\udd25: Claude Code now supports voice conversations! \n\nThe feature is available in beta for Pro, Max, Ultra, and Team plans, on desktop and web.\n\nRage prompting enabled \ud83d\udc40",
+            "translated_text": "ANTHROPIC: Claude Code sekarang dah sokong perbualan suara!\n\nCiri ni ada dalam versi beta untuk pelan Pro, Max, Ultra, dan Team, dekat komputer dan web.\n\nRage prompting pun dah diaktifkan.",
+            "date": "2026-12-15T22:21:59+00:00",
+            "message_id": 10415,
+            "message_key": "@testingcatalog:10415"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Immersive Audio Overviews are now available on Gemini Notebook! \n\nImmersive Audio Overviews can contain cover music and sound effects. Users can also adjust these details in granular detail via a Custom prompt. \n\nTest it \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Immersive Audio Overviews kini ada di Gemini Notebook!\n\nImmersive Audio Overviews boleh ada muzik latar dan kesan bunyi. Pengguna juga boleh ubah semua detail ni guna Custom prompt.\n\nJom try \ud83d\udc40",
+            "date": "2026-12-15T21:05:51+00:00",
+            "message_id": 10414,
+            "message_key": "@testingcatalog:10414"
         }
     ]
 }
