@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-17T19:35:01.126516",
+    "timestamp": "2026-12-17T23:24:11.388662",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39086,6 +39086,56 @@
             "date": "2026-12-17T17:18:42+00:00",
             "message_id": 10457,
             "message_key": "@testingcatalog:10457"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-17T22:22:09+00:00",
+            "message_id": 10467,
+            "message_key": "@testingcatalog:10467"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: We may expect a new image model to land on ChatGPT very soon!\n\n> OpenAI account reposted \"This is not a screenshot\" post on X that they published right before GPT Image 2 release. \n\n> Earlier this week, ChatGPT got a hidden functionality to allow users showcasing images generated on ChatGPT on their public profile. \n\nGPT Image 3 on Arena soon? \ud83d\udc40",
+            "translated_text": "OPENAI \ud83d\udd25: Kita mungkin boleh jangka model imej baharu akan masuk ke ChatGPT tak lama lagi!\n\n> Akaun OpenAI telah kongsi semula hantaran \"Ini bukan tangkapan skrin\" di X yang mereka terbitkan sejurus sebelum pelancaran GPT Image 2. \n\n> Awal minggu ini, ChatGPT mendapat fungsi tersembunyi yang membolehkan pengguna mempamerkan imej yang dijana pada ChatGPT di profil awam mereka. \n\nGPT Image 3 di Arena akan tiba tidak lama lagi? \ud83d\udc40",
+            "date": "2026-12-17T22:22:09+00:00",
+            "message_id": 10466,
+            "message_key": "@testingcatalog:10466"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-17T22:08:23+00:00",
+            "message_id": 10465,
+            "message_key": "@testingcatalog:10465"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "THINKING MACHINES \ud83d\udd25: The secretive AI lab from OpenAI's CTO left a big easter egg in their new launch video.\n\n> At the end of the video, a researcher puts on a small metallic ear device and uses it to talk to the computer.\n\n> The device looks very similar to the one worn by Joe Gebbia.\n\n> \"In this demo we used Dime headphones\".\n\nThinking Machines hardware? \ud83d\udc40",
+            "translated_text": "THINKING MACHINES \ud83d\udd25: Makmal AI rahsia dari CTO OpenAI tinggalkan satu easter egg besar dalam video pelancaran baharu mereka.\n\n> Pada hujung video, seorang penyelidik memakai peranti telinga logam kecil dan menggunakannya untuk bercakap dengan komputer.\n\n> Peranti itu kelihatan sangat mirip dengan yang dipakai oleh Joe Gebbia.\n\n> \"Dalam demo ini kami menggunakan fon kepala Dime\".\n\nPeranti Thinking Machines? \ud83d\udc40",
+            "date": "2026-12-17T22:08:22+00:00",
+            "message_id": 10464,
+            "message_key": "@testingcatalog:10464"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Thinking Machines opens Inkling Interaction playground**](https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/)\n\nTHINKING MACHINES \ud83d\udd25: Thinking Machines Lab rolled out Inkling Interaction, a live multimodal model built to work alongside you in real time!\n\n> It stays active to track what you look at, say and work on, deciding on its own when to speak up or stay quiet.\n\n> While staying in the conversation, it can spin off side tasks to search or build and pull the results back in.\n\nLive in the US playground today \ud83d\udc40\n\n\ud83d\uddde #thinkingmachines @testingcatalog",
+            "translated_text": "[**Thinking Machines opens Inkling Interaction playground**](https://www.testingcatalog.com/testingmachines-opens-inkling-interaction-playground/)\n\nTHINKING MACHINES \ud83d\udd25: Thinking Machines Lab baru saja lancarkan Inkling Interaction, model multimodal langsung yang direka untuk bekerja bersama anda secara langsung!\n\n> Ia terus aktif untuk mengesan apa yang anda tengok, cakap dan buat, serta tentukan sendiri bila masanya untuk bersuara atau diam.\n\n> Sambil berbual, ia juga boleh buat tugasan lain di belakang tabir seperti mencari maklumat atau membina sesuatu, dan terus bawa hasilnya kembali kepada anda.\n\nSudah boleh dicuba di platform ujian Amerika Syarikat hari ini \ud83d\udc40\n\n\ud83d\uddde #thinkingmachines @testingcatalog",
+            "date": "2026-12-17T22:02:37+00:00",
+            "message_id": 10463,
+            "message_key": "@testingcatalog:10463"
         }
     ]
 }
