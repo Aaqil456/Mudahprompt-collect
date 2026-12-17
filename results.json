@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-16T18:42:17.047007",
+    "timestamp": "2026-12-17T00:46:38.877045",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -38956,6 +38956,56 @@
             "date": "2026-12-16T13:04:47+00:00",
             "message_id": 10423,
             "message_key": "@testingcatalog:10423"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**ElevenLabs launches ElevenCreative MCP for ChatGPT**](https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt/)\n\nElevenLabs\u2019 ElevenCreative MCP brings music, sound effects, voices, and images into ChatGPT for app and game development. Generated assets remain editable in ElevenLabs Flow, with account sign-in and no API keys required.\n\n\ud83d\uddde #sponsored @testingcatalog",
+            "translated_text": "[**ElevenLabs melancarkan ElevenCreative MCP untuk ChatGPT**](https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt/)\n\nElevenLabs ElevenCreative MCP membawakan muzik, kesan bunyi, suara, dan imej ke dalam ChatGPT untuk pembangunan aplikasi dan permainan. Aset yang dijana kekal boleh disunting dalam ElevenLabs Flow, dengan log masuk akaun dan tiada kunci API diperlukan.\n\n\ud83d\uddde #sponsored @testingcatalog",
+            "date": "2026-12-17T00:12:22+00:00",
+            "message_id": 10441,
+            "message_key": "@testingcatalog:10441"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI prepares model preview waitlist under Trusted Access**](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)\n\nOpenAI is preparing a free Codex model preview waitlist in ChatGPT\u2019s Trusted Access settings. Invited applicants need a paid plan, Persona ID verification and a short questionnaire; approved previews appear in the Codex model picker.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI sediakan senarai tunggu pratonton model di bawah Trusted Access**](https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/)\n\nOpenAI sedang menyediakan senarai tunggu percuma untuk pratonton model Codex dalam tetapan Trusted Access ChatGPT. Pemohon yang diundang memerlukan pelan berbayar, pengesahan Persona ID dan soal selidik ringkas; pratonton yang diluluskan akan muncul dalam pilihan model Codex.\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-17T00:00:59+00:00",
+            "message_id": 10440,
+            "message_key": "@testingcatalog:10440"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google releases Gemini Live Duplex 1 and Gemini Live 1**](https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/)\n\nGoogle launched Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video. Duplex can see, listen and speak simultaneously, while Live 1 supports over 70 languages. Both are available in Google AI Studio.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google lancarkan Gemini Live Duplex 1 dan Gemini Live 1**](https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/)\n\nGoogle baru saja lancarkan Gemini Live 1 dan Gemini Live Duplex 1 untuk ciri suara dan video masa nyata. Versi Duplex boleh melihat, mendengar dan bercakap serentak, manakala Live 1 menyokong lebih 70 bahasa. Kedua-duanya sudah tersedia di Google AI Studio.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-16T23:52:27+00:00",
+            "message_id": 10439,
+            "message_key": "@testingcatalog:10439"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Native audio dictation support is coming to Antigravity. \n\n> A new toggle was added to the settings menu, letting Gemini hear the original audio when enabled.\n\n> \"Send the recorded audio clip alongside unedited dictated text for Gemini models.\"\n\nA good addition for vibe coding \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Sokongan imlak audio asal akan tiba di Antigravity. \n\n> Satu suis baharu telah ditambah pada menu tetapan, membolehkan Gemini mendengar audio asal apabila diaktifkan.\n\n> \"Hantar klip audio yang dirakam bersama teks imlak yang tidak disunting untuk model Gemini.\"\n\nTambahan yang bagus untuk vibe coding \ud83d\udc40",
+            "date": "2026-12-16T23:17:48+00:00",
+            "message_id": 10438,
+            "message_key": "@testingcatalog:10438"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Both Muse Image 2 and Muse video 2 are very very good models and users can already access them via their Muse apps. \n\nA \u201ccyberpunk hacker robot\u201d test \ud83d\udc40",
+            "translated_text": "Kedua-dua model Muse Image 2 dan Muse video 2 ni memang sangat bagus, dan pengguna dah boleh guna terus melalui aplikasi Muse mereka. \n\nUjian \"cyberpunk hacker robot\" \ud83d\udc40",
+            "date": "2026-12-16T23:12:03+00:00",
+            "message_id": 10437,
+            "message_key": "@testingcatalog:10437"
         }
     ]
 }
