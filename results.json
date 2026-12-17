@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-17T14:03:57.493447",
+    "timestamp": "2026-12-17T19:35:01.126516",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39036,6 +39036,56 @@
             "date": "2026-12-17T09:48:43+00:00",
             "message_id": 10442,
             "message_key": "@testingcatalog:10442"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Perplexity launched Perplexity for Engineering, a coding agent that runs on a local machine, remote servers, and the cloud.\n\n> Users can link laptops, workstations and Linux or GPU servers to the Mac app and CLI, and bring over SSH configs, skills, MCPs and sessions from Claude Code, Codex and Cursor.\n\n> Models can be swapped during a session or paired up so one writes the code and the other checks it, while Teammates carry on with long tasks after you close the laptop.\n\n> Perplexity CLI takes 1st place on the Artificial Analysis Coding Agent Index with a score of 60.2.\n\n> Live now for Pro, Max, and self-serve Enterprise users on Mac and Linux.\n\nA new harness \ud83d\udc40",
+            "translated_text": "Perplexity lancarkan Perplexity for Engineering, iaitu ejen pengekodan yang boleh jalan dekat komputer tempatan, pelayan jauh, dan cloud.\n\n> Pengguna boleh sambungkan laptop, workstation, atau pelayan Linux/GPU ke aplikasi Mac dan CLI, serta bawa masuk tetapan SSH, kemahiran, MCP, dan sesi daripada Claude Code, Codex, dan Cursor.\n\n> Model boleh ditukar masa sesi tengah jalan atau dipasangkan bersama supaya satu tulis kod dan satu lagi semak, manakala Teammates boleh teruskan tugas panjang walaupun lepas anda tutup laptop.\n\n> Perplexity CLI pegang tempat pertama dalam Artificial Analysis Coding Agent Index dengan skor 60.2.\n\n> Dah boleh guna sekarang untuk pengguna Pro, Max, dan Enterprise layan diri di Mac dan Linux.\n\nSatu alat baharu \ud83d\udc40",
+            "date": "2026-12-17T18:58:13+00:00",
+            "message_id": 10461,
+            "message_key": "@testingcatalog:10461"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Meta releases Muse Realtime Voice for developers**](https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/)\n\nMeta launched Muse Realtime Voice for developer agents at $0.02 per minute via its API, LiveKit and Pipecat. It offers 200+ voices, customizable personas and delegation to existing backends for reasoning and actions.\n\n\ud83d\uddde #meta @testingcatalog",
+            "translated_text": "[**Meta lancarkan Muse Realtime Voice untuk pembangun**](https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/)\n\nMeta lancarkan Muse Realtime Voice untuk ejen pembangun pada harga $0.02 seminit melalui API, LiveKit dan Pipecat. Ia menawarkan lebih 200 suara, persona boleh suai dan sambungan kepada sistem sedia ada untuk pemprosesan dan tindakan.\n\n\ud83d\uddde #meta @testingcatalog",
+            "date": "2026-12-17T18:10:30+00:00",
+            "message_id": 10460,
+            "message_key": "@testingcatalog:10460"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-17T18:02:53+00:00",
+            "message_id": 10459,
+            "message_key": "@testingcatalog:10459"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "META \ud83d\udd25: \"muse-realtime-voice-1.0\" is now available on Meta APIs. Looks like Meta is getting a new Realtime Voice model!\n\nPricing - $0.02/min\n\nMeta is on a streak \ud83d\udc40",
+            "translated_text": "META \ud83d\udd25: \"muse-realtime-voice-1.0\" sekarang dah ada kat Meta APIs. Macam Meta nak ada model Suara Masa Nyata yang baru!\n\nHarga - $0.02/minit\n\nMeta memang tengah rancak sekarang \ud83d\udc40",
+            "date": "2026-12-17T18:02:53+00:00",
+            "message_id": 10458,
+            "message_key": "@testingcatalog:10458"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI tests phone calling for ChatGPT dots with small group**](https://www.testingcatalog.com/openai-prepares-verified-caller-id-for-chatgpt-dots-calls/)\n\nOpenAI is reportedly testing phone calling feature for Dots with a small group of users. \n\nIn the latest build, a new option to verify your phone number via an SMS has been added. Seems like this one will get released pretty soon! \n\nFeature gaps \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI sedang uji panggilan telefon untuk ChatGPT dots dengan kumpulan kecil**](https://www.testingcatalog.com/openai-prepares-verified-caller-id-for-chatgpt-dots-calls/)\n\nOpenAI dilaporkan sedang menguji ciri panggilan telefon untuk Dots dengan sekumpulan kecil pengguna.\n\nDalam versi terkini, satu pilihan baharu untuk sahkan nombor telefon melalui SMS telah pun dimasukkan. Nampaknya ciri ni akan dilancarkan tidak lama lagi!\n\nKekurangan ciri \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-17T17:18:42+00:00",
+            "message_id": 10457,
+            "message_key": "@testingcatalog:10457"
         }
     ]
 }
