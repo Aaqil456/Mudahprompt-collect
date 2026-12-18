@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-18T04:24:30.073546",
+    "timestamp": "2026-12-18T10:58:23.917197",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39146,6 +39146,56 @@
             "date": "2026-12-18T00:00:03+00:00",
             "message_id": 10468,
             "message_key": "@testingcatalog:10468"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 18**\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral released open-weight Mistral 5 Nano (95B/7B active) and Flash (422B/24B active), aka NemoChonks, on API and Mistral Vibe.\n\u2022 Mistral 5 Flash scored 40 on the Artificial Analysis Intelligence Index, leading open-weight models outside China.\n\u2022 Mistral Studio Workflows reached general availability on the Mistral API.\n\n\ud83d\udd25 **THINKING MACHINES**\n\u2022 Thinking Machines Lab launched Inkling Interaction, a live multimodal collaborator, in its US playground.\n\u2022 Its launch video teased metallic \"Dime headphones\" ear hardware used to talk to a computer.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity launched Perplexity for Engineering, a coding agent spanning local machines, remote servers, and the cloud.\n\u2022 Perplexity CLI tied GitHub Copilot Fusion for #1 on the Artificial Analysis Coding Agent Index at 60.\n\u2022 Perplexity is considering moving its IPO forward to 2027, CEO Aravind Srinivas told CNBC.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Claude added \"quick write\" beta dictation on desktop, plus live spoken translation beta on iOS and Android.\n\u2022 Claude Sheets, Claude Whiteboards, Claude Motion, and Claude Data live sharing are now generally available.\n\u2022 Claude Code on desktop can now reply to messages mid-task without interrupting ongoing work.\n\u2022 Claude now lets Free, Pro, and Max users connect multiple Google accounts in one chat.\n\u2022 Claude Duet now supports CarPlay for voice questions and note drafting while driving.\n\n\ud83d\udd25 **OPENAI**\n\u2022 ChatGPT dots rolled out on Apple Watch, gained iPhone app connections, and added a Mac menu bar shortcut.\n\u2022 \ud83d\udc40 OpenAI is testing a new Luna model codenamed kiro-alpha with close partners (via to_zix).\n\u2022 OpenAI teased a new image model by reposting its pre-GPT Image 2 \"This is not a screenshot\" post.\n\u2022 \ud83d\udc40 ChatGPT is adding profile image showcases and preparing a Startups Hub for claiming API and Codex credits.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 \ud83d\udc40 Gemini 4 Helium appeared in Google Cloud Platform SKUs after surfacing in Antigravity builds (via AiBattle_).\n\u2022 Antigravity rolled out voice dictation, Live Voice on web, sidebar Remote Control, and v2.42.0.\n\u2022 Nano Banana 3 is live in NotebookLM for slides and infographics, and on Pillowfort across 63 new countries.\n\u2022 Google DeepMind released EmbeddingGemma for Biomedicine, a new open model built on Gemma 4.\n\u2022 The Google Finance app officially launched on iOS with AI portfolio insights.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Elon Musk outlined Grok 4.8 next week, looped Grok 4.9 in 3\u20134 weeks, and a 3.6T training run Dec 24.\n\u2022 Grok Bot 1.12.1 rolled out with live PR cards and 3D cross-sections, after adding 150+ connectors this month.\n\u2022 \ud83d\udc40 Grok Bot is testing a Max mode switch and team Tasks tracking (via alexmichael).\n\n\ud83d\udd25 **META**\n\u2022 Muse Realtime Voice is now available to developers via the Meta Model API.\n\u2022 Meta plans to launch Muse for Enterprise in the first half of 2027, per The Information.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 GitHub Actions agentic workflows are generally available, and GitHub Copilot in the cloud now supports dotfiles.\n\u2022 Microsoft 365 Copilot ended September with about 38 million paid seats, up 15% from June, per The Information.\n\n\ud83d\udd25 **OPENROUTER**\n\u2022 OpenRouter processed 3.2 quadrillion tokens in 2026 across 956 models and 128 providers, up 27x, and launched Universe recaps.\n\n\ud83d\udd25 **NVIDIA**\n\u2022 Nvidia shares jumped 11.75% as Commerce Secretary Howard Lutnick defended China chip controls, per Reuters.",
+            "translated_text": "**RINGKASAN HARIAN AI \u2014 18 Dis**\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral melancarkan model open-weight Mistral 5 Nano (95B/7B aktif) dan Flash (422B/24B aktif), dikenali sebagai NemoChonks, pada API dan Mistral Vibe.\n\u2022 Mistral 5 Flash mendapat skor 40 pada Indeks Kecerdasan Artificial Analysis, mendahului model open-weight di luar China.\n\u2022 Mistral Studio Workflows kini tersedia secara umum pada API Mistral.\n\n\ud83d\udd25 **THINKING MACHINES**\n\u2022 Thinking Machines Lab melancarkan Inkling Interaction, kolaborator multimodal secara langsung, di ruang ujian AS mereka.\n\u2022 Video pelancarannya mempertontonkan perkakasan telinga \"Dime headphones\" berunsurkan logam yang digunakan untuk bercakap dengan komputer.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity melancarkan Perplexity for Engineering, agen pengekodan yang merangkumi mesin tempatan, pelayan jauh, dan awan.\n\u2022 Perplexity CLI berkongsi tempat dengan GitHub Copilot Fusion di tangga #1 pada Indeks Agen Pengekodan Artificial Analysis dengan skor 60.\n\u2022 Perplexity sedang pertimbang untuk mempercepatkan IPO ke tahun 2027, kata CEO Aravind Srinivas kepada CNBC.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Claude menambah diktasi beta \"quick write\" pada desktop, berserta terjemahan pertuturan langsung beta pada iOS dan Android.\n\u2022 Claude Sheets, Claude Whiteboards, Claude Motion, dan perkongsian langsung Claude Data kini tersedia secara umum.\n\u2022 Claude Code pada desktop kini boleh membalas mesej di tengah-tengah tugasan tanpa mengganggu kerja yang sedang berjalan.\n\u2022 Claude kini membolehkan pengguna Free, Pro, dan Max menyambungkan berbilang akaun Google dalam satu sembang.\n\u2022 Claude Duet kini menyokong CarPlay untuk soalan suara dan draf nota semasa memandu.\n\n\ud83d\udd25 **OPENAI**\n\u2022 Titik ChatGPT mula diperkenalkan pada Apple Watch, mendapat sambungan aplikasi iPhone, dan menambah pintasan bar menu Mac.\n\u2022 \ud83d\udc40 OpenAI sedang menguji model baharu Luna kod nama kiro-alpha dengan rakan kongsi rapat (SUMBER: to_zix).\n\u2022 OpenAI memberi bayangan tentang model imej baharu dengan menyiarkan semula hantaran pra-GPT Image 2 \"This is not a screenshot\".\n\u2022 \ud83d\udc40 ChatGPT sedang menambah paparan imej profil dan menyediakan Startups Hub untuk menuntut kredit API dan Codex.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 \ud83d\udc40 Gemini 4 Helium muncul dalam SKU Google Cloud Platform selepas kelihatan dalam binaan Antigravity (SUMBER: AiBattle_).\n\u2022 Antigravity melancarkan diktasi suara, Live Voice di web, Kawalan Jauh sisi, dan v2.42.0.\n\u2022 Nano Banana 3 kini aktif dalam NotebookLM untuk slaid dan infografik, serta pada Pillowfort di 63 negara baharu.\n\u2022 Google DeepMind melancarkan EmbeddingGemma untuk Biomedicine, model terbuka baharu yang dibina atas Gemma 4.\n\u2022 Aplikasi Google Finance secara rasmi dilancarkan pada iOS dengan pandangan portfolio AI.\n\n\ud83d\udd25 **SPACEX**\n\u2022 Elon Musk menggariskan Grok 4.8 minggu depan, membayangkan Grok 4.9 dalam masa 3\u20134 minggu, dan latihan 3.6T pada 24 Dis.\n\u2022 Grok Bot 1.12.1 dilancarkan dengan kad PR langsung dan keratan rentas 3D, selepas menambah lebih 150 penyambung bulan ini.\n\u2022 \ud83d\udc40 Grok Bot sedang menguji suis mod Max dan penjejakan Task pasukan (SUMBER: alexmichael).\n\n\ud83d\udd25 **META**\n\u2022 Muse Realtime Voice kini tersedia kepada pembangun melalui Meta Model API.\n\u2022 Meta merancang untuk melancarkan Muse for Enterprise pada separuh pertama tahun 2027, menurut The Information.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 Aliran kerja agen GitHub Actions kini tersedia secara umum, dan GitHub Copilot di awan kini menyokong dotfiles.\n\u2022 Microsoft 365 Copilot menutup bulan September dengan kira-kira 38 juta langganan berbayar, naik 15% dari bulan Jun, menurut The Information.\n\n\ud83d\udd25 **OPENROUTER**\n\u2022 OpenRouter memproses 3.2 kuadrilion token pada tahun 2026 merentasi 956 model dan 128 pembekal, meningkat 27 kali ganda, dan melancarkan ringkasan Universe.\n\n\ud83d\udd25 **NVIDIA**\n\u2022 Saham Nvidia melonjak 11.75% apabila Setiausaha Perdagangan Howard Lutnick mempertahankan kawalan cip China, menurut Reuters.",
+            "date": "2026-12-18T08:49:30+00:00",
+            "message_id": 10473,
+            "message_key": "@testingcatalog:10473"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-18T08:20:02+00:00",
+            "message_id": 10472,
+            "message_key": "@testingcatalog:10472"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Gemini 4 Helium has been spotted on the Google Cloud Platform SKUs!\n\nEarlier this week it has been added to Antigravity as well.\n\nSoon? \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Gemini 4 Helium dah dikesan dekat Google Cloud Platform SKU!\n\nAwal minggu ni, ia pun sudah dimasukkan ke dalam Antigravity juga.\n\nTak lama lagi ke? \ud83d\udc40",
+            "date": "2026-12-18T08:20:02+00:00",
+            "message_id": 10471,
+            "message_key": "@testingcatalog:10471"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-18T05:38:50+00:00",
+            "message_id": 10470,
+            "message_key": "@testingcatalog:10470"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI\ud83d\udd25: Elon Musk laid out next 3 Grok releases, backed by its upgraded C++ infrastructure.\n\nGrok 4.8 (1.7T) is going through RL and ships next week as a big jump over 4.7, though Musk notes it will not top the field yet.\n\nGrok 4.9 (1.8T, looped with upgraded data) wraps up training next week before RL, targeting a rollout in 3 to 4 weeks. His chart shows it passing 1.7T's final coding loss before the halfway mark.\n\nA looped 3.6T model begins training on Dec 24, with Musk expecting it to rival top frontier models.\n\nWe\u2019ll see \ud83d\udc40",
+            "translated_text": "SPACEXSI\ud83d\udd25: Elon Musk baru je kongsi pelan untuk 3 versi Grok seterusnya, disokong oleh infrastruktur C++ yang telah dinaik taraf.\n\nGrok 4.8 (1.7T) sedang melalui proses RL dan akan dilancarkan minggu depan sebagai peningkatan besar berbanding 4.7, walaupun Musk maklumkan ia masih belum mendahului carta lagi.\n\nGrok 4.9 (1.8T, menggunakan data yang dinaik taraf) akan tamat latihan minggu depan sebelum fasa RL, dan sasaran pelancaran adalah dalam masa 3 ke 4 minggu. Carta beliau menunjukkan ia melepasi loss pengekodan akhir 1.7T sebelum separuh jalan.\n\nModel 3.6T yang ditambah baik mula dilatih pada 24 Disember, di mana Musk menjangkakan ia mampu bersaing dengan model-model teratas yang lain.\n\nSama-sama kita nantikan \ud83d\udc40",
+            "date": "2026-12-18T05:38:50+00:00",
+            "message_id": 10469,
+            "message_key": "@testingcatalog:10469"
         }
     ]
 }
