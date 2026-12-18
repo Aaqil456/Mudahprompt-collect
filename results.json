@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-18T16:41:21.678940",
+    "timestamp": "2026-12-18T20:57:47.824048",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39226,6 +39226,56 @@
             "date": "2026-12-18T15:33:31+00:00",
             "message_id": 10474,
             "message_key": "@testingcatalog:10474"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OpenAI is preparing a new 2026 Sticker Pack feature that lets users summarise their chats into one image. \n\nLooks like this needs a new image model \ud83d\udc40",
+            "translated_text": "OpenAI tengah sedarikan ciri Sticker Pack baru untuk tahun 2026 yang membolehkan pengguna rumuskan perbualan mereka jadi satu imej. \n\nNampaknya ni kena guna model imej yang baru \ud83d\udc40",
+            "date": "2026-12-18T18:21:12+00:00",
+            "message_id": 10484,
+            "message_key": "@testingcatalog:10484"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OpenAI is working on a \"Streamer Mode\" for @xQc \n\n> \"Hide sensitive settings and mask passwords, API keys, emails, IP addresses, and phone numbers in threads.\"\n\nAt the same time, Claude has a similar feature as well. \n\nStreaming time? \ud83d\udc40",
+            "translated_text": "OpenAI tengah buat \"Streamer Mode\" untuk @xQc \n\n> \"Sembunyikan tetapan sensitif dan lindungi kata laluan, kunci API, e-mel, alamat IP, serta nombor telefon dalam perbualan.\"\n\nPada masa yang sama, Claude pun ada fungsi yang lebih kurang sama. \n\nNak mula strim ke? \ud83d\udc40",
+            "date": "2026-12-18T18:00:49+00:00",
+            "message_id": 10483,
+            "message_key": "@testingcatalog:10483"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI \ud83d\udd25: Grok Bot has landed on Apple CarPlay!\n\n> Users can call a bot from the car screen and hand it tasks by voice. \n\n> It ships in Grok Bot mobile version 1.32.0. Grok Bot is also built into Tesla, and users need car software v15 to talk with their bots.\n\nI need a Tesla for testing plz \ud83d\udc40",
+            "translated_text": "SPACEXSI \ud83d\udd25: Grok Bot dah ada di Apple CarPlay!\n\n> Pengguna boleh panggil bot dari skrin kereta dan bagi arahan guna suara.\n\n> Fungsi ni ada dalam Grok Bot versi mudah alih 1.32.0. Grok Bot juga terbina dalam Tesla, dan pengguna perlukan perisian kereta v15 untuk berinteraksi dengan bot mereka.\n\nAku kena ada sebuah Tesla untuk buat ujian ni \ud83d\udc40",
+            "date": "2026-12-18T17:49:42+00:00",
+            "message_id": 10482,
+            "message_key": "@testingcatalog:10482"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Anthropic launches Claude Quick Write and live translation**](https://www.testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation/)\n\nAnthropic launched Quick Write beta for Claude desktop, enabling dictation and drafting across apps. Updates add mobile live translation, 60 dictation languages, 50 voice languages and background tasks in voice mode.\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "translated_text": "[**Anthropic lancarkan Claude Quick",
+            "date": "2026-12-18T17:46:50+00:00",
+            "message_id": 10481,
+            "message_key": "@testingcatalog:10481"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI launches GPT-Live-1.2 with full-duplex video**](https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/)\n\nOpenAI\u2019s GPT-Live-1.2 brings simultaneous voice and live video processing to ChatGPT and its API, with mobile screen sharing, new voices, and stronger reasoning. Paid tiers get video access; Free and Go receive audio-only Quip.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI lancarkan GPT-Live-1.2 dengan video dupleks penuh**](https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/)\n\nGPT-Live-1.2 daripada OpenAI membawakan pemprosesan suara dan video langsung serentak ke ChatGPT dan API-nya, lengkap dengan perkongsian skrin mudah alih, suara baharu, dan penaakulan yang lebih kukuh. Pakej berbayar dapat akses video; manakala pakej Percuma dan Go dapat audio sahaja iaitu Quip.\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-18T17:33:07+00:00",
+            "message_id": 10480,
+            "message_key": "@testingcatalog:10480"
         }
     ]
 }
