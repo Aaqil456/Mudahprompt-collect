@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-18T20:57:47.824048",
+    "timestamp": "2026-12-19T00:13:34.960128",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39276,6 +39276,56 @@
             "date": "2026-12-18T17:33:07+00:00",
             "message_id": 10480,
             "message_key": "@testingcatalog:10480"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: OpenAI brought Skydive, its real-time computer-use mode, to the ChatGPT desktop app for Windows.\n\n> Through January 2, Plus and Business Standard users on Windows and Mac get up to 60 minutes of Skydive per week at no extra cost, with usage covered.\n\n> Normally restricted to Pro and Business Premium plans, the trial excludes Plus users in the EEA, UK and Switzerland.\n\nWindows time! \ud83d\udc40",
+            "translated_text": "OPENAI: OpenAI bawa Skydive, mod komputer guna masa nyata, ke dalam app desktop ChatGPT untuk Windows.\n\n> Sampai 2 Januari, pengguna pelan Plus dan Business Standard di Windows dan Mac dapat guna Skydive sampai 60 minit seminggu tanpa sebarang kos tambahan.\n\n> Biasanya fungsi ni khas untuk pelan Pro dan Business Premium saja, tapi percubaan ni tak termasuk pengguna Plus di kawasan EEA, UK dan Switzerland.\n\nDah tiba masa untuk pengguna Windows!",
+            "date": "2026-12-18T23:12:56+00:00",
+            "message_id": 10491,
+            "message_key": "@testingcatalog:10491"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-18T22:49:54+00:00",
+            "message_id": 10490,
+            "message_key": "@testingcatalog:10490"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Silicon is the next potential model name for another upcoming Gemini 4 release. \n\nSo far, the order on this video has been accurate, with Gemini 4 Helium being released today. \n\nSoon? \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Silicon ialah nama model seterusnya yang mungkin untuk keluaran Gemini 4 yang akan datang. \n\nSetakat ni, susunan dalam video ni memang tepat, dengan pelancaran Gemini 4 Helium hari ini. \n\nTak lama lagi ke? \ud83d\udc40",
+            "date": "2026-12-18T22:49:54+00:00",
+            "message_id": 10489,
+            "message_key": "@testingcatalog:10489"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ANTHROPIC \ud83d\udd25: Claude profiles are now available to Pro users! \n\nYet, making them public is only available in certain regions, but you can already claim your username. \n\n@testingcatalog was already taken!\n\nSo I got @testing \ud83d\udc40",
+            "translated_text": "ANTHROPIC: Profil Claude sekarang dah boleh digunakan untuk pengguna Pro!\n\nTapi, kalau nak buat profil tu jadi public, buat masa ni cuma boleh dekat kawasan tertentu je. Walaupun begitu, anda dah boleh mula 'claim' nama pengguna anda sekarang.\n\n@testingcatalog dah pun diambil orang!\n\nSebab tu saya dapat @testing",
+            "date": "2026-12-18T21:58:24+00:00",
+            "message_id": 10488,
+            "message_key": "@testingcatalog:10488"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Meta releases Muse Glimmer 1.5 for local coding and ai agents**](https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/)\n\nMeta released Muse Glimmer 1.5, a 30B open-weights multimodal model for local coding and agent workflows. Apache 2.0 licensing, quantized checkpoints and a 1M-token context support offline use on a Mac or PC with one consumer GPU.\n\n\ud83d\uddde #meta @testingcatalog",
+            "translated_text": "[**Meta lancarkan Muse Glimmer 1.5 untuk pengekodan lokal dan ejen ai**](https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/)\n\nMeta baru saja keluarkan Muse Glimmer 1.5, iaitu model multimodal open-weights 30B untuk pengekodan lokal dan alur kerja ejen. Lesen Apache 2.0, fail checkpoint yang diringk",
+            "date": "2026-12-18T21:35:48+00:00",
+            "message_id": 10487,
+            "message_key": "@testingcatalog:10487"
         }
     ]
 }
