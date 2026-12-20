@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-20T19:55:02.809067",
+    "timestamp": "2026-12-20T23:09:19.860658",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39456,6 +39456,26 @@
             "date": "2026-12-20T18:04:47+00:00",
             "message_id": 10503,
             "message_key": "@testingcatalog:10503"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI prepares loyalty rewards for ChatGPT Plus and Pro**](https://www.testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro/)\n\nOpenAI is working on a loyalty program for Plus and Pro users, offering extra credits and rewards for certain milestones. \n\n> \"Your first Plus gift is almost here.\" > \"Your Plus plan has a special surprise next week. Each milestone brings an even bigger gift.\"\n\n> This pop-up appears when a user cancels their subscription to notify them of lost rewards if they proceed with the cancellation. All dates are \"dummy\". \n\nChristmas is coming \ud83c\udf85\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI sediakan ganjaran kesetiaan untuk pengguna ChatGPT Plus dan Pro**](https://www.testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro/)\n\nOpenAI sedang membangunkan program kesetiaan untuk pengguna Plus dan Pro, yang menawarkan kredit tambahan dan ganjaran untuk pencapaian tertentu. \n\n> \"Hadiah Plus pertama anda hampir tiba.\" > \"Pelan Plus anda ada kejutan istimewa minggu depan. Setiap pencapaian membawa hadiah yang lebih besar.\"\n\n> Pop-up ni akan keluar bila pengguna nak batalkan langganan mereka untuk maklumkan tentang ganjaran yang akan hilang kalau teruskan pembatalan tu. Semua tarikh adalah sebagai contoh sahaja. \n\nKrismas dah dekat \ud83c\udf85\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-20T22:26:09+00:00",
+            "message_id": 10506,
+            "message_key": "@testingcatalog:10506"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI prepares Biz, a private business Dot for ChatGPT**](https://www.testingcatalog.com/openai-prepares-biz-a-private-business-dot-for-chatgpt/)\n\nOPENAI \ud83d\udd25: A new dedicated \"Biz\" dot for businesses is coming soon to ChatGPT!\n\n> \"Biz can check insights, suggest improvements, and prepare profile edits. You choose which changes to submit. You can use Biz across businesses you manage in this workspace.\" \n\nA new Biz dot will arrive for Business Hub users, alongside already available customer-facing agents and overall Agents and Dots for Workspaces. \n\nBiz is created as its own secondary Dot with its own chat, customization screen, and lifecycle. You can delete Biz and spin up a replacement without touching your main Dot.\n\nUnlike a normal Dot, setting up Biz specifically checks that the Business Hub and Data plugins are enabled and connected for your account in that workspace.\n\nI will need to test this \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI sediakan Biz, satu Dot perniagaan peribadi untuk ChatGPT**](https://www.testingcatalog.com/openai-prepares-biz-a-private-business-dot-for-chatgpt/)\n\nOPENAI \ud83d\udd25: Satu Dot \"Biz\" khas untuk perniagaan bakal tiba di ChatGPT!\n\n> \"Biz boleh semak data, cadangkan penambahbaikan, dan sediakan suntingan profil. Anda tentukan perubahan mana yang mahu dihantar. Anda boleh guna Biz merentasi perniagaan yang anda uruskan dalam ruang kerja ini.\"\n\nDot Biz baru ni akan muncul untuk pengguna Business Hub, bersama ejen mesra pelanggan yang sedia ada serta Ejen dan Dot umum untuk Workspace.\n\nBiz dibina sebagai Dot kedua yang tersendiri dengan chat, skrin penyesuaian, dan kitaran hayatnya sendiri. Anda boleh padam Biz dan buat pengganti tanpa usik Dot utama anda.\n\nTidak seperti Dot biasa, persediaan Biz akan pastikan Business Hub dan palam Data diaktifkan serta disambungkan untuk akaun anda dalam ruang kerja tersebut.\n\nSaya kena cuba ni \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-20T21:25:23+00:00",
+            "message_id": 10505,
+            "message_key": "@testingcatalog:10505"
         }
     ]
 }
