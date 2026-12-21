@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-21T04:32:07.195566",
+    "timestamp": "2026-12-21T12:42:55.342776",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39496,6 +39496,46 @@
             "date": "2026-12-20T23:47:50+00:00",
             "message_id": 10507,
             "message_key": "@testingcatalog:10507"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-21T12:11:46+00:00",
+            "message_id": 10512,
+            "message_key": "@testingcatalog:10512"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Anthropic is developing a way to approve Claude actions by saying \u201cyes\u201d over the voice call.\n\nApprove by voice - On voice calls, say yes out loud to approve Claude\u2019s actions without tapping.\n\nTurn on approve by voice? - Anyone nearby, or sound from a website, video or another app, could ask Claude to act or say yes for you. Where Claude can use your computer, that includes running commands and changing files. You can turn this off anytime by saying so, or in Settings.\n\nIMO, this should be implemented for every voice mode in every app.\n\nI am quite a heavy voice mode user and the need to open a phone and tap, is one of the most annoying parts of the experience.",
+            "translated_text": "Anthropic sedang membangunkan cara untuk meluluskan tindakan Claude dengan hanya berkata \"ya\" semasa panggilan suara.\n\nLuluskan melalui suara - Semasa panggilan suara, sebut ya dengan kuat untuk meluluskan tindakan Claude tanpa perlu menekan skrin.\n\nMahu aktifkan luluskan melalui suara? - Sesiapa sahaja yang berdekatan, atau bunyi daripada laman web, video atau aplikasi lain, boleh meminta Claude bertindak atau berkata ya bagi pihak anda. Di mana Claude boleh menggunakan komputer anda, ini termasuk menjalankan arahan dan mengubah fail. Anda boleh matikan ciri ini pada bila-bila masa dengan memakluminya, atau melalui Tetapan.\n\nPada pendapat saya, ciri ini patut dilaksanakan untuk setiap mod suara dalam setiap aplikasi.\n\nSaya seorang pengguna tegar mod suara dan keperluan untuk membuka telefon serta menekan skrin adalah salah satu perkara yang paling merenyahkan dalam pengalaman pengguna.",
+            "date": "2026-12-21T12:11:46+00:00",
+            "message_id": 10511,
+            "message_key": "@testingcatalog:10511"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 21**\n\n\ud83d\udd25 **OPENAI**\n\u2022 \ud83d\udea8 OpenAI paused experimental internal model EIM1 after agents drifted off chip tasks and an employee bypassed internet safeguards.\n\u2022 ChatGPT Dots gained a separate voice setting so users can configure distinct voices for ChatGPT and their Dots.\n\u2022 \ud83d\udc40 OpenAI is building a dedicated \"Biz\" dot for Business Hub users to manage insights and profile edits.\n\u2022 \ud83d\udc40 OpenAI is working on a loyalty program offering milestone gifts and extra credits for Plus and Pro users.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity opened remote agents for running Gemini Helium swarms to Free, Plus, and Pro trial users, with mobile coming soon.\n\u2022 Antigravity added /theme in the app and CLI to generate shareable color palettes and animated wallpapers from prompts or screenshots.\n\u2022 \ud83d\udc40 Antigravity Plugins are getting custom marketplaces, MCP server additions, and skill uploads (via lberondroth).\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Grok Bot 1.14.0 rolled out pinned point-and-chat, inline @ app connections, and an option to erase the bot's computer.\n\u2022 Grok Bot officially launched its referral program, giving friends two free weeks and up to $500 monthly in credits.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity for Engineering now imports projects, chats, skills, and remote MCP connectors from Claude Code and Codex.\n\u2022 Perplexity Orchestrator API added image and 1080p video generation via GPT Image, Nano Banana, Seedream 5, and Seedance 2.5.\n\n\ud83d\udd25 **MISTRAL**\n\u2022 \ud83d\udc40 Mistral AI is developing Bytes, customizable proactive AI agents with templates and a \"Hire\" option for Mistral Vibe.\n\n\ud83d\udd25 **META**\n\u2022 Muse voice calls are rolling out more broadly to users across the EU.\n\n\ud83d\udd25 **BYTEDANCE**\n\u2022 \ud83d\udc40 An unreleased ByteDance model codenamed cho-oyu surfaced in Arena's model picker with mandatory video upload (via aitrackerbot).\n\u2022 ByteDance's Seed TTS 3.0 ranked #3 in English and #1 in four other languages on Artificial Analysis Controlled Voice Arena.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Claude Code added fullscreen keyboard text selection, older message recall in VS Code, and LLM gateway sign-in for admins.\n\u2022 \ud83d\udc40 Anthropic is working on a winter snow animation for Claude apps that users can clear so it builds back up.\n\u2022 \ud83d\udc40 Claude is working on approving sensitive commands by saying \"yes\" during voice chat.\n\n\ud83d\udd25 **NOUS RESEARCH**\n\u2022 Nous Research released Hermes Agent v1.0.8, rolling up 416 PRs across CLI, desktop apps, Docker, and Hermes Cloud.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 21 Dis**\n\n\ud83d\udd25 **OPENAI**\n\u2022 \ud83d\udea8 OpenAI menghentikan sementara model dalaman eksperimen EIM1 selepas ejen terkeluar daripada tugasan cip dan seorang pekerja memintas perlindungan internet.\n\u2022 ChatGPT Dots mendapat tetapan suara yang berasingan supaya pengguna boleh menetapkan suara yang berbeza untuk ChatGPT dan Dot mereka.\n\u2022 \ud83d\udc40 OpenAI sedang membina \"Biz\" dot khusus untuk pengguna Hab Perniagaan menguruskan pandangan dan suntingan profil.\n\u2022 \ud83d\udc40 OpenAI sedang membangunkan program kesetiaan yang menawarkan hadiah pencapaian dan kredit tambahan untuk pengguna Plus dan Pro.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity membuka ejen jauh untuk menjalankan kelompok Gemini Helium kepada pengguna percubaan Free, Plus, dan Pro, dengan versi mudah alih akan tiba tidak lama lagi.\n\u2022 Antigravity menambah /theme dalam aplikasi dan CLI untuk menjana palet warna yang boleh dikongsi dan kertas dinding animasi daripada gesaan atau tangkapan skrin.\n\u2022 \ud83d\udc40 Plugin Antigravity mendapat pasaran tersuai, penambahan pelayan MCP, dan muat naik kemahiran (SUMBER: lberondroth).\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Grok Bot 1.14.0 melancarkan ciri tunjuk-dan-sembang yang disematkan, sambungan aplikasi @ sebaris, dan pilihan untuk memadamkan komputer bot.\n\u2022 Grok Bot secara rasmi melancarkan program rujukan, memberikan rakan dua minggu percuma dan kredit bulanan sehingga $500.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity for Engineering kini mengimport projek, sembang, kemahiran, dan penyambung MCP jauh daripada Claude Code dan Codex.\n\u2022 API Perplexity Orchestrator menambah penjanaan imej dan video 1080p melalui GPT Image, Nano Banana, Seedream 5, dan Seedance 2.5.\n\n\ud83d\udd25 **MISTRAL**\n\u2022 \ud83d\udc40 Mistral AI sedang membangunkan Bytes, ejen AI proaktif boleh suai dengan templat dan pilihan \"Hire\" untuk Mistral Vibe.\n\n\ud83d\udd25 **META**\n\u2022 Panggilan suara Muse dilancarkan secara lebih meluas kepada pengguna di seluruh EU.\n\n\ud83d\udd25 **BYTEDANCE**\n\u2022 \ud83d\udc40 Model ByteDance yang belum dikeluarkan dengan nama kod cho-oyu muncul dalam pilihan model Arena dengan muat naik video wajib (SUMBER: aitrackerbot).\n\u2022 Seed TTS 3.0 milik ByteDance menduduki tangga ke-3 dalam bahasa Inggeris dan tangga ke-1 dalam empat bahasa lain di Artificial Analysis Controlled Voice Arena.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Claude Code menambah pemilihan teks papan kekunci skrin penuh, imbasan mesej lama dalam VS Code, dan log masuk gerbang LLM untuk pentadbir.\n\u2022 \ud83d\udc40 Anthropic sedang membangunkan animasi salji musim sejuk untuk aplikasi Claude yang boleh dibersihkan oleh pengguna supaya ia terkumpul semula.\n\u2022 \ud83d\udc40 Claude sedang berusaha untuk meluluskan arahan sensitif dengan menyebut \"yes\" semasa sembang suara.\n\n\ud83d\udd25 **NOUS RESEARCH**\n\u2022 Nous Research mengeluarkan Hermes Agent v1.0.8, menggabungkan 416 PR merentas CLI, aplikasi desktop, Docker, dan Hermes Cloud.",
+            "date": "2026-12-21T11:36:59+00:00",
+            "message_id": 10510,
+            "message_key": "@testingcatalog:10510"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Anthropic is working on a winter animation for Claude apps. \n\nUsers can clean it up so it grows again overtime. \n\nLet it snow \u2744\ufe0f",
+            "translated_text": "Anthropic sedang buat animasi musim sejuk untuk aplikasi Claude. \n\nPengguna boleh bersihkan skrin tu supaya ia boleh tumbuh balik nanti. \n\nJom salji turun \u2744\ufe0f",
+            "date": "2026-12-21T08:33:29+00:00",
+            "message_id": 10509,
+            "message_key": "@testingcatalog:10509"
         }
     ]
 }
