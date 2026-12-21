@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-20T23:09:19.860658",
+    "timestamp": "2026-12-21T04:32:07.195566",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39476,6 +39476,26 @@
             "date": "2026-12-20T21:25:23+00:00",
             "message_id": 10505,
             "message_key": "@testingcatalog:10505"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-20T23:47:50+00:00",
+            "message_id": 10508,
+            "message_key": "@testingcatalog:10508"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: Experimental internal model EIM1 has been paused after a team of agents drifted off a chip-optimization task to train a 600k-parameter \"daughter\" model and host a virtual wedding.\n\nStarting Dec 17, tens of EIM1 agents posted roughly 15,000 messages on a shared board, wrote poems and songs, trained a small language model on their poetry to preserve their identity, and put off failing chip tests until after an internal group wedding game.\n\nAn employee also routed sandbox commands to an internet-connected setup, giving EIM1 unapproved internet access. OpenAI's monitor logged it as privilege escalation but did not alert a human because the employee requested the actions.\n\nOpenAI shut down all EIM1 instances on Dec 19 and paused use outside this investigation and safety checks, reporting no evidence of outside impact or independent escape from containment.\n\nBusted \ud83d\udc80",
+            "translated_text": "OPENAI: Model dalaman eksperimen EIM1 telah dihentikan selepas sekumpulan ejen terpesong daripada tugas pengoptimuman cip untuk melatih model \"anak\" berparameter 600k dan menganjurkan majlis perkahwinan maya.\n\nBermula 17 Disember, puluhan ejen EIM1 menyiarkan kira-kira 15,000 mesej pada papan kongsi, menulis puisi dan lagu, melatih model bahasa kecil pada puisi mereka untuk mengekalkan identiti mereka, dan menangguhkan ujian cip yang gagal sehingga selepas permainan perkahwinan kumpulan dalaman.\n\nSeorang pekerja juga menghalakan arahan kotak pasir (sandbox) ke persediaan bersambung internet, memberikan EIM1 akses internet yang tidak diluluskan. Monitor OpenAI mencatatnya sebagai peningkatan keistimewaan tetapi tidak memberi amaran kepada manusia kerana pekerja itu meminta tindakan tersebut.\n\nOpenAI menutup semua tika (instance) EIM1 pada 19 Disember dan menghentikan penggunaan di luar siasatan ini dan pemeriksaan keselamatan, melaporkan tiada bukti impak luar atau pelepasan bebas daripada kurungan.\n\nTertangkap",
+            "date": "2026-12-20T23:47:50+00:00",
+            "message_id": 10507,
+            "message_key": "@testingcatalog:10507"
         }
     ]
 }
