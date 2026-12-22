@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-22T11:05:42.537921",
+    "timestamp": "2026-12-22T18:53:51.362492",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39646,6 +39646,56 @@
             "date": "2026-12-22T08:07:17+00:00",
             "message_id": 10538,
             "message_key": "@testingcatalog:10538"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-22T16:20:15+00:00",
+            "message_id": 10547,
+            "message_key": "@testingcatalog:10547"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ANTHROPIC \ud83d\udd25: Claude and Claude Duet are rolling out saved website logins in beta on Pro, Max and Ultra plans in the US, on Mac and iOS.\n\nUsers approve each sign-in with a passkey by default, passwords go straight to the site's login page instead of the chat, and saved logins can be removed anytime in Settings.\n\nI thought it was already there \ud83d\udc40",
+            "translated_text": "ANTHROPIC \ud83d\udd25: Claude dan Claude Duet sedang melancarkan fungsi simpan log masuk laman web dalam versi beta untuk pelan Pro, Max dan Ultra di AS, pada Mac dan iOS.\n\nPengguna meluluskan setiap log masuk menggunakan passkey secara lalai, kata laluan terus masuk ke halaman log masuk laman web tersebut dan bukannya dalam chat, serta log masuk yang disimpan boleh dipadamkan pada bila-bila masa di bahagian Tetapan.\n\nSaya ingatkan fungsi ni dah ada sebelum ni \ud83d\udc40",
+            "date": "2026-12-22T16:20:15+00:00",
+            "message_id": 10546,
+            "message_key": "@testingcatalog:10546"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI prepares ChatGPT Business credits for data sharing**](https://www.testingcatalog.com/openai-prepares-chatgpt-business-credits-for-data-sharing/)\n\nOPENAI \ud83d\udd25: ChatGPT Business has a new hidden opt-in program paying $5 per paid seat per week in credits for allowing model training on workspace content.\n\nOnly workspace owners can enable it, members and the Codex composer get a reminder, and sharing stays on after the 4-week credit window unless turned off.\n\nData controls also added a new \"Include video recordings\" toggle for voice-chat training alongside audio, with an updated \"for a limited time\" retention notice.\n\nLooks familiar \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI bersedia lancarkan kredit ChatGPT Business untuk perkongsian data**](https://www.testingcatalog.com/openai-prepares-chatgpt-business-credits-for-data-sharing/)\n\nOPENAI \ud83d\udd25: ChatGPT Business ada program baru yang tersembunyi. Dia bagi kredit sebanyak $5 untuk setiap akaun berbayar setiap minggu kalau setuju benarkan model dilatih guna kandungan ruang kerja.\n\nHanya pemilik ruang kerja saja yang boleh aktifkan, ahli lain dan penulis Codex akan dapat peringatan, dan perkongsian data ni akan terus aktif lepas tempoh kredit 4 minggu melainkan kalau ditutup sendiri.\n\nTetapan data juga ada butang \"Sertakan rakaman video\" baru untuk latihan sembang suara selain audio, lengkap dengan notis tempoh simpanan \"untuk masa terhad\" yang dikemas kini.\n\nMacam pernah nampak \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-22T15:48:33+00:00",
+            "message_id": 10545,
+            "message_key": "@testingcatalog:10545"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**SpaceXSI testing Connected Bots for Grok Bot ahead of Grok 4.8**](https://www.testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8/)\n\nSpaceXSI is testing Connected Bots for Grok Bot, an unreleased feature for coordinating schedules across accounts with mutual consent and individual permissions. Other previews include meeting account links and delegated calls.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "translated_text": "[**SpaceXSI sedang menguji Connected Bots untuk Grok Bot menjelang pelancaran Grok 4.8**](https://www.testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8/)\n\nSpaceXSI sedang menguji Connected Bots untuk Grok Bot, iaitu ciri yang belum dikeluarkan untuk menyelaraskan jadual merentas akaun dengan persetujuan bersama dan kebenaran individu. Pratonton lain termasuk pautan akaun mesyuarat dan panggilan yang diwakilkan.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "date": "2026-12-22T13:06:27+00:00",
+            "message_id": 10544,
+            "message_key": "@testingcatalog:10544"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: The latest Antigravity app is getting a new Import tool that detects Claude Code, OpenAI Codex and Cursor on a user's computer.\n\n> It migrates rules, skills, MCP servers and recent local chats from those coding apps, letting users review items before importing them.\n\n* Not available yet. Migration time? \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Aplikasi Antigravity terkini bakal ada alat Import baru yang boleh kesan Claude Code, OpenAI Codex dan Cursor dalam komputer pengguna.\n\n> Alat ni boleh pindahkan rules, skills, server MCP dan chat lokal terkini dari apps coding tu, dan benarkan pengguna semak item sebelum import.\n\n* Belum ada lagi buat masa ni. Masa untuk pindah? \ud83d\udc40",
+            "date": "2026-12-22T12:34:58+00:00",
+            "message_id": 10543,
+            "message_key": "@testingcatalog:10543"
         }
     ]
 }
