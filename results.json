@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-21T21:30:40.191569",
+    "timestamp": "2026-12-22T03:04:55.292217",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39586,6 +39586,26 @@
             "date": "2026-12-21T20:56:45+00:00",
             "message_id": 10531,
             "message_key": "@testingcatalog:10531"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ANTHROPIC \ud83d\udd25: Model 8, a new internal frontier model trained on Dec 3, just went through a 14-day speed limit on AI self-improvement.\n\n> Anthropic ran the pause to give researchers time to study a new model before using it to build stronger ones, restricting Model 8 to safety and other work after it showed gains over Model 7 in ML research and AI chip kernel writing.\n\n> During the waiting period, Model 8 was restricted to safety and other tasks and kept out of capabilities research after showing stronger ML research and AI chip kernel writing than Model 7.\n\n> Preliminary data puts restricted capabilities usage at 0.3% for Model 8, compared with roughly 12% for Model 7 in its first 14 days.\n\nThe main question now is \ud83d\udc40\n\nWas there an AI wedding or not? \ud83e\udd37\u200d\u2642\ufe0f",
+            "translated_text": "ANTHROPIC \ud83d\udd25",
+            "date": "2026-12-22T00:22:30+00:00",
+            "message_id": 10537,
+            "message_key": "@testingcatalog:10537"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Meta launches Muse Network and shared spaces**](https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/)\n\nMETA \ud83d\udd25: Muse Network is live for connecting Muse agents between users.\n\n> Connected agents coordinate tasks on each user's behalf, with per-user controls for who can join, what data is shared, and interaction approvals.\n\nAgent-to-agent \ud83d\udc40\n\n\ud83d\uddde #meta @testingcatalog",
+            "translated_text": "[**Meta lancarkan Muse Network dan ruang bersama**](https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/)\n\nMETA \ud83d\udd25: Muse Network kini boleh digunakan untuk menghubungkan ejen Muse antara pengguna.\n\n> Ejen yang bersambung ini menyelaraskan tugas bagi pihak setiap pengguna, lengkap dengan kawalan pengguna untuk menentukan siapa yang boleh sertai, data apa yang dikongsi, dan kelulusan interaksi.\n\nEjen kepada ejen \ud83d\udc40\n\n\ud83d\uddde #meta @testingcatalog",
+            "date": "2026-12-22T00:13:24+00:00",
+            "message_id": 10536,
+            "message_key": "@testingcatalog:10536"
         }
     ]
 }
