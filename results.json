@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-22T03:04:55.292217",
+    "timestamp": "2026-12-22T11:05:42.537921",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39606,6 +39606,46 @@
             "date": "2026-12-22T00:13:24+00:00",
             "message_id": 10536,
             "message_key": "@testingcatalog:10536"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 22**\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 \ud83d\udea8 Anthropic launched Claude Opus 5.6 and Sonnet 5.6 across Claude apps, Claude Code, and the API.\n\u2022 Claude launched 3D Builds artifacts for designing 3D-printable models or hand-build instructions.\n\u2022 Claude is running a 2x usage promotion through Jan 3 for eligible Pro, Max, Ultra, Team, and Enterprise plans.\n\u2022 Anthropic piloted a 14-day self-improvement pause on internal frontier model Model 8 and updated Claude's constitution.\n\u2022 Claude Duet added model and effort selection on Pro, Max, Ultra, and Team plans.\n\n\ud83d\udd25 **OPENAI**\n\u2022 \ud83d\udea8 OpenAI launched Voyager, an invite-only frontier model program for vetted enterprises and labs starting with GPT-Ada.\n\u2022 OpenAI released GPT-6.2 Cyber for security teams via Daybreak Red and the OpenAI API.\n\u2022 GPT-6.3 Astra's median output speed rose 48% in Fast mode on the OpenAI API to 183 tokens/s.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 \ud83d\udea8 Google Antigravity launched on iOS and Android for running and managing coding agents from mobile.\n\n\ud83d\udd25 **MOONSHOT**\n\u2022 \ud83d\udea8 Moonshot launched Kimi K3.2 Flash with 1M context and native image and video inputs across Kimi apps.\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral launched Voxtral 3.1 multilingual speech and transcription models with EU, US, and self-hosted deployment.\n\n\ud83d\udd25 **META**\n\u2022 Meta launched Muse Network for connecting Muse agents between users, alongside Muse Shared Spaces for group planning.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Grok Build CLI now launches cloud agents on macOS, Windows, and Linux VMs directly from the terminal.\n\u2022 Grok Bot now works like a teammate in Slack, tagging people, tracking availability, and following up automatically.\n\u2022 \ud83d\udc40 Grok Bot is working on Connected Bots so friends' bots can coordinate directly (via nima_owji).\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity upgraded its Search API with a faster 160ms p95 tier at $1 per 1,000 requests.\n\n\ud83d\udd25 **AMAZON**\n\u2022 Amazon partnered with Instinct as the first third-party AI assistant with official Amazon shopping over iMessage and RCS.\n\n\ud83d\udd25 **OPENROUTER**\n\u2022 OpenRouter launched encrypted :tee inference, Verified ZDR, provider canary testing, and Decisions API v1.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 22 Dis**\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 \ud83d\udea8 Anthropic melancarkan Claude Opus 5.6 dan Sonnet 5.6 untuk aplikasi Claude, Claude Code, dan API.\n\u2022 Claude melancarkan ciri artifak 3D Builds untuk mereka bentuk model cetakan 3D atau panduan binaan tangan.\n\u2022 Claude sedang menjalankan promosi penggunaan 2x ganda sehingga 3 Jan untuk pelan Pro, Max, Ultra, Team, dan Enterprise yang layak.\n\u2022 Anthropic menguji rehat penambahbaikan kendiri selama 14 hari pada model frontier dalaman Model 8 dan mengemas kini perlembagaan Claude.\n\u2022 Claude Duet menambah pilihan model dan usaha untuk pelan Pro, Max, Ultra, dan Team.\n\n\ud83d\udd25 **OPENAI**\n\u2022 \ud83d\udea8 OpenAI melancarkan Voyager, program model frontier khusus jemputan untuk syarikat terpilih dan makmal, bermula dengan GPT-Ada.\n\u2022 OpenAI mengeluarkan GPT-6.2 Cyber untuk pasukan keselamatan melalui Daybreak Red dan API OpenAI.\n\u2022 Kelajuan output median GPT-6.3 Astra meningkat 48% dalam mod Fast pada API OpenAI kepada 183 token/s.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 \ud83d\udea8 Google Antigravity dilancarkan di iOS dan Android untuk menjalankan dan mengurus ejen pengekodan dari telefon bimbit.\n\n\ud83d\udd25 **MOONSHOT**\n\u2022 \ud83d\udea8 Moonshot melancarkan Kimi K3.2 Flash dengan konteks 1M serta input imej dan video asli merentas aplikasi Kimi.\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral melancarkan model pertuturan dan transkripsi pelbagai bahasa Voxtral 3.1 dengan pilihan pelanc",
+            "date": "2026-12-22T09:36:52+00:00",
+            "message_id": 10541,
+            "message_key": "@testingcatalog:10541"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google launches native Antigravity app on Android and iOS**](https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/)\n\nGoogle Antigravity launches on Android, iOS and iPadOS, letting developers start and monitor cloud coding agents, control paired computers, review code changes and approve commands from mobile devices without staying at a desk.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google melancarkan aplikasi native Antigravity di Android dan iOS**](https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/)\n\nGoogle Antigravity kini dilancarkan di Android, iOS dan iPadOS, membolehkan pembangun memulakan dan memantau ejen pengekodan awan, mengawal komputer yang dipadankan, menyemak perubahan kod dan meluluskan arahan dari peranti mudah alih tanpa perlu berada di meja.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-22T08:33:50+00:00",
+            "message_id": 10540,
+            "message_key": "@testingcatalog:10540"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Moonshot AI launches Kimi K3.2 Flash with 1M context**](https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/)\n\nMoonshot AI launches Kimi K3.2 Flash for fast, low-cost everyday tasks, with a 1M-token context and native image and video inputs. The model is rolling out across Kimi apps, with API access and open weights due in the coming weeks.\n\n\ud83d\uddde #kimi @testingcatalog",
+            "translated_text": "[**Moonshot AI lancarkan Kimi K3.2 Flash dengan konteks 1M**](https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/)\n\nMoonshot AI melancarkan Kimi K3.2 Flash untuk tugasan harian yang pantas dan kos rendah, lengkap dengan konteks 1M-token serta sokongan input imej dan video secara asli. Model ini sedang diperkenalkan secara berperingkat dalam aplikasi Kimi, manakala akses API dan \"open weights\" akan diumumkan dalam minggu-minggu akan datang.\n\n\ud83d\uddde #kimi @testingcatalog",
+            "date": "2026-12-22T08:28:03+00:00",
+            "message_id": 10539,
+            "message_key": "@testingcatalog:10539"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "KIMI AI \ud83d\udd25: K3.2 Flash is rolling out today in Kimi Work, Kimi Code, and Kimi apps with a 1M context window and native image and video input.\n\n> It beats DeepSeek-V4.1-Flash on 29 of 33 benchmarks (93.2 GPQA-Diamond, 60.6 Terminal-Bench 4.1, 76.2 APEX-Agents) at planned API pricing of $0.30/$1.20 per 1M input/output tokens, with API and open weights coming in the next few weeks.\n\nOpen weights soon \ud83d\udc40",
+            "translated_text": "KIMI AI \ud83d\udd25: K3.2 Flash mula dilancarkan hari ini dalam Kimi",
+            "date": "2026-12-22T08:07:17+00:00",
+            "message_id": 10538,
+            "message_key": "@testingcatalog:10538"
         }
     ]
 }
