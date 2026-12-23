@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23T13:16:45.598518",
+    "timestamp": "2026-12-23T19:49:07.015420",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39806,6 +39806,56 @@
             "date": "2026-12-23T08:54:37+00:00",
             "message_id": 10556,
             "message_key": "@testingcatalog:10556"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google prepares Antigravity /stats and holiday usage reset**](https://www.testingcatalog.com/google-prepares-antigravity-stats-and-holiday-usage-reset/)\n\nGoogle is developing Antigravity account activity stats and a /stats command to track sessions, streaks, token usage and coding patterns. A free holiday usage reset is also in development, with no release date or eligibility details announced.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google prepares Antigravity /stats and holiday usage reset**](https://www.testingcatalog.com/google-prepares-antigravity-stats-and-holiday-usage-reset/)\n\nGoogle tengah sediakan statistik aktiviti akaun Antigravity dan arahan /stats untuk jejak sesi, kekerapan penggunaan, penggunaan token dan corak pengekodan. Reset penggunaan semasa cuti secara percuma juga sedang dibangunkan, tapi tarikh pelancaran atau syarat kelayakan belum diumumkan lagi.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-23T18:21:48+00:00",
+            "message_id": 10567,
+            "message_key": "@testingcatalog:10567"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI \ud83d\udd25: Grok Bot now supports proactive task checks, web page change tracking and expanded phone calling.\n\nProactive task checks: scans connected tools for pending work and asks users before taking action.\n\nExpanded phone calls: covers all 50 US states, Canada and the UK, including booking reservations, waiting on hold and dialing with a user's own number.\n\nWeb page tracking: monitors any URL for changes like price drops, restocks or open appointment slots.\n\nI need phone calls in Germany \ud83d\udc40",
+            "translated_text": "SPACEXSI \ud83d\udd25: Grok Bot kini boleh buat semakan tugasan secara proaktif, jejak perubahan laman web dan buat panggilan telefon dengan lebih meluas.\n\nSemakan tugasan proaktif: imbas alat yang bersambung untuk cari kerja yang belum selesai dan tanya pengguna sebelum ambil tindakan.\n\nPanggilan telefon yang diperluaskan: merangkumi kesemua 50 negeri AS, Kanada dan UK, termasuklah tempahan, tunggu giliran di talian dan menelefon menggunakan nombor pengguna sendiri.\n\nJejak laman web: pantau mana-mana URL untuk lihat perubahan seperti penurunan harga, stok ada semula atau slot temu janji kosong.\n\nSaya perlukan panggilan telefon di Jerman \ud83d\udc40",
+            "date": "2026-12-23T18:09:34+00:00",
+            "message_id": 10566,
+            "message_key": "@testingcatalog:10566"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Google is working on account activity stats along with a dedicated /stats command.\n\n> Activity metrics include sessions, active days, current and best streaks, token usage, and cached-token percentage.\n\n> A contribution-style heatmap and daily bars, with sessions/tokens switching and the ability to inspect individual days or selected periods.\n\n> Build rhythm - activity by hour and weekday, peak working periods, top workspace, and longest work runs.\n\n> Breakdowns: activity grouped by models, surfaces, and workflows.\n\nSoon \ud83d\udc40",
+            "translated_text": "Google sedang membangunkan statistik aktiviti akaun bersama-sama dengan arahan /stats khusus.\n\n> Metrik aktiviti merangkumi sesi, hari aktif, pengiraan berturut-turut semasa dan terbaik, penggunaan token, dan peratusan token dalam cache.\n\n> Peta haba gaya sumbangan dan bar harian, dengan pertukaran sesi/token serta kebolehan untuk memeriksa hari individu atau tempoh yang dipilih.\n\n> Bina irama - aktiviti mengikut jam dan hari bekerja, waktu puncak bekerja, ruang kerja utama, dan tempoh kerja terpanjang.\n\n> Perincian: aktiviti dikumpulkan mengikut model, antara muka, dan aliran kerja.\n\nTidak lama lagi \ud83d\udc40",
+            "date": "2026-12-23T16:52:34+00:00",
+            "message_id": 10565,
+            "message_key": "@testingcatalog:10565"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Google is preparing a free holiday usage reset for Antigravity! \n\nThe biggest challenge now is to utilise all the resets and free quotas during holidays across all the subscriptions. \n\nSoon \ud83d\udc40",
+            "translated_text": "Google sedang bersiap untuk bagi reset penggunaan cuti percuma untuk Antigravity! \n\nCabaran paling besar sekarang ialah macam mana nak guna semua reset dan kuota percuma ni masa cuti untuk semua langganan. \n\nTak lama lagi \ud83d\udc40",
+            "date": "2026-12-23T16:28:56+00:00",
+            "message_id": 10564,
+            "message_key": "@testingcatalog:10564"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**SpaceXSI testing Linear Bots support for Grok Bot**](https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot/)\n\nSPACEXSI \ud83d\udd25: Linear Bots support was spotted in development for Grok Bot.\n\n> Listed under Channels next to Slack and Microsoft Teams, it gives each team-published Bot its own Linear app and @ handle so teammates can assign issues or mention it in comments.\n\nTask management across my 20 bots is one of the top issues that I wish to have solved. We need a solution for personal bots as well.\n\nLooks like I need Linear now \ud83d\udc40\n\n\ud83d\uddde #grok @testingcatalog",
+            "translated_text": "[**SpaceXSI testing Linear Bots support for Grok Bot**](https://www.testingcatalog.com/spacex",
+            "date": "2026-12-23T16:21:39+00:00",
+            "message_id": 10563,
+            "message_key": "@testingcatalog:10563"
         }
     ]
 }
