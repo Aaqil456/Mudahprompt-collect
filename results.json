@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23T05:10:15.059439",
+    "timestamp": "2026-12-23T13:16:45.598518",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39766,6 +39766,46 @@
             "date": "2026-12-23T00:17:44+00:00",
             "message_id": 10554,
             "message_key": "@testingcatalog:10554"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-23T12:26:08+00:00",
+            "message_id": 10559,
+            "message_key": "@testingcatalog:10559"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Cohere \u2764\ufe0f Aleph Alpha\n\nThe business combination between Cohere and Germany's Aleph Alpha has officially closed after regulatory approvals were granted.\n\n> Both teams now operate globally under the Cohere brand, anchored in Canada and Germany for sovereign AI deployments. Aleph Alpha's Ilhan Scheer joins as COO and Samuel Weinbach becomes Chief Research Officer.\n\n-1 AI lab in Germany \ud83d\udc40",
+            "translated_text": "Cohere \u2764\ufe0f Aleph Alpha\n\nGabungan perniagaan antara Cohere dan syarikat Jerman, Aleph Alpha, telah rasmi selesai selepas mendapat kelulusan pihak berkuasa.\n\n> Kedua-dua pasukan kini beroperasi di peringkat global di bawah jenama Cohere, dengan pusat di Kanada dan Jerman untuk pembangunan AI berdaulat. Ilhan Scheer dari Aleph Alpha menyertai sebagai COO dan Samuel Weinbach menjadi Ketua Pegawai Penyelidik.\n\n-1 makmal AI di Jerman \ud83d\udc40",
+            "date": "2026-12-23T12:26:08+00:00",
+            "message_id": 10558,
+            "message_key": "@testingcatalog:10558"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "One-time usage reset and additional usage in exchange for data sharing for training purposes would appear as a dedicated notice in Grok Bot. \n\n> \"Get additional Grok Bot usage - You can reset your limit by allowing your data and interactions to be used to improve Grok Bot. Please review your settings across the services.\"\n\nThe feature itself is already available \ud83d\udc40",
+            "translated_text": "Reset penggunaan sekali dan penggunaan tambahan sebagai tukaran untuk perkongsian data bagi tujuan latihan akan dipaparkan sebagai notis khas dalam Grok Bot.\n\n> \"Dapatkan penggunaan Grok Bot tambahan - Anda boleh menetapkan semula had anda dengan membenarkan data dan interaksi anda digunakan untuk menambah baik Grok Bot. Sila semak tetapan anda merentas perkhidmatan.\"\n\nCiri",
+            "date": "2026-12-23T12:11:52+00:00",
+            "message_id": 10557,
+            "message_key": "@testingcatalog:10557"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 23**\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI Dots can now transcribe live meetings, answer private mid-call questions, and start action items on Mac.\n\u2022 ChatGPT for Financial Services upgraded to GPT-6.3 Astra with Company Screeners, rebuilt filings search, and Office add-ins.\n\u2022 OpenAI now requires approved safety cases for internal inference research and disclosed an unreleased model called IM2.\n\u2022 OpenAI Codex CLI 0.180.0 added the --effort flag for setting reasoning effort in exec and review.\n\u2022 \ud83d\udc40 ChatGPT Business has a hidden opt-in paying $5 per seat weekly in credits for workspace training data.\n\u2022 \ud83d\udc40 OpenAI is working on letting users connect Dots to multiple personal email addresses.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Claude and Claude Duet are rolling out saved website logins in beta on Mac and iOS in the US.\n\u2022 Claude artifacts now support camera and microphone access on web and desktop across all plans.\n\u2022 Anthropic launched resumable messages on the Messages API so Claude can continue past output or time limits.\n\u2022 Claude Projects can now message each other in beta on Pro, Max, and Ultra plans.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Grok Bot is now live in iMessage for direct chats and group chats with friends via the iOS app.\n\u2022 Grok Bot doubled weekly usage limits for all individual plans through January 4.\n\u2022 \ud83d\udc40 Grok Bot is working on linking Zoom, Teams, Meet, and X accounts so it recognizes you on calls (via nima_owji).\n\u2022 \ud83d\udc40 Grok Bot is working on a snowflake Bot, group-chat message links, place Call buttons, and live computer view (via alexmichael).\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity v2.43.0 opened Remote Agents to all personal plans and added custom theme plugins and an enhanced file viewer.\n\u2022 \ud83d\udc40 A gemini-4-neon-2-qcd identifier surfaced in Google Cloud quota data, hinting at Gemini 4 Neon 2 (via StatsWire).\n\u2022 \ud83d\udc40 Antigravity is adding an Import tool for migrating setups and chats from Claude Code, Codex, and Cursor.\n\u2022 \ud83d\udc40 Google is hiding an inactive Santa hat gift in Antigravity that opens to a Gemini usage limits reset (via alexmichael).\n\u2022 Google Labs updated Tabletop with recurring shared tasks, web image tabs, and a cleaner mobile chat layout.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity Computer now lets users add on-demand GPUs inside a thread with custom spend caps.\n\u2022 Perplexity for Engineering launched on Windows via desktop app and CLI.\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral Vibe launched a $74.99/month Max plan with 5x Pro usage and $75 in external API credits.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 Microsoft Copilot is rolling out Claude Opus 5.6 and Sonnet 5.6 across Copilot Chat, Cowork, Studio, and Office apps.\n\n\ud83d\udd25 **OPENROUTER**\n\u2022 OpenRouter now lets agents top up account balances directly in chat via Stripe's Machine Payments Protocol.\n\n\ud83d\udd25 **ALIBABA**\n\u2022 Alibaba Cloud Model Studio released HappyOyster 1.5 Adventure world model with 720p output, preset actions, and 10-minute sessions.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 23 Dis**\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI Dots kini boleh transkrip mesyuarat secara langsung, jawab soalan peribadi semasa panggilan, dan mula tugasan di Mac.\n\u2022 ChatGPT untuk Perkhidmatan Kewangan dinaik taraf kepada GPT-6.3 Astra dengan Penyaring Syarikat, carian fail yang dibina semula, dan tambahnilai Office.\n\u2022 OpenAI kini wajibkan kes keselamatan yang diluluskan untuk penyelidikan inferens dalaman dan mendedahkan model yang belum dikeluarkan bernama IM2.\n\u2022 OpenAI Codex CLI 0.180.0 menambah tanda --effort untuk menetapkan usaha penaakulan dalam exec dan review.\n\u2022 \ud83d\udc40 ChatGPT Business ada pilihan tersembunyi yang bayar $5 bagi setiap tempat duduk setiap minggu dalam bentuk kredit untuk data latihan ruang kerja.\n\u2022 \ud83d\udc40 OpenAI sedang berusaha",
+            "date": "2026-12-23T08:54:37+00:00",
+            "message_id": 10556,
+            "message_key": "@testingcatalog:10556"
         }
     ]
 }
