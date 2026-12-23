@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23T19:49:07.015420",
+    "timestamp": "2026-12-23T23:59:54.487813",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39856,6 +39856,36 @@
             "date": "2026-12-23T16:21:39+00:00",
             "message_id": 10563,
             "message_key": "@testingcatalog:10563"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-23T21:24:22+00:00",
+            "message_id": 10570,
+            "message_key": "@testingcatalog:10570"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: Sam Altman is proposing a U.S. federal AI agency to regulate frontier labs, saying the company has already slowed capability growth on its own to focus on safety.\n\nThe agency would oversee only the small group of companies building the most advanced models, limited to systems capable of causing catastrophic harm.\n\nIt would set shared capability thresholds, require safety cases to advance, inspect lab development, and eventually cap AI intelligence relative to humans.\n\nAltman favors a single national framework over state-by-state rules, while still engaging California and other states for now, with the agency later leading global standards.\n\nNo hope \ud83d\udc40",
+            "translated_text": "OPENAI: Sam Altman cadangkan penubuhan agensi AI persekutuan di Amerika Syarikat untuk selia makmal-makmal canggih, sambil beritahu syarikatnya dah pun perlahankan pembangunan keupayaan untuk beri tumpuan pada aspek keselamatan.\n\nAgensi itu hanya akan memantau kumpulan kecil syarikat yang membina model paling canggih, terutamanya sistem yang ada potensi bawa bahaya besar.\n\nIa akan tetapkan tahap keupayaan bersama, wajibkan laporan keselamatan sebelum maju ke depan, periksa pembangunan makmal, dan akhirnya tetapkan had kecerdasan AI berbanding manusia.\n\nAltman lebih suka rangka kerja nasional yang seragam berbanding peraturan mengikut negeri, walaupun buat masa ni masih berbincang dengan California dan negeri lain, dengan harapan agensi itu nanti boleh menerajui standard global.\n\nTiada harapan",
+            "date": "2026-12-23T21:24:22+00:00",
+            "message_id": 10569,
+            "message_key": "@testingcatalog:10569"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ANTHROPIC \ud83d\udd25: Claude Code Projects can now message each other on Pro, Max and Ultra plans.\n\nEach project keeps separate context, so users can ask Claude to query another project and return the answer to the active chat.\n\nClaude previews the first outgoing message before sending, and messaging can be turned off per project in settings.\n\nIMO, Projects should have been Bots from the beginning.",
+            "translated_text": "ANTHROPIC \ud83d\udd25: Claude Code Projects sekarang dah boleh hantar mesej antara satu sama lain untuk pelan Pro, Max dan Ultra.\n\nSetiap projek ada konteks yang berasingan, jadi pengguna boleh minta Claude rujuk projek lain dan bagi jawapan terus ke chat yang sedang aktif.\n\nClaude akan tunjuk dulu mesej keluar sebelum dihantar, dan fungsi mesej ni boleh ditutup ikut projek dalam bahagian tetapan.\n\nPendapat saya, Projects ni patutnya jadi Bot sejak dari awal lagi.",
+            "date": "2026-12-23T20:11:31+00:00",
+            "message_id": 10568,
+            "message_key": "@testingcatalog:10568"
         }
     ]
 }
