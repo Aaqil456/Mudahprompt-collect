@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-24T23:58:00.985251",
+    "timestamp": "2026-12-25T13:15:49.931269",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -39986,6 +39986,36 @@
             "date": "2026-12-24T22:58:57+00:00",
             "message_id": 10576,
             "message_key": "@testingcatalog:10576"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Merry Christmas! \ud83c\udf85\n\nWishing everyone loads of new model releases, frontier advancements, new agents, and cool features for testing. \n\nI'm sure they will all arrive.\n\nSoon \ud83d\udc40\ud83d\udc40\ud83d\udc40",
+            "translated_text": "Selamat Hari Krismas! \ud83c\udf85\n\nSemoga anda semua mendapat banyak pelancaran model baru, kemajuan teknologi terkini, ejen baru, dan ciri-ciri menarik untuk dicuba.\n\nSaya pasti semuanya akan tiba.\n\nTak lama lagi \ud83d\udc40\ud83d\udc40\ud83d\udc40",
+            "date": "2026-12-25T13:05:39+00:00",
+            "message_id": 10583,
+            "message_key": "@testingcatalog:10583"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 25**\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udea8 Elon Musk said Grok 4.8 will use a 1.8T looped model with a post-Christmas beta, while a 3.6T model started training.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity rolled out a free holiday Gemini quota reset without changing users' regular weekly refresh dates.\n\u2022 Antigravity is now localized in 30 languages, auto-matching your system language on desktop with instant switching in Settings.\n\u2022 \ud83d\udc40 A Blender plugin for 3D creation was spotted in Antigravity Insiders and looks close to release (via lberondroth).\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral shipped an upgraded Vibe coding harness, boosting Nano (31\u219242) and Flash (43\u219247) on Artificial Analysis.\n\n\ud83d\udd25 **META**\n\u2022 \ud83d\udc40 Meta Muse email creation is now available in the EU for all users (via oncescuradu).\n\u2022 A Dutch court ordered Meta to halt smart glasses sales in the Netherlands over covert filming privacy risks, per Reuters.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity granted 100,000 bonus holiday credits to paying Mac, Windows, and CLI users through January 2.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 GitHub Copilot for JetBrains added preview cron triggers for automations, inline chat handoff, remote sessions, and MCP elicitation.\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI faces a $90B 2027 compute bill across cloud deals, adding pressure to IPO next spring, per The Information.\n\n\ud83d\udd25 **NOUS RESEARCH**\n\u2022 Hermes Agent v1.1.1 shipped with a Hermes Mobile sign-in fix for v1.1.0 gateways and 45 merged PRs across all channels.\n\n\ud83d\udd25 **ARTIFICIAL ANALYSIS**\n\u2022 Artificial Analysis launched DeepRSI v1.1 for 48-hour ML research evaluations, led by Claude Opus 5.6 (max) at 1987 Elo.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 25 Dis**\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udea8 Elon Musk memaklumkan bahawa Grok 4.8 akan menggunakan model gelung 1.8T dengan versi beta selepas Krismas, manakala model 3.6T sudah mula dilatih.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity telah melancarkan tetapan semula kuota Gemini percuma untuk musim cuti tanpa mengubah tarikh muat semula mingguan biasa pengguna.\n\u2022 Antigravity kini diset tempatan dalam 30 bahasa, memadankan bahasa sistem anda secara automatik pada komputer dengan pertukaran pantas di Tetapan.\n\u2022 \ud83d\udc40 Palam (plugin) Blender untuk penghasilan 3D dikesan dalam kalangan ahli Antigravity Insiders dan kelihatan hampir dilancarkan (melalui lberondroth).\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral mengeluarkan alat pengekodan Vibe yang dinaik taraf, meningkatkan prestasi Nano (31\u219242) dan Flash (43\u219247) di Artificial Analysis.\n\n\ud83d\udd25 **META**\n\u2022 \ud83d\udc40 Penghasilan emel Meta Muse kini tersedia di EU untuk semua pengguna (melalui oncescuradu).\n\u2022 Mahkamah Belanda mengarahkan Meta supaya menghentikan jualan cermin mata pintar di Belanda berhubung risiko privasi merakam secara sembunyi, menurut Reuters.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity memberikan 100,000 kredit bonus cuti kepada pengguna berbayar Mac, Windows, dan CLI sehingga 2 Januari.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 GitHub Copilot untuk JetBrains menambah pencetus cron pratonton untuk automasi, penyerahan sembang sebaris, sesi jauh, dan peng Pengekodan MCP.\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI berdepan bil pengkomputeran sebanyak $90B menjelang 2027 merentasi perjanjian awan, sekali gus meningkatkan tekanan untuk menawarkan IPO pada musim bunga depan, menurut The Information.\n\n\ud83d\udd25 **NOUS RESEARCH**\n\u2022 Hermes Agent v1.1.1 dikeluarkan dengan pembetulan log masuk Hermes Mobile untuk laluan (gateway) v1.1.0 dan 45 PR digabungkan merentasi semua saluran.\n\n\ud83d\udd25 **ARTIFICIAL ANALYSIS**\n\u2022 Artificial Analysis melancarkan DeepRSI v1.1 untuk penilaian penyelidikan ML selama 48 jam, diterajui oleh Claude Opus 5.6 (maksimum) pada 1987 Elo.",
+            "date": "2026-12-25T10:28:35+00:00",
+            "message_id": 10582,
+            "message_key": "@testingcatalog:10582"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Antigravity desktop app is now available in 30 languages.\n\nThe app detects the OS language on launch, covering Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, Vietnamese, and more.\n\nUsers can also change languages without a restart under Settings > Appearance > Language.",
+            "translated_text": "GOOGLE \ud83d\udd25: Aplikasi desktop Antigravity sekarang dah ada dalam 30 bahasa.\n\nAplikasi ni akan kesan bahasa OS masa mula-mula buka, termasuklah Jepun, Korea, Sepanyol, Portugis, Cina Ringkas dan Tradisional, Perancis, Jerman, Hindi, Vietnam, dan banyak lagi.\n\nPengguna juga boleh tukar bahasa tanpa perlu mula semula, cuma pergi ke Settings > Appearance > Language.",
+            "date": "2026-12-25T09:13:00+00:00",
+            "message_id": 10581,
+            "message_key": "@testingcatalog:10581"
         }
     ]
 }
