@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-26T11:34:01.249464",
+    "timestamp": "2026-12-26T17:27:35.143256",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40056,6 +40056,16 @@
             "date": "2026-12-26T08:20:30+00:00",
             "message_id": 10586,
             "message_key": "@testingcatalog:10586"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Anthropic is developing Playable pages for Claude**](https://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude/)\n\nAnthropic is working on \"Playable pages\", new interactive and step-based experiences.\n\n> Chats display a dedicated preview card that opens into an interactive side pane on web and desktop, or a full-screen view on mobile.\n\n> Pages support two-way chat replies with suggested follow-ups and step-specific inputs that post back into the main thread labeled with the page name.\n\nIt seems to be another generative UI experiment from Anthropic, following many others.\n\nAI will wrap the internet \ud83d\udc40\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "translated_text": "[**Anthropic sedang membangunkan Playable pages untuk Claude**](https://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude/)\n\nAnthropic sedang membangunkan \"Playable pages\", iaitu pengalaman interaktif dan berasaskan langkah baharu.\n\n> Chat memaparkan kad pratonton khusus yang dibuka menjadi panel sisi interaktif pada web dan desktop, atau paparan skrin penuh pada mudah alih.\n\n> Halaman ini menyokong balasan chat duahala berserta cadangan susulan dan input khusus langkah yang disiarkan semula ke dalam bebenang utama dengan label nama halaman.\n\nIa kelihatan seperti satu lagi eksperimen UI generatif daripada Anthropic, susulan pelbagai eksperimen sebelum ini.\n\nAI akan merangkumi seluruh internet \ud83d\udc40\n\n\ud83d\uddde #anthropic @testingcatalog",
+            "date": "2026-12-26T13:33:31+00:00",
+            "message_id": 10588,
+            "message_key": "@testingcatalog:10588"
         }
     ]
 }
