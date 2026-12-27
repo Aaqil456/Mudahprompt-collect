@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-27T08:23:35.612663",
+    "timestamp": "2026-12-27T15:56:03.470678",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40126,6 +40126,46 @@
             "date": "2026-12-27T08:02:28+00:00",
             "message_id": 10594,
             "message_key": "@testingcatalog:10594"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-27T15:17:51+00:00",
+            "message_id": 10598,
+            "message_key": "@testingcatalog:10598"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\nThe rollout comes with a Prohibited Use Policy update banning use of Gemini to break cryptographic schemes, weaken hardness assumptions, or narrow computational complexity gaps that affect cryptography.\n\nDeepMind cites AI-assisted cryptanalysis accelerating risks to existing encryption, following a December 2 NSA, CISA, and ONCD advisory urging a faster move to post-quantum cryptography.\n\nDefensive security work, post-quantum migration, textbook study, and mathematical proof checks remain allowed, though DeepMind notes occasional false-positive refusals may occur while guardrails are refined.",
+            "translated_text": "GOOGLE \ud83d\udd25: DeepMind sedang perkenalkan langkah keselamatan kripto pada Gemini Carbon dan Neon untuk sekat cubaan memecahkan sistem enkripsi yang meluas digunakan.\n\nPelancaran ini hadir bersama kemas kini Polisi Penggunaan Terlarang yang melarang penggunaan Gemini untuk memecahkan skema kriptografi, melemahkan andaian keselamatan, atau merapatkan jurang kerumitan pengiraan yang menjejaskan kriptografi.\n\nDeepMind menyatakan analisis kripto bantuan AI mempercepatkan risiko kepada enkripsi sedia ada, berikutan nasihat NSA, CISA, dan ONCD pada 2 Disember lalu yang menggesa peralihan lebih pantas kepada kriptografi pasca-kuantum.\n\nKerja keselamatan pertahanan, migrasi pasca-kuantum, kajian buku teks, dan semakan bukti matematik masih dibenarkan, walaupun DeepMind memaklumkan penolakan positif palsu mungkin berlaku semasa sistem kawalan ini terus disempurnakan.\n\nMarket Events: Update Pasaran\nTop Mindshare Gainers: Projek Crypto Viral Hari Ini",
+            "date": "2026-12-27T15:17:51+00:00",
+            "message_id": 10597,
+            "message_key": "@testingcatalog:10597"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "In case you missed it, Mistral Vibe on desktop already has an effort selector.\n\nFinally had a chance to test loads of new products more deeply lately.\n\nRight now I'm running Mistral 5 Nano as my main local model on the Surface Ultra laptop.\n\nWith the Nvidia-optimized image and the Hermes harness, it flies.\n\nMistral made a really good local model!\n\nTesting will continue... \ud83d\udc40",
+            "translated_text": "Kalau anda terlepas pandang, Mistral Vibe di desktop dah ada pilihan tahap usaha.\n\nBaru ada masa untuk uji banyak produk baru dengan lebih mendalam kebelakangan ini.\n\nSekarang ni saya guna Mistral 5 Nano sebagai model tempatan utama saya di komputer riba Surface Ultra.\n\nDengan imej dioptimumkan Nvidia dan rangka Hermes, memang laju.\n\nMistral memang buat model tempatan yang sangat bagus!\n\nUjian akan diteruskan... \ud83d\udc40",
+            "date": "2026-12-27T14:53:40+00:00",
+            "message_id": 10596,
+            "message_key": "@testingcatalog:10596"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Grok 4.8 Artificial Analysis scores revealed before launch**](https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/)\n\nElon Musk shared internal benchmarks placing Grok 4.8\u2019s 1.8T model sixth at 56.8, up 22.4 points from Grok 4.7. He reported further improvements but no public release. Rival Gemini Neon 2 scores cited in the thread were projections.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "translated_text": "[**Skor Analisis Buatan Grok 4.8 didedahkan sebelum pelancaran**](https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/)\n\nElon Musk berkongsi penanda aras dalaman yang meletakkan model 1.8T Grok 4.8 di tempat keenam dengan 56.8 mata, meningkat sebanyak 22.4 mata berbanding Grok 4.7. Beliau melaporkan ada penambahbaikan lagi tetapi belum ada pelancaran rasmi untuk orang ramai. Skor saingan Gemini Neon 2 yang disebut dalam perbincangan itu hanyalah unjuran sahaja.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "date": "2026-12-27T08:32:08+00:00",
+            "message_id": 10595,
+            "message_key": "@testingcatalog:10595"
         }
     ]
 }
