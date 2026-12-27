@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-27T01:15:26.551061",
+    "timestamp": "2026-12-27T08:23:35.612663",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40116,6 +40116,16 @@
             "date": "2026-12-26T22:02:45+00:00",
             "message_id": 10589,
             "message_key": "@testingcatalog:10589"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI \ud83d\udd25: Internal Grok 4.8 benchmarks on Artificial Analysis v5.1.1 put the 1.8T looped frontrunner at 56.8 (#6), up 22.4 points from Grok 4.7.\n\nThe 1.8T candidate sits ahead of Gemini 4 Carbon (55.3), Gemini Helium (55.3), and Claude Opus 5.5 (55.1).\n\nThe chart also reveals a smaller 500B frontrunner at 46.7 (#13) and shows the 1.8T SFT base (38.1) ahead of the 1.7T SFT base (32.6) before RL gains.\n\nElon Musk noted these are earlier scores with further improvements already made, and said the 3.6T looped model now in training would likely be needed to match rumored (fake) Gemini 4 Neon 2 numbers.\n\nSoon \ud83d\udc40",
+            "translated_text": "SPACEXSI \ud83d\udd25: Penanda aras Grok 4.8 dalaman pada Artificial Analysis v5.1.1 meletakkan model hadapan gelung 1.8T pada 56.8 (#6), naik 22.4 mata berbanding Grok 4.7.\n\nKandidat 1.8T itu berada di hadapan Gemini 4 Carbon (55.3), Gemini Helium (55.3), dan Claude Opus 5.5 (55.1).\n\nCarta itu juga mendedahkan model hadapan 500B yang lebih kecil pada 46.7 (#13) dan menunjukkan asas SFT 1.8T (38.1) di hadapan asas SFT 1.7T (32.6) sebelum peningkatan RL.\n\nElon Musk menyatakan ini adalah skor awal dengan penambahbaikan lanjut telah pun dibuat, dan berkata model gelung 3.6T yang kini dalam latihan mungkin diperlukan untuk menandingi nombor khabar angin (palsu) Gemini 4 Neon 2.\n\nTidak lama lagi \ud83d\udc40",
+            "date": "2026-12-27T08:02:28+00:00",
+            "message_id": 10594,
+            "message_key": "@testingcatalog:10594"
         }
     ]
 }
