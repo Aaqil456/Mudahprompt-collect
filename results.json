@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-26T17:27:35.143256",
+    "timestamp": "2026-12-27T01:15:26.551061",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40066,6 +40066,56 @@
             "date": "2026-12-26T13:33:31+00:00",
             "message_id": 10588,
             "message_key": "@testingcatalog:10588"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI reportedly tests new Sol model with selected partners**](https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/)\n\nLeaked reports suggest OpenAI is testing new Sol models with partners under the codenames haylo-alpha and hanova-alpha. Pricing reportedly matches GPT-6.2 Sol, but model identities and limited request routing remain unconfirmed.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI dilaporkan sedang uji model Sol baharu dengan rakan kongsi terpilih**](https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/)\n\nLaporan yang tular mendapati OpenAI sedang menguji model Sol baharu bersama rakan kongsi di bawah nama kod haylo-alpha dan hanova-alpha. Harganya dikatakan sama seperti GPT-6.2 Sol, tetapi identiti model dan had laluan permintaan masih belum disahkan.\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-27T00:14:23+00:00",
+            "message_id": 10593,
+            "message_key": "@testingcatalog:10593"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google testers spot Gemini 4 Neon routing and Hydrogen Fast**](https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/)\n\nTesters report possible Gemini 4 Neon routing changes in Antigravity, newer Cobalt snapshots, and a Hydrogen Fast model identifier in Google Cloud records. Google has not confirmed these changes or a Gemini 4 Neon 2 release.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Penguji Google dikesan laluan Gemini 4 Neon dan Hydrogen Fast**](https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/)\n\nPenguji melaporkan kemungkinan perubahan laluan Gemini 4 Neon dalam Antigravity, syot kilat Cobalt yang lebih baharu, dan pengecam model Hydrogen Fast dalam rekod Google Cloud. Google masih belum mengesahkan perubahan ini atau pelancaran Gemini 4 Neon 2.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-27T00:04:33+00:00",
+            "message_id": 10592,
+            "message_key": "@testingcatalog:10592"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: An early sneak peek into Account Activity stats on Antigravity. \n\n> A breakdown across models, surfaces, and workflows in 1Y, 90D, and 30D timeframes are available. \n\n> Users will be able to customize and share their stats as images. \n\nToken flexing \ud83d\udcaa\ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Pratonton awal untuk statistik Aktiviti Akaun di Antigravity. \n\n> Pecahan merentas model, platform dan alir kerja dalam tempoh masa 1T, 90H, dan 30H kini tersedia. \n\n> Pengguna boleh sesuaikan dan kongsi statistik mereka dalam bentuk imej. \n\nPamerkan token \ud83d\udcaa\ud83d\udc40",
+            "date": "2026-12-26T23:43:06+00:00",
+            "message_id": 10591,
+            "message_key": "@testingcatalog:10591"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-26T22:02:45+00:00",
+            "message_id": 10590,
+            "message_key": "@testingcatalog:10590"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\nUsers who build and share standout apps in the X announcement thread can also receive holiday presents.",
+            "translated_text": "GOOGLE \ud83d\udd25: Antigravity sekarang membolehkan semua pengguna melancarkan aplikasi terus dari agen jauh yang dihoskan di Google Cloud.\n\nPengguna yang membina dan berkongsi aplikasi menarik di dalam bebenang pengumuman X juga berpeluang menerima hadiah perayaan.",
+            "date": "2026-12-26T22:02:45+00:00",
+            "message_id": 10589,
+            "message_key": "@testingcatalog:10589"
         }
     ]
 }
