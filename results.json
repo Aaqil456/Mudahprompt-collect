@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28T00:42:27.643999",
+    "timestamp": "2026-12-28T18:42:53.954620",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40226,6 +40226,46 @@
             "date": "2026-12-27T22:44:26+00:00",
             "message_id": 10602,
             "message_key": "@testingcatalog:10602"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "MOONSHOT \ud83d\udd25: Kimi K3.2 Flash is now live on the Kimi API with a 1M-token context window and native image and video input.\n\n> API pricing is set at $0.30 per 1M input tokens, $0.006 per 1M cached input tokens, and $1.20 per 1M output tokens.\n\n> On published benchmarks at max reasoning effort, it leads DeepSeek V4.1 Flash, MiniMax M4, GPT-6.2 Sol, and Claude Opus 5.5 on APEX-Agents (76.2), AutomationBench-AA (76.0), and GDP.pdf v1.1 (49.0).\n\n> It also scores 60.6 on Terminal-Bench 4.1, 82.1 on OSWorld v2.1, 93.2 on GPQA-Diamond, and 83.9 on MMMU-Pro.",
+            "translated_text": "MOONSHOT \ud83d\udd25: Kimi K3.2 Flash sekarang dah ada di Kimi API dengan kapasiti context window 1 juta token serta sokongan input imej dan video secara native.\n\n> Harga API ditetapkan pada $0.30 untuk setiap 1 juta token input, $0.006 untuk setiap 1 juta token input yang dicache, dan $1.20 untuk setiap 1 juta token output.\n\n> Berdasarkan ujian penanda aras yang diterbitkan pada tahap usaha penaakulan maksimum, model ini memotong kedudukan DeepSeek V4.1 Flash, MiniMax M4, GPT-6.2 Sol, dan Claude Opus 5.5 untuk APEX-Agents (76.2), AutomationBench-AA (76.0), dan GDP.pdf v1.1 (49.0).\n\n> Ia juga mencatat skor 60.6 pada Terminal-Bench 4.1, 82.1 pada OSWorld v2.1, 93.2 pada GPQA-Diamond, dan 83.9 pada MMMU-Pro.",
+            "date": "2026-12-28T17:19:36+00:00",
+            "message_id": 10609,
+            "message_key": "@testingcatalog:10609"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-28T13:55:26+00:00",
+            "message_id": 10608,
+            "message_key": "@testingcatalog:10608"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "OPENAI \ud83d\udd25: Advertising revenue is expected to cover the full cost of serving all free ChatGPT users in 2027, per Financial Times.\n\nChatGPT ads launched in February for Free and $8/month Go tiers, hitting a $1B annualized run rate by August and expanding to 89 countries with over 100,000 advertisers by October.\n\nEarlier investor projections put ad revenue at $2.5B for 2026 and $11B in 2027, with a long-term target of $100B by 2030.\n\nHigher paid tiers stay ad-free, while free users can opt out of ads in exchange for lower daily message limits as OpenAI prepares for a possible 2027 IPO.",
+            "translated_text": "OPENAI: Pendapatan iklan dijangka mampu menampung kos penuh untuk menampung semua pengguna percuma ChatGPT menjelang 2027, menurut Financial Times.\n\nIklan ChatGPT dilancarkan pada Februari untuk pelan Percuma dan Go berharga $8 sebulan, mencapai kadar runtan disetahunkan sebanyak $1B menjelang Ogos dan berkembang ke 89 negara dengan lebih 100,000 pengiklan menjelang Oktober.\n\nUnjuran pelabur awal meletakkan pendapatan iklan pada $2.5B untuk 2026 dan $11B pada 2027, dengan sasaran jangka panjang sebanyak $100B menjelang 2030.\n\nPelan berbayar lebih tinggi kekal bebas iklan, manakala pengguna percuma boleh memilih untuk tidak menyertai iklan sebagai tukaran kepada had mesej harian yang lebih rendah sementara OpenAI bersedia untuk kemungkinan IPO 2027.",
+            "date": "2026-12-28T13:55:26+00:00",
+            "message_id": 10607,
+            "message_key": "@testingcatalog:10607"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 28**\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\u2022 DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\u2022 \ud83d\udc40 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n\u2022 \ud83d\udc40 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n\u2022 \ud83d\udc40 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udc40 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n\u2022 \ud83d\udc40 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n\u2022 Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n\n\ud83d\udd25 **DEEPSEEK**\n\u2022 DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n\n\ud83d\udd25 **TELEGRAM**\n\u2022 Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30\u201338MB.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 \ud83d\udc40 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n\n\ud83d\udd25 **AMAZON**\n\u2022 Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n\n\ud83d\udd25 **TENCENT**\n\u2022 Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 28 Dis**\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity sekarang membolehkan semua pengguna melancarkan aplikasi secara terus daripada ejen jauh yang dihoskan di Google Cloud.\n\u2022 DeepMind mula melancarkan langkah keselamatan kriptografi pada Gemini Carbon and Neon untuk menyekat cubaan memecahkan sistem pengekodan yang meluas.\n\u2022 \ud83d\udc40 AI Studio tidak lama lagi akan membolehkan pengguna melancarkan aplikasi secara percuma daripada ejen pengekodan seperti Antigravity, Codex, dan Claude Code.\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI terus menetapkan semula had kadar penggunaan Codex setiap hari sepanjang cuti, dengan satu lagi tetapan semula pada 27 Dis.\n\u2022 \ud83d\udc40 ChatGPT sedang membangunkan pemain Spotify terbenam untukstrim lagu penuh dalam chat dan menguruskan Lagu Disukai (Liked Songs).\n\u2022 \ud83d\udc40 OpenAI sedang menguji model Sol baharu dengan rakan kongsi, dinamakan kod haylo-alpha dan hanova-alpha (melalui to_zix).\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udc40 Elon Musk berkongsi skor dalaman yang meletakkan calon Grok 4.8 1.8T pada 56.8 di Artificial Analysis, mendahului Gemini 4 Carbon.\n\u2022 \ud83d\udc40 Projek Bot Grok kini mempunyai Peti Masuk Projek khas untuk mesej rakan sepasukan, tugasan siap, dan larian berjadual (melalui nima_owji).\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity menyediakan DeepSeek V4.1 Flash dan Amazon Ergo 1.0 secara percuma kepada langganan berbayar Mac, Windows, dan CLI hingga 31 Januari.\n\u2022 Aplikasi pengekodan Mac, Windows, dan CLI Perplexity telah melepasi 2 trilion token dalam masa 9 hari sejak pelancaran.\n\n\ud83d\udd25 **DEEPSEEK**\n\u2022 API Carian DeepSeek kini menyokong carian imej, membolehkan pengguna mencari imej dengan teks atau mencari imej yang serupa.\n\n\ud83d\udd25 **TELEGRAM**\n\u2022 Telegram menghebahkan sumber terbuka TinyASR, pengecaman pertuturan luar talian pada peranti yang merangkumi 75 bahasa dalam pek sekitar 30\u201338MB.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 \ud83d\udc40 Anthropic sedang membangunkan \"Playable pages,\" pengalaman interaktif berasaskan langkah yang dibuka di panel sisi atau skrin penuh.\n\n\ud83d\udd25 **AMAZON**\n\u2022 Amazon sedang berunding dengan Meta and OpenAI untuk menyambungkan ejen beli-belah AI mereka ke kedainya, menurut Financial Times.\n\n\ud83d\udd25 **TENCENT**\n\u2022 Model Hy 3D 3.6 Tencent kini tersedia melalui OpenRouter.\n\n\ud83d\udd25 **MISTRAL**\n\u2022 Mistral mendedahkan insiden keselamatan bulan November yang memberi penceroboh akses kepada beberapa sandbox Vibe, menurut Reuters.",
+            "date": "2026-12-28T09:05:31+00:00",
+            "message_id": 10605,
+            "message_key": "@testingcatalog:10605"
         }
     ]
 }
