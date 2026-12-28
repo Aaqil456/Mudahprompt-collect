@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-27T20:27:11.377986",
+    "timestamp": "2026-12-28T00:42:27.643999",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40196,6 +40196,36 @@
             "date": "2026-12-27T15:56:56+00:00",
             "message_id": 10599,
             "message_key": "@testingcatalog:10599"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**ChatGPT is working on a built-in Spotify music player**](https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/)\n\nChatGPT is working on a hidden built-in Spotify music player inside chats.\n\n> Users will be able to connect Spotify to stream full songs directly in the conversation with inline playback controls and save or remove Liked Songs.\n\n> Until now, Spotify integration in ChatGPT supported only audio previews, full podcast episodes, or opening the Spotify app to play full tracks.\n\nAI will wrap the internet \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**ChatGPT sedang membangunkan pemain muzik Spotify yang terbina dalam**](https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/)\n\nChatGPT sedang menyiapkan pemain muzik Spotify tersembunyi yang terbina terus di dalam ruang perbualan.\n\n> Pengguna boleh sambungkan Spotify untuk strim lagu penuh terus dalam perbualan dengan kawalan pemainan di skrin, serta boleh simpan atau padam Lagu Disukai.\n\n> Sebelum ni, integrasi Spotify dalam ChatGPT hanya menyokong pratonton audio, episod podcast penuh, atau buka aplikasi Spotify untuk mainkan lagu penuh.\n\nAI akan kuasai internet \ud83d\udc40\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-27T23:00:57+00:00",
+            "message_id": 10604,
+            "message_key": "@testingcatalog:10604"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-27T22:44:26+00:00",
+            "message_id": 10603,
+            "message_key": "@testingcatalog:10603"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI \ud83d\udd25: Are we getting a hint that Grok 4.8 is about to be finally released tomorrow? \n\nAt this point, I will take any upgrade to the Grok Bot that is available tbh.\n\nSoon \ud83d\udc40",
+            "translated_text": "SPACEXSI \ud83d\udd25: Ada bayangan ke yang Grok 4.8 akhirnya akan dilancarkan esok?\n\nSetakat ni, apa sahaja upgrade untuk Grok Bot yang ada pun saya terima je.\n\nTak lama lagi \ud83d\udc40",
+            "date": "2026-12-27T22:44:26+00:00",
+            "message_id": 10602,
+            "message_key": "@testingcatalog:10602"
         }
     ]
 }
