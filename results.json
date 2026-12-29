@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28T18:42:53.954620",
+    "timestamp": "2026-12-29T02:13:40.825594",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40266,6 +40266,56 @@
             "date": "2026-12-28T09:05:31+00:00",
             "message_id": 10605,
             "message_key": "@testingcatalog:10605"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-28T21:43:32+00:00",
+            "message_id": 10616,
+            "message_key": "@testingcatalog:10616"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "GOOGLE \ud83d\udd25: Gemini quota on Antigravity has been reset for all users once again! \n\nTesting time! \ud83d\udc40",
+            "translated_text": "GOOGLE \ud83d\udd25: Kuota Gemini dekat Antigravity dah reset untuk semua pengguna sekali lagi! \n\nMasa untuk test! \ud83d\udc40",
+            "date": "2026-12-28T21:43:32+00:00",
+            "message_id": 10615,
+            "message_key": "@testingcatalog:10615"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**SpaceXSI testing built-in presentation editor for Grok Bot**](https://www.testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot/)\n\nSpaceXSI is testing a built-in presentation editor in Grok Bot 1.16.0 to create, edit and present slide decks, with custom themes, speaker notes, version history and multiple export formats. No release date has been announced.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "translated_text": "[**SpaceXSI sedang uji editor pembentangan bina dalam untuk Grok Bot**](https://www.testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot/)\n\nSpaceXSI sedang menguji editor pembentangan bina dalam dalam Grok Bot 1.16.0 untuk buat, edit dan bentangkan slid, lengkap dengan tema tersuai, nota pembentang, sejarah versi dan pelbagai format eksport. Tarikh pelancaran masih belum diumumkan.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "date": "2026-12-28T21:30:53+00:00",
+            "message_id": 10614,
+            "message_key": "@testingcatalog:10614"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenAI adds iPhone and iPad app previews to Codex Cloud**](https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/)\n\nOpenAI added live iPhone and iPad previews to Codex Cloud for ChatGPT Plus, Pro and Business users. Apps can be built and previewed on mobile or desktop without Xcode setup, but native installation still requires a Mac with Xcode.\n\n\ud83d\uddde #openai @testingcatalog",
+            "translated_text": "[**OpenAI tambah paparan pratonton aplikasi iPhone dan iPad pada Codex Cloud**](https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/)\n\nOpenAI telah memperkenalkan fungsi pratonton langsung iPhone dan iPad pada Codex Cloud untuk pengguna ChatGPT Plus, Pro dan Business. Aplikasi boleh dibina dan dipratonton melalui telefon atau komputer tanpa perlu menyediakan Xcode, tapi untuk pemasangan asli, anda masih perlukan Mac yang ada Xcode.\n\n\ud83d\uddde #openai @testingcatalog",
+            "date": "2026-12-28T21:18:28+00:00",
+            "message_id": 10613,
+            "message_key": "@testingcatalog:10613"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-28T21:06:15+00:00",
+            "message_id": 10612,
+            "message_key": "@testingcatalog:10612"
         }
     ]
 }
