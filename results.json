@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-30T00:12:11.003281",
+    "timestamp": "2026-12-30T15:51:52.562834",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40396,6 +40396,56 @@
             "date": "2026-12-29T21:18:53+00:00",
             "message_id": 10622,
             "message_key": "@testingcatalog:10622"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-30T10:33:14+00:00",
+            "message_id": 10632,
+            "message_key": "@testingcatalog:10632"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI \ud83d\udd25: Grok 4.8 has appeared in Grok Bot's code.\n\nThe Grok Bot model list now includes Grok 4.8, sitting above Grok 4.7 and older versions.\nEarlier, many users saw Grok Bot start refusing tasks on safety grounds, which may point to Grok 4.8 already being tested in stealth.\nElon Musk said on Dec 29 that Grok 4.8 is in beta testing with SpaceX, Tesla and trusted partners.\n\nSoon? \ud83d\udc40",
+            "translated_text": "SPACEXSI \ud83d\udd25: Grok 4.8 dah muncul dalam kod Grok Bot.\n\nSenarai model Grok Bot sekarang ada Grok 4.8, berada di atas Grok 4.7 dan versi lama.\nSebelum ni, ramai pengguna nampak Grok Bot mula tolak tugasan atas sebab keselamatan, yang mungkin menunjukkan Grok 4.8 sedang diuji secara senyap-senyap.\nElon Musk ada cakap pada 29 Disember lepas bahawa Grok 4.8 sedang dalam ujian beta dengan SpaceX, Tesla dan rakan kongsi terpilih.\n\nTak lama lagi ke? \ud83d\udc40",
+            "date": "2026-12-30T10:33:14+00:00",
+            "message_id": 10631,
+            "message_key": "@testingcatalog:10631"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Dec 30**\n\n\ud83d\udd25 **ALIBABA**\n\u2022 Alibaba released three Qwen-Audio-4 speech models on its Qwen API, including full-duplex real-time voice.\n\u2022 Alibaba released Qwen-Image-3.5 for image generation and editing, making Qwen the #2 lab on Arena's Image Edit leaderboard.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity added remote chat forking, MCP Apps on the web, plugin sync, and a desktop file viewer.\n\u2022 \ud83d\udea8 A hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon, per Reuters.\n\u2022 \ud83d\udc40 Google is working on video generation inside Antigravity, including text-to-video and image-to-video (via StatsWire).\n\u2022 \ud83d\udc40 Google is planning another Antigravity sidebar redesign with Personal Agents and Team Agents (via StatsWire).\n\n\ud83d\udd25 **MOONSHOT**\n\u2022 Moonshot released an early version of Kimi's Life Science Plugin with 20 scientific skills.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udc40 Grok Bot appears to be getting a new safety filter that is causing many refusals.\n\u2022 \ud83d\udc40 Grok Bot is working on syncing contacts from iPhone, Android, and Mac (via nima_owji).\n\n\ud83d\udd25 **META**\n\u2022 The New York Times published leaked audio of Meta Chief AI Officer Alexandr Wang making provocative AI remarks at a private event last summer.\n\u2022 Alexandr Wang apologized, saying he was asked to explore provocative scenarios and the excerpts were taken out of context.\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI's Tibo issued another Codex usage reset, saying it would be the last for a while.\n\u2022 Oracle is borrowing nearly $16 billion from Broadcom to buy OpenAI's custom Jalape\u00f1o chips, per The Information.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Partners of Anthropic's data-center builder Fluidstack are signing directly with Anthropic and leaving Fluidstack out, per The Information.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity raised its Orchestrator API request size limit from 32 MiB to 128 MiB.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 OpenClaw 2026.12.24 now asks users to review plugin and skill installations on an install card.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 30 Dis**\n\n\ud83d\udd25 **ALIBABA**\n\u2022 Alibaba lancarkan tiga model pertuturan Qwen-Audio-4 pada API Qwen, termasuk suara masa nyata dupleks penuh.\n\u2022 Alibaba lancarkan Qwen-Image-3.5 untuk penjanaan dan suntingan imej, menjadikan Qwen makmal kedua terbaik di carta pendahulu Suntingan Imej Arena.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity tambah fungsi percabangan sembang jauh, Apl MCP di web, penyelarasan palam, dan papar fail desktop.\n\u2022 \ud83d\udea8 Seorang penggodam mencuri kod daripada Gemini 4 Hydrogen dan Gemini 4 Carbon, menurut Reuters.\n\u2022 \ud83d\udc40 Google sedang usahakan penjanaan video dalam Antigravity, termasuk teks-ke-video dan imej-ke-video (melalui StatsWire).\n\u2022 \ud83d\udc40 Google merancang satu lagi reka bentuk semula saiz sisi Antigravity dengan Ejen Peribadi dan Ejen Pasukan (melalui StatsWire).\n\n\ud83d\udd25 **MOONSHOT**\n\u2022 Moonshot lancarkan versi awal Palam Sains Hayat Kimi dengan 20 kemahiran saintifik.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udc40 Grok Bot nampaknya mendapat penapis keselamatan baharu yang menyebabkan banyak penolakan.\n\u2022 \ud83d\udc40 Grok Bot sedang usahakan penyelarasan kenalan dari iPhone, Android, dan Mac (melalui nima_owji).\n\n\ud83d\udd25 **META**\n\u2022 The New York Times menerbitkan audio tiruan Ketua AI Meta, Alexandr Wang, yang mengeluarkan kenyataan AI yang mencabar pada majlis persendirian musim panas lalu.\n\u2022 Alexandr Wang memohon maaf, dengan menyatakan beliau diminta meneroka senario mencabar dan petikan itu telah dikeluarkan daripada konteks sebenar.\n\n\ud83d\udd25 **OPENAI**\n\u2022 Tibo dari OpenAI mengeluarkan satu lagi tetapan semula penggunaan Codex, dan menyatakan ia adalah yang terakhir buat masa ini.\n\u2022 Oracle meminjam hampir $16 bilion daripada Broadcom untuk membeli cip tersuai Jalape\u00f1o milik OpenAI, menurut The Information.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Rakan kongsi pembina pusat data Anthropic, Fluidstack, menandatangani perjanjian terus dengan Anthropic dan meninggalkan Fluidstack, menurut The Information.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity menaikkan had saiz permintaan API Orchestrator daripada 32 MiB kepada 128 MiB.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 OpenClaw 2026.12.24 kini meminta pengguna menyemak pemasangan palam dan kemahiran pada kad pemasangan.",
+            "date": "2026-12-30T10:24:18+00:00",
+            "message_id": 10630,
+            "message_key": "@testingcatalog:10630"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-30T09:28:04+00:00",
+            "message_id": 10629,
+            "message_key": "@testingcatalog:10629"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ALIBABA \ud83d\udd25: Qwen-Image-3.5 is out for image generation and editing.\n\nIt scores 1,481 on Arena's single-image editing board, above Nano Banana 3 at 1,470 and level with GPT-Image-2.6 Sunburst (Medium).\nUnedited pixels stay consistent through more than 100 edit rounds, and up to 10 reference images can go into one prompt.\nTransparent RGBA images come out natively, with text rendered in dozens of languages.\nAPI pricing starts at $0.008 per input image and $0.012 per 1K output image, or $0.024 at 2K.",
+            "translated_text": "ALIBABA \ud83d\udd25: Qwen-Image-3.5 dah keluar untuk hasilkan dan edit gambar.\n\nDia dapat 1,481 markah dekat papan edit gambar tunggal Arena, lagi tinggi dari Nano Banana 3 yang dapat 1,470 dan sama taraf dengan GPT-Image-2.6 Sunburst (Medium).\nPixel asal kekal konsisten walaupun dah buat lebih 100 pusingan edit, dan boleh guna sampai 10 gambar rujukan dalam satu prompt.\nGambar RGBA telus boleh dihasilkan secara terus, lengkap dengan teks dalam pelbagai bahasa.\nHarga API bermula dari $0.008 untuk setiap gambar input dan $0.012 untuk 1K gambar output, atau $0.024 untuk 2K.",
+            "date": "2026-12-30T09:28:04+00:00",
+            "message_id": 10628,
+            "message_key": "@testingcatalog:10628"
         }
     ]
 }
