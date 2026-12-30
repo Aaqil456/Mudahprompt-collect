@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-29T10:32:50.227707",
+    "timestamp": "2026-12-30T00:12:11.003281",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40346,6 +40346,56 @@
             "date": "2026-12-29T07:59:29+00:00",
             "message_id": 10617,
             "message_key": "@testingcatalog:10617"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "We are getting out of \u26a1\ufe0f\u26a1\ufe0f\u26a1\ufe0f very soon and need them back to keep translation feature and lab emojies active. \n\nTesting button \ud83d\udc40\nhttps://t.me/boost/testingcatalog",
+            "translated_text": "Kita nak keluar dari \u26a1\ufe0f\u26a1\ufe0f\u26a1\ufe0f tak lama lagi dan perlukan semula untuk pastikan fungsi terjemahan dan emoji lab terus aktif.\n\nTesting button \ud83d\udc40\nhttps://t.me/boost/testingcatalog",
+            "date": "2026-12-29T22:56:08+00:00",
+            "message_id": 10627,
+            "message_key": "@testingcatalog:10627"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google adds remote forking and plugin sync to Antigravity**](https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/)\n\nGoogle Antigravity adds desktop previews for remote agent files, web conversation forking for parallel tasks, interactive MCP Apps, and two-way plugin syncing. All four updates are available for personal Google Accounts.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google tambah fungsi remote forking dan sinkronisasi plugin pada Antigravity**](https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/)\n\nGoogle Antigravity kini ada pratonton desktop untuk fail ejen jauh, pemecahan perbualan web untuk tugasan selari, Aplikasi MCP interaktif, dan sinkronisasi plugin dua hala. Kesemua empat kemas kini ini boleh digunakan untuk Akaun Google peribadi.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2026-12-29T22:54:53+00:00",
+            "message_id": 10626,
+            "message_key": "@testingcatalog:10626"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Telegram's TinyASR is now trending on Hugging Face**](https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/)\n\nTelegram's TinyASR offers offline speech recognition in 75 languages with 30\u201338MB language packs. Available under Apache 2.0, it supports mobile, desktop and browsers, with live transcription and a reported 12.3% average word error rate.\n\n\ud83d\uddde #telegram @testingcatalog",
+            "translated_text": "[**TinyASR Telegram kini sedang hangat di Hugging Face**](https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/)\n\nTinyASR daripada Telegram menawarkan pengecaman pertuturan luar talian dalam 75 bahasa menggunakan pek bahasa berukuran 30\u201338MB. Disediakan di bawah lesen Apache 2.0, ia menyokong peranti mudah alih, komputer dan pelayar web, lengkap dengan transkripsi langsung serta kadar ralat perkataan purata sebanyak 12.3%.\n\n\ud83d\uddde #telegram @testingcatalog",
+            "date": "2026-12-29T22:37:42+00:00",
+            "message_id": 10625,
+            "message_key": "@testingcatalog:10625"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**OpenRouter State of AI 2026 shows agents now lead in tokens**](https://www.testingcatalog.com/openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens/)\n\nOpenRouter\u2019s State of AI 2026 reports 52-fold growth in paid tokens and an 84% drop in token costs. Agents drove 79% of November token usage, while open-weight models reached 78% of tokens and closed models retained most spending.\n\n\ud83d\uddde #release @testingcatalog",
+            "translated_text": "[**OpenRouter State of AI 2026 tunjukkan ejen kini mendahului penggunaan token**](https://www.testingcatalog.com/openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens/)\n\nLaporan State of AI 2026 daripada OpenRouter mencatatkan pertumbuhan sebanyak 52 kali ganda dalam token berbayar dan penurunan kos token sebanyak 84%. Ejen mendorong 79% penggunaan token pada bulan November, manakala model berat-terbuka (open-weight) mencapai 78% token dan model tertutup kekal menguasai sebahagian besar perbelanjaan.\n\n\ud83d\uddde #release @testingcatalog",
+            "date": "2026-12-29T22:34:47+00:00",
+            "message_id": 10624,
+            "message_key": "@testingcatalog:10624"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "I had to fire 5% of my Grok Bot workforce today \ud83e\udd16\n\nGrok Bot seems to be getting a new safety filter, which is causing a lot of refusals. \n\nWhether it's a stealth test of Grok 4.8 or a pre-rollout router upgrade, it will be very concerning for many. \n\nHave you noticed any differences? \ud83d\udc40",
+            "translated_text": "Hari ni saya terpaksa buang 5% daripada tenaga kerja Grok Bot saya \ud83e\udd16\n\nGrok Bot macam tengah dapat penapis keselamatan baru, yang buatkan banyak permintaan ditolak. \n\nSama ada ni ujian senyap untuk Grok 4.8 atau naik taraf router sebelum pelancaran, benda ni agak merisaukan ramai pihak. \n\nAda tak korang perasan apa-apa perbezaan? \ud83d\udc40",
+            "date": "2026-12-29T21:18:53+00:00",
+            "message_id": 10622,
+            "message_key": "@testingcatalog:10622"
         }
     ]
 }
