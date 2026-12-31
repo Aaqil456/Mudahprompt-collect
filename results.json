@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-30T15:51:52.562834",
+    "timestamp": "2026-12-31T02:15:51.473249",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40446,6 +40446,36 @@
             "date": "2026-12-30T09:28:04+00:00",
             "message_id": 10628,
             "message_key": "@testingcatalog:10628"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "Google is working on a new sidebar for Antigravity! \n\nLooks sleeeeeeeek \ud83d\udc40",
+            "translated_text": "Google tengah buat sidebar baru untuk Antigravity! \n\nNampak mantap \ud83d\udc40",
+            "date": "2026-12-30T23:58:02+00:00",
+            "message_id": 10636,
+            "message_key": "@testingcatalog:10636"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-30T23:42:51+00:00",
+            "message_id": 10635,
+            "message_key": "@testingcatalog:10635"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ANTHROPIC \ud83d\udd25: According to the latest post from Dario Amodei, security comes first for Anthropic in 2027.\n\nIn recent months, some of its strongest capabilities researchers moved to security work, and that shift will grow further in January.\nAnthropic held off this week's attacks, the same wave that saw code for Gemini 4 Carbon and Hydrogen stolen from Google over Christmas. Dario admits luck plays a part in who gets breached.\nHe argues an AI lead means little if models can be stolen, and accepts slower model development as the price of stronger security.\nAnthropic also backs laws that would tie access to AI R&D compute to clear security standards, and is calling on the whole industry to make the same push.\n\nReporting as is \ud83d\udc40",
+            "translated_text": "ANTHROPIC: Ikut post terkini daripada Dario Amodei, keselamatan adalah keutamaan nombor satu untuk Anthropic menjelang tahun 2027.\n\nDalam beberapa bulan kebelakangan ni, sebahagian besar penyelidik keupayaan terkuat mereka telah beralih kepada kerja-kerja keselamatan, dan peralihan ni akan menjadi lebih besar pada bulan Januari.\nAnthropic berjaya menangkis serangan minggu ni, gelombang yang sama yang menyebabkan kod untuk Gemini 4 Carbon dan Hydrogen dicuri dari Google semasa Krismas. Dario akui faktor nasib pun ada peranan dalam siapa yang kena ceroboh.\nDia berpendapat pendahuluan dalam AI tidak membawa apa-apa makna jika model boleh dicuri, dan sedia terima pembangunan model yang lebih perlahan demi keselamatan yang lebih kukuh.\nAnthropic juga menyokong undang-undang yang menetapkan akses kepada pengkomputeran R&D AI mesti mengikut piawaian keselamatan yang jelas, dan menyeru seluruh industri untuk membuat dorongan yang sama.\n\nLaporan seperti biasa",
+            "date": "2026-12-30T23:42:51+00:00",
+            "message_id": 10634,
+            "message_key": "@testingcatalog:10634"
         }
     ]
 }
