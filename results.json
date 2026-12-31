@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-31T02:15:51.473249",
+    "timestamp": "2026-12-31T10:21:34.720048",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40476,6 +40476,46 @@
             "date": "2026-12-30T23:42:51+00:00",
             "message_id": 10634,
             "message_key": "@testingcatalog:10634"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "BREAKING \ud83d\udd25: Universe started gradually rolling out year 2027 for Earth to all users!\n\nTesters form Kiribati, New Zealand, Samoa, Tonga, Australia, Fiji, France, Marshall Islands, Nauru, Russia (East), Tuvalu are among the first countries who will get a chance to try it first!\nAccording to early rumors, 2027 is expected to be much more different from 2026 than 2026 was from 2025, especially in AI.\n\nHave you spotted any changes so far?\n\nSoon \ud83d\udc40\ud83d\udc40\ud83d\udc40",
+            "translated_text": "TERKINI \ud83d\udd25: Universe mula lancarkan tahun 2027 untuk Bumi secara berperingkat kepada semua pengguna!\n\nPenguji dari Kiribati, New Zealand, Samoa, Tonga, Australia, Fiji, France, Marshall Islands, Nauru, Russia (East), Tuvalu adalah antara negara awal yang berpeluang mencubanya dulu!\nMenurut khabar angin awal, 2027 dijangka jauh lebih berbeza berbanding 2026, terutama sekali dalam bidang AI.\n\nAda nampak apa-apa perubahan setakat ni?\n\nTak lama lagi \ud83d\udc40\ud83d\udc40\ud83d\udc40",
+            "date": "2026-12-31T09:58:43+00:00",
+            "message_id": 10640,
+            "message_key": "@testingcatalog:10640"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ICYMI \ud83d\udc40: SeedWorld 1.0 Preview from ByteDance has been announced!\n\nIt is a world model that can be steered through code, text, or keyboard and mouse.\n\n> It builds worlds from images, video, sketches, or 3D blocks, generates sound alongside the video, and keeps scenes intact when the camera leaves and comes back.\n\n> Benchmarks: 1,612 Elo on Rapidata Camera Movement vs 1,434 for Atlas, 61 on Physics-IQ Verified vs 55.1 for Cosmos3-Super, 82.5% on AV-Phys vs 63.4% for Seedance 2.5, and 87.64 on WBench.\n\n> For robotics, policies trained with RL inside SeedWorld raised real-robot success from 41.6% to 71%.\n\n> Access is limited to invited enterprise partners for now, with a waitlist open for everyone else.",
+            "translated_text": "Kalau terlepas pandang \ud83d\udc40: SeedWorld 1.0 Preview daripada ByteDance baru sahaja diumumkan!\n\nIa adalah model dunia yang boleh dikawal menggunakan kod, teks, papan kekunci dan tetikus.\n\n> Ia membina dunia daripada imej, video, lakaran, atau blok 3D, menghasilkan bunyi bersama video, dan mengekalkan keadaan sesuatu babak apabila kamera pergi dan kembali.\n\n> Penanda aras: 1,612 Elo pada Rapidata Camera Movement berbanding 1,434 untuk Atlas, 61 pada Physics-IQ Verified berbanding 55.1 untuk Cosmos3-Super, 82.5% pada AV-Phys berbanding 63.4% untuk Seedance 2.5, dan 87.64 pada WBench.\n\n> Untuk robotik, polisi yang dilatih menggunakan RL di dalam SeedWorld meningkatkan kejayaan robot sebenar daripada 41.6% kepada 71%.\n\n> Akses dihadkan kepada rakan kongsi perusahaan yang dijemput buat masa ini, dengan senarai menunggu dibuka kepada orang lain.",
+            "date": "2026-12-31T09:23:24+00:00",
+            "message_id": 10639,
+            "message_key": "@testingcatalog:10639"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2026-12-31T07:49:55+00:00",
+            "message_id": 10638,
+            "message_key": "@testingcatalog:10638"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI \ud83d\udd25: Grok 4.8 is now good enough to be called Grok 5! It will be in closed beta testing until it is good enough to be called Grok 5.1 :P\n\nj/k whatever version it is, it will arrive next year. \n\nSoon or not soon? \ud83d\udc40",
+            "translated_text": "SPACEXSI \ud83d\udd25: Grok 4.8 sekarang dah cukup bagus sampai boleh panggil Grok 5! Model ni akan berada dalam ujian beta tertutup sampai la ia cukup mantap untuk dipanggil Grok 5.1 :P\n\nBergurau je, apa-apa versi pun, ia akan tiba tahun depan. \n\nCepat ke lambat? \ud83d\udc40",
+            "date": "2026-12-31T07:49:55+00:00",
+            "message_id": 10637,
+            "message_key": "@testingcatalog:10637"
         }
     ]
 }
