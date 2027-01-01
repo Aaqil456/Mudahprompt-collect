@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-31T18:28:48.040137",
+    "timestamp": "2027-01-01T00:03:32.907225",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40526,6 +40526,26 @@
             "date": "2026-12-31T14:42:18+00:00",
             "message_id": 10641,
             "message_key": "@testingcatalog:10641"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**SpaceXSI launches Grok 5 in closed beta and Ultra users**](https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/)\n\nSpaceXSI has opened Grok 5 beta for coding, engineering and knowledge work. The model scores 60 on the Artificial Analysis Intelligence Index, offers a 576,000-token context window and limits beta API access to selected enterprise teams.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "translated_text": "[**SpaceXSI lancar Grok 5 dalam beta tertutup untuk pengguna Ultra**](https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/)\n\nSpaceXSI telah membuka beta Grok 5 untuk kerja-kerja pengekodan, kejuruteraan, dan pengetahuan. Model ini mendapat skor 60 pada Indeks Kecerdasan Analisis Buatan, menawarkan tetingkap konteks 576,000 token, dan mengehadkan akses API beta kepada pasukan syarikat terpilih.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "date": "2026-12-31T22:53:13+00:00",
+            "message_id": 10643,
+            "message_key": "@testingcatalog:10643"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "BREAKING \ud83d\udd25: SPACEXSI HAS LAUNCHED GROK 5 IN BETA!\n\nBenchmarks: 85.3% on TeslaBench vs 82.7% for Claude Opus 5.6, 85% on SWE-Marathon vs 81.7% for GPT-6.3 Astra, 71.9% on FrontierSWE vs 62.4% for Gemini 4 Neon, 84% on APEX-Agents and 1,822 Elo on AA-Briefcase.\nOn SpaceX's rocket guidance and control eval, it hit 94.8%, up from 33.1% for Grok 4.7.\nGrok Bot turns run about 25-40% faster on Grok 5, and the first reply lands about 60% sooner.\nUnder the hood: a 1.8T-parameter looped transformer trained on 100T tokens, using 220,000 NVIDIA GPUs for 11 days.\nAccess goes through an application form, and beta testers get API pricing at half off plus much higher usage limits.",
+            "translated_text": "Terkini: SPACEXSI telah lancarkan Grok 5 dalam versi beta!\n\nUjian penanda aras: 85.3% pada TeslaBench berbanding 82.7% untuk Claude Opus 5.6, 85% pada SWE-Marathon berbanding 81.7% untuk GPT-6.3 Astra, 71.9% pada FrontierSWE berbanding 62.4% untuk Gemini 4 Neon, 84% pada APEX-Agents dan 1,822 Elo pada AA-Briefcase.\nUntuk penilaian panduan dan kawalan roket SpaceX, ia mencapai 94.8%, meningkat daripada 33.1% untuk Grok 4.7.\nPusingan Grok Bot berjalan sekitar 25-40% lebih pantas pada Grok 5, and balasan pertama tiba kira-kira 60% lebih awal.\nDi sebalik tabir: transformer gelung 1.8 trilion parameter dilatih pada 100 trilion token, menggunakan 220,000 GPU NVIDIA selama 11 hari.\nAkses melalui borang permohonan, dan penguji beta mendapat harga API separuh harga berserta had penggunaan yang jauh lebih tinggi.",
+            "date": "2026-12-31T21:11:31+00:00",
+            "message_id": 10642,
+            "message_key": "@testingcatalog:10642"
         }
     ]
 }
