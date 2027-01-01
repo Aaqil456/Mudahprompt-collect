@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-01T07:55:34.260105",
+    "timestamp": "2027-01-01T16:27:20.329249",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40556,6 +40556,36 @@
             "date": "2027-01-01T00:44:11+00:00",
             "message_id": 10644,
             "message_key": "@testingcatalog:10644"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**ByteDance introduces SeedWorld programmable world model**](https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model/)\n\nByteDance\u2019s SeedWorld 1.0 Preview creates programmable virtual worlds with synchronized audio, precise scene controls and robot training tools. Access is limited to invited enterprise partners, with a waitlist for other users.\n\n\ud83d\uddde #bytedance @testingcatalog",
+            "translated_text": "[**ByteDance introduces SeedWorld programmable world model**](https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model/)\n\nSeedWorld 1.0 Preview dari Byte",
+            "date": "2027-01-01T12:25:15+00:00",
+            "message_id": 10647,
+            "message_key": "@testingcatalog:10647"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**ICYMI: Alibaba launched Qwen-Image-3.5 image editing model**](https://www.testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model/)\n\nAlibaba's Qwen-Image-3.5 generates and edits images with regional controls, support for 10 reference images, transparent backgrounds and multilingual text. Available via cloud APIs, it supports outputs up to 2048 \u00d7 2048 pixels.\n\n\ud83d\uddde #release @testingcatalog",
+            "translated_text": "[**ICYMI: Alibaba lancarkan",
+            "date": "2027-01-01T12:22:11+00:00",
+            "message_id": 10646,
+            "message_key": "@testingcatalog:10646"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Jan 1**\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udea8 SpaceXSI officially launched Grok 5 in beta, scoring 60 on the Artificial Analysis Intelligence Index.\n\u2022 Grok Bot 1.17.0 is rolling out with local computer use, Tailscale support, and order tracking (via blankspeaker).\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI disabled a Codex feature that sent local code changes to its servers with analytics off.\n\u2022 OpenAI gave users a full usage reset for the new year.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Anthropic engineering head Rahul Patil said the company found mistakes related to user privacy and its anti-fraud systems.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 Microsoft made MAI Cyber 2 Flash available in MDASH preview in select regions.\n\n\ud83d\udd25 **AMAZON**\n\u2022 Moonshot's Kimi K3.2 Flash is now available on Amazon Bedrock.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 \ud83d\udc40 Antigravity refers to Google's Gemini 4 Neon 2 as Gemini Neon Next (via StatsWire).\n\u2022 \ud83d\udc40 Gemini for Mac contains a hidden video editor that uses Apple Vision (via DevAdventur3s).\n\n\ud83d\udd25 **ZHIPU**\n\u2022 \ud83d\udc40 Zhipu's unreleased GLM-5.5 was credited with reviewing code in a merged T3 Code pull request (via AiBattle_).\n\n\ud83d\udd25 **BYTEDANCE**\n\u2022 \ud83d\udc40 ByteDance's SeedWorld 1.0 Preview lets invited enterprises create interactive worlds from images, video, or sketches.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity CLI added coding loops that repeat checks until they pass, switching models after repeated failures.\n\n\ud83d\udd25 **ALIBABA**\n\u2022 Qwen Code 0.36.0 added reasoning effort controls to managed sessions.\n\n\ud83d\udd25 **OPENROUTER**\n\u2022 OpenRouter added a TEE option for running Z.ai's GLM-5.4 in trusted execution environments.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 OpenClaw 2026.12.26 fixed issues with chat replies, updates, model selection, and scheduled automations.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 1 Jan**\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 \ud83d\udea8 SpaceXSI secara rasmi melancarkan Grok 5 versi beta, mendapat 60 mata dalam Artificial Analysis Intelligence Index.\n\u2022 Grok Bot 1.17.0 sedang diperkenalkan dengan ciri kegunaan komputer tempatan, sokongan Tailscale, dan penjejakan pesanan (melalui blankspeaker).\n\n\ud83d\udd25 **OPENAI**\n\u2022 OpenAI telah menutup ciri Codex yang menghantar perubahan kod tempatan ke pelayannya walaupun analitik ditutup.\n\u2022 OpenAI memberikan tetapan semula penggunaan penuh kepada pengguna untuk tahun baru.\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Ketua kejuruteraan Anthropic, Rahul Patil berkata syarikat itu menemui kesilapan berkaitan privasi pengguna dan sistem anti-penipuan mereka.\n\n\ud83d\udd25 **MICROSOFT**\n\u2022 Microsoft menyediakan MAI Cyber 2 Flash dalam pratonton MDASH di kawasan terpilih.\n\n\ud83d\udd25 **AMAZON**\n\u2022 Kimi K3.2 Flash dari Moonshot kini boleh didapati di Amazon Bedrock.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 \ud83d\udc40 Antigravity merujuk kepada Gemini 4 Neon 2 sebagai Gemini Neon Next (melalui StatsWire).\n\u2022 \ud83d\udc40 Gemini untuk Mac mengandungi penyunting video tersembunyi yang menggunakan Apple Vision (melalui DevAdventur3s).\n\n\ud83d\udd25 **ZHIPU**\n\u2022 \ud83d\udc40 GLM-5.5 Zhipu yang belum dikeluarkan dikreditkan kerana menyemak kod dalam permintaan tarik T3 Code yang digabungkan (melalui AiBattle_).\n\n\ud83d\udd25 **BYTEDANCE**\n\u2022 \ud83d\udc40 SeedWorld 1.0 Preview dari ByteDance membolehkan syarikat yang diundang mencipta dunia interaktif daripada imej, video, atau lakaran.\n\n\ud83d\udd25 **PERPLEXITY**\n\u2022 Perplexity CLI menambah gelung pengekodan yang mengulangi semakan sehingga berjaya, dan menukar model selepas beberapa kali gagal.\n\n\ud83d\udd25 **ALIBABA**\n\u2022 Qwen Code 0.36.0 menambah kawalan usaha penaakulan pada sesi yang diuruskan.\n\n\ud83d\udd25 **OPENROUTER**\n\u2022 OpenRouter menambah pilihan TEE untuk menjalankan GLM-5.4 Z.ai dalam persekitaran pelaksanaan yang dipercayai.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 OpenClaw 2026.12.26 menyelesaikan isu pada balasan sembang, kemas kini, pemilihan model, dan automasi berjadual.",
+            "date": "2027-01-01T11:31:04+00:00",
+            "message_id": 10645,
+            "message_key": "@testingcatalog:10645"
         }
     ]
 }
