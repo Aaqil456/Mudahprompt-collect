@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-01T16:27:20.329249",
+    "timestamp": "2027-01-01T22:35:23.197624",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40586,6 +40586,26 @@
             "date": "2027-01-01T11:31:04+00:00",
             "message_id": 10645,
             "message_key": "@testingcatalog:10645"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2027-01-01T18:41:37+00:00",
+            "message_id": 10649,
+            "message_key": "@testingcatalog:10649"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "SPACEXSI \ud83d\udd25: Grok Bot is slowly reaching X Plus subscribers on the $8 plan!\n\nAn X product engineer confirmed the gradual rollout.\nX's subscription docs haven't caught up yet and still list Grok Bot only for Premium, Super and Ultra.\nIt's still unclear what usage limits Plus subscribers will get.",
+            "translated_text": "SPACEXSI \ud83d\udd25: Grok Bot perlahan-lahan sampai kepada langganan X Plus untuk pelan $8!\n\nSeorang jurutera produk X mengesahkan pelancaran secara berperingkat ini.\nDokumen langganan X masih belum kemas kini dan masih menyenaraikan Grok Bot hanya untuk Premium, Super dan Ultra.\nHad penggunaan yang akan dapat oleh langganan Plus masih belum pasti.",
+            "date": "2027-01-01T18:41:37+00:00",
+            "message_id": 10648,
+            "message_key": "@testingcatalog:10648"
         }
     ]
 }
