@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-02T03:08:56.913133",
+    "timestamp": "2027-01-02T11:09:56.736287",
     "messages": [
         {
             "channel_link": "https://t.me/testingcatalog",
@@ -40626,6 +40626,56 @@
             "date": "2027-01-02T00:11:52+00:00",
             "message_id": 10650,
             "message_key": "@testingcatalog:10650"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Google prepares Gemini 4 Neon 2 for upcoming release**](https://www.testingcatalog.com/github-records-show-gemini-4-neon-2-tested-at-xhigh-level/)\n\nGoogle's unreleased Gemini 4 Neon 2, also called Gemini Neon Next, has surfaced in Antigravity code, GitHub repositories and Workspace page source, with signs of proof audits and kernel bug testing. No release date is confirmed.\n\n\ud83d\uddde #google @testingcatalog",
+            "translated_text": "[**Google sedar Gemini 4 Neon 2 untuk pelancaran akan datang**](https://www.testingcatalog.com/github-records-show-gemini-4-neon-2-tested-at-xhigh-level/)\n\nGemini 4 Neon 2 daripada Google yang masih belum dikeluarkan, juga dikenali sebagai Gemini Neon Next, telah dikesan dalam kod Antigravity, repositori GitHub dan sumber halaman Workspace, dengan tanda-tanda audit bukti serta ujian pepijat kernel. Tarikh pelancaran masih belum disahkan.\n\n\ud83d\uddde #google @testingcatalog",
+            "date": "2027-01-02T11:05:54+00:00",
+            "message_id": 10656,
+            "message_key": "@testingcatalog:10656"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "[**Best Grok 5 outputs from the limited beta so far**](https://www.testingcatalog.com/best-grok-5-outputs-from-the-limited-beta-so-far/)\n\nSpaceXSI\u2019s Grok 5 is in limited beta, with API access restricted to selected enterprise teams. Early users report creating playable games and real-time browser-based 3D scenes entirely through code, including custom WebGPU engines.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "translated_text": "[**Hasil terbaik Grok 5 daripada beta terhad setakat ini**](https://www.testingcatalog.com/best-grok-5-outputs-from-the-limited-beta-so-far/)\n\nGrok 5 daripada SpaceXAI kini dalam fasa beta terhad, dengan akses API dihadkan kepada pasukan syarikat terpilih. Pengguna awal melaporkan mereka dapat menghasilkan permainan yang boleh dimainkan dan babak 3D berasaskan pelayar web secara langsung sepenuhnya melalui kod, termasuk enjin WebGPU tersuai.\n\n\ud83d\uddde #spacexai @testingcatalog",
+            "date": "2027-01-02T11:04:19+00:00",
+            "message_id": 10655,
+            "message_key": "@testingcatalog:10655"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "",
+            "translated_text": "",
+            "date": "2027-01-02T10:32:33+00:00",
+            "message_id": 10654,
+            "message_key": "@testingcatalog:10654"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "ICYMI \ud83d\udc40: Hermes Agent from Nous Research added a catalog of ready-made agents to its Marketplace.\n\n13 agents are listed at launch, including an inbox manager, a study coach and a game dev studio, and each one installs as a separate copy with its own chats and settings.\nAgents come in three tiers: Official from the Hermes team, Verified from partner companies and Community from users, who can already submit their own.\nThe catalog ships with Hermes Agent v1.1.3, where added agents start with routines paused and copy the user's model key only on request.",
+            "translated_text": "Kalau terlepas pandang \ud83d\udc40: Hermes Agent dari Nous Research dah tambah katalog ejen siap guna ke dalam Marketplace mereka.\n\nSebanyak 13 ejen disenaraikan masa pelancaran, termasuklah pengurus inbox, jurulatih belajar dan studio pembina game. Setiap satu boleh dipasang sebagai salinan asing dengan chat dan setting sendiri.\n\nEjen ni ada tiga tahap: Official dari team Hermes, Verified dari syarikat partner, dan Community dari pengguna, yang dah boleh hantar ciptaan sendiri.\n\nKatalog ni datangkan Hermes Agent v1.1.3, di mana ejen yang ditambah bermula dengan rutin yang dipause dan cuma salin model key pengguna bila diminta saja.",
+            "date": "2027-01-02T10:32:33+00:00",
+            "message_id": 10653,
+            "message_key": "@testingcatalog:10653"
+        },
+        {
+            "channel_link": "https://t.me/testingcatalog",
+            "channel_type": "AI News",
+            "channel_username": "@testingcatalog",
+            "original_text": "**DAILY AI BRIEF \u2014 Jan 2**\n\n\ud83d\udd25 **BREAKING RECAP**\n\u2022 New York's AI safety law now requires developers to report critical AI incidents within 72 hours, per Reuters.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 SpaceXSI is expanding the Grok 5 beta from 1,000 to 10,000 users, Elon Musk said.\n\u2022 Grok Bot is gradually rolling out to X Plus subscribers on the $8 plan, an X engineer confirmed.\n\u2022 \ud83d\udc40 Grok Bot 1.18.0 is testing pinned goals with budget tracking for team Bots (via blankspeaker).\n\u2022 \ud83d\udc40 Grok Bot is working on custom domains for the apps it builds (via nima_owji).\n\u2022 \ud83d\udc40 SpaceXSI is testing a new Grok web version limited to Bots and private chats (via techdevnotes).\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Anthropic will audit its vendors after sending Claude chat titles to Sift for about 2.5 years, per Reuters.\n\n\ud83d\udd25 **OPENAI**\n\u2022 \ud83d\udea8 OpenAI posted 55 new AI-written math papers, claiming proofs of the Grand Riemann Hypothesis and Navier-Stokes blowup.\n\u2022 \ud83d\udea8 An unreleased OpenAI model claims a Lean proof that the plane's chromatic number is seven, settling the Hadwiger\u2013Nelson problem.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity reset Gemini quotas for all users to kick off 2027.\n\n\ud83d\udd25 **NOUS RESEARCH**\n\u2022 Hermes Agent 1.1.3 added a Marketplace catalog of ready-made agents and on-device speech-to-text.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 OpenClaw 2026.12.27 lets new users start free by signing in to OpenRouter without a card.\n\n\ud83d\udd25 **BYTEDANCE**\n\u2022 \ud83d\udc40 Seedance 3.0 is coming to Dreamina in late January, adding targeted edits inside generated clips.\n\n\ud83d\udd25 **ALIBABA**\n\u2022 Qwen Code 0.36.1 lets users create and edit skills directly in Web Shell.",
+            "translated_text": "**RINGKASAN AI HARIAN \u2014 2 Jan**\n\n\ud83d\udd25 **IMBASAN TERKINI**\n\u2022 Undang-undang keselamatan AI New York kini menetapkan pembangun untuk melaporkan insiden kritikal AI dalam masa 72 jam, menurut Reuters.\n\n\ud83d\udd25 **SPACEXSI**\n\u2022 Elon Musk menyatakan SpaceXSI sedang memperluaskan beta Grok 5 daripada 1,000 kepada 10,000 pengguna.\n\u2022 Jurutera X mengesahkan Grok Bot sedang diperkenalkan secara berperingkat kepada langganan X Plus pada pelan $8.\n\u2022 \ud83d\udc40 Grok Bot 1.18.0 sedang menguji ciri sasaran disematkan dengan penjejakan bajet untuk Bot pasukan (melalui blankspeaker).\n\u2022 \ud83d\udc40 Grok Bot sedang membangunkan domain tersuai untuk aplikasi yang dibinanya (melalui nima_owji).\n\u2022 \ud83d\udc40 SpaceXSI sedang menguji versi web Grok baharu yang terhad kepada Bot dan sembang peribadi (melalui techdevnotes).\n\n\ud83d\udd25 **ANTHROPIC**\n\u2022 Anthropic akan mengaudit vendor mereka selepas menghantar tajuk sembang Claude kepada Sift selama kira-kira 2.5 tahun, menurut Reuters.\n\n\ud83d\udd25 **OPENAI**\n\u2022 \ud83d\udea8 OpenAI memuat naik 55 kertas kerja matematik baharu yang ditulis oleh AI, mendakwa berjaya membuktikan Hipotesis Grand Riemann dan letupan Navier-Stokes.\n\u2022 \ud83d\udea8 Model OpenAI yang belum dikeluarkan mendakwa berjaya membuktikan melalui Lean bahawa nombor kromatik satah ialah tujuh, sekali gus menyelesaikan masalah Hadwiger\u2013Nelson.\n\n\ud83d\udd25 **GOOGLE**\n\u2022 Antigravity menetapkan semula kuota Gemini untuk semua pengguna bagi memulakan tahun 2027.\n\n\ud83d\udd25 **NOUS RESEARCH**\n\u2022 Hermes Agent 1.1.3 menambah katalog Marketplace untuk ejen sedia ada dan fungsi pertuturan kepada teks pada peranti.\n\n\ud83d\udd25 **OPENCLAW**\n\u2022 OpenClaw 2026.12.27 membolehkan pengguna baharu bermula secara percuma dengan log masuk ke OpenRouter tanpa kad.\n\n\ud83d\udd25 **BYTEDANCE**\n\u2022 \ud83d\udc40 Seedance 3.0 akan tiba di Dreamina pada lewat Januari, menambahkan fungsi suntingan sasaran di dalam klip yang dijana.\n\n\ud83d\udd25 **ALIBABA**\n\u2022 Qwen Code 0.36.1 membolehkan pengguna mencipta dan menyunting kemahiran secara terus di dalam Web Shell.",
+            "date": "2027-01-02T10:00:11+00:00",
+            "message_id": 10652,
+            "message_key": "@testingcatalog:10652"
         }
     ]
 }
